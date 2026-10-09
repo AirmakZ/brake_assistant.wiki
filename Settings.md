@@ -1,0 +1,124 @@
+# Settings
+
+Open the settings with the **Settings** button in the header. Changes apply
+straight away and are saved automatically; there is no Save button.
+
+The window has two tabs: **Basic**, with what most users set on the first
+day, and **Advanced**, with everything else.
+
+## Common controls
+
+| Control | Description |
+|---|---|
+| **Search settings…** | Type a word to list the matching settings from both tabs. |
+| **?** next to a setting | Shows its explanation. |
+| ↺ at the end of a row | Returns that setting to its default value. |
+| **Reset basic** / **Reset advanced** | Returns every setting of the tab to its default value, except the audio output, the languages and the theme. |
+
+## Basic tab
+
+<img src="images/settings-basic.png" width="1148" alt="Settings, Basic tab">
+
+### System
+
+| Setting | Description |
+|---|---|
+| **Interface language** | Language of the window texts and the log messages: English or Spanish. |
+| **Theme** | **System** (follows the Windows light or dark setting), **Light** or **Dark**. |
+| **Interface size** | Scales the whole window, like the zoom of a web browser: 80 % to 125 %. **Automatic** is 100 %, or less if the window does not fit on the screen. Takes effect the next time you start the program. |
+| **Check for new versions on startup** | On startup, checks whether a new version exists and offers to install it. See [Updates](Updates). |
+| **Open the last reference lap on startup** | Loads the last reference lap you used when the program starts. |
+| **Load the reference lap automatically** | When the session's car and track do not match the loaded reference lap, loads the right one. See [Reference laps](Reference-Laps#loading-the-right-lap-automatically). |
+| **Tutorial** | **Show tutorial** shows the main window tutorial again and, the next time you open them, the Progress and Color thresholds tutorials. |
+
+### Audio
+
+| Setting | Description |
+|---|---|
+| **Audio output** | The device the alerts play on. **Test** plays "radio check" on it. **Windows default** follows the Windows default output. Use a wired device: Bluetooth and other wireless devices add too much delay. |
+| **Volume** | Volume of the voice and the beeps. |
+
+### Voice
+
+| Setting | Description |
+|---|---|
+| **Voice** | Turns the voice on or off. Without voice, the countdown and the brake signal play as beeps and there is no braking information. |
+| **Race engineer** | The voice that speaks. The speaker button plays a sample. **Folder** opens the folder for your own voices. See [Voices](Voices). |
+
+### Volume shortcuts
+
+**Volume up**, **Volume down**, **Mute** and **Volume step**. See
+[Volume shortcuts](Volume-Shortcuts).
+
+### Brake signals
+
+| Setting | Description |
+|---|---|
+| **Reaction time** | Time from hearing the brake signal to pressing the brake, including the audio delay of your setup. **Calibrate** measures it. See [Reaction time calibration](Reaction-Time-Calibration). |
+| **What each alert says** | **BRAKE**, **TRAIL**, **GEAR** and **COUNTDOWN** turn each part of the alert on or off in all zones. What you chose in each zone is kept. See [Braking zones](Braking-Zones#what-each-alert-says). |
+| **Countdown** | **Voice** ("three, two, one") or **Beep**. |
+| **Brake signal** | **Voice** ("brake") or **Beep**. |
+
+## Advanced tab
+
+<img src="images/settings-advanced.png" width="1148" alt="Settings, Advanced tab">
+
+### System
+
+| Setting | Description | Default |
+|---|---|---|
+| **Pause the window while driving** | In Live, while you drive, the map, the chart, the speed and the brake are not updated, to save resources. The window catches up when you stop. | Off |
+| **Ask for track turn names** | Offers the names of the included turn guide when you load a lap for a track you have not named yet. | On |
+| **Reset turn names import decisions** | If you said no to the guide's names on some tracks, asks again on all of them the next time you load them. Tracks where you edited the names keep yours. | — |
+
+### Brake signals
+
+| Setting | Description | Default |
+|---|---|---|
+| **Countdown on linked corners** | When an alert has no braking information (corners very close together, still braking…): on, the countdown plays; off, only the brake signal plays. | On |
+
+### Delays and skips
+
+| Setting | Description | Default |
+|---|---|---|
+| **Delay after releasing the brake** | The voice never talks while you brake. If an alert is due while you are braking, its braking information waits until you release the brake and this time passes. The countdown and the brake signal are never delayed. | 0.3 s |
+| **Skip braking guidance at abnormal speed** | No alert if you arrive at a zone at a speed very different from the reference (spin, off-track…). | On |
+| **Maximum speed difference** | How much difference from the reference speed skips the alert. | 35 % |
+| **Laps without alerts after the pits** | Complete laps without alerts after the out lap (the out lap never has alerts). | 0 |
+
+### Data and debugging
+
+| Setting | Description | Default |
+|---|---|---|
+| **Save brakings when finished** | Saves the telemetry of every braking when the session ends. [Previous sessions](Previous-Sessions) and [Progress](Progress) use these files. | On |
+| **Save iRacing session data** | Saves the session information sent by iRacing (track, car, weather…) to the `session_info` folder. | On |
+| **DEBUG MODE** | Logs the detail of every zone, shows the **Logs** button and the **Simulate** mode, and turns on saving the iRacing session data. See [Debug mode](Debug-Mode). | Off |
+| **Record iRacing telemetry** | In debug mode, turns on iRacing's telemetry recording (`.ibt`) when you get in the car and turns it off when you leave. Only when you are not already recording it yourself. | On |
+
+### Audio
+
+| Setting | Description | Default |
+|---|---|---|
+| **Beeps level vs voice** | Volume of the countdown and brake signal beeps, compared with the voice. The general **Volume** applies to both. | 60 % |
+| **Compensate audio delay** | Plays each countdown sound early by the time it takes to reach your ears. | On |
+| **Audio driver mode** | **Automatic** uses WASAPI (about 25 ms of delay) and, if it does not work, MME (about 93 ms). You can also force WASAPI, MME or DirectSound. | Automatic |
+
+### Voice
+
+| Setting | Description | Default |
+|---|---|---|
+| **Race engineer announcements** | "radio check", "abnormal speed", "run ended", "clear to go" and the out lap messages. See [Voice alerts](Voice-Alerts#race-engineer-announcements). | On |
+| **Delay before «clear to go»** | Seconds the car must be ready in the pit box before the announcement. | 2.0 s |
+
+### Radio effect
+
+| Setting | Description | Default |
+|---|---|---|
+| **Radio effect** | The voice sounds as if it came over the team radio. Please keep it on: without it, your race engineer sounds like they are sitting in the passenger seat, and that takes all the fun out of it. | On |
+| **Intensity** | How much the voice is distorted. | 0.35 |
+| **Background static** | Level of the radio noise. 1.0 is normal. | 1.0 |
+
+## Where settings are stored
+
+Settings are saved in `user_settings.toml`, in the
+[data folder](Data-Folder).

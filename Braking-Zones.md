@@ -1,0 +1,97 @@
+# Braking zones
+
+The **Braking zones** card lists every braking zone found in the reference
+lap, with its data and what its alert says. This is where you choose which
+corners have an alert and what information each alert gives.
+
+<img src="images/braking-zones.png" width="892" alt="Braking zones card">
+
+## Columns
+
+| Column | Description |
+|---|---|
+| Switch | Turns the alert for this zone on or off. |
+| **#** | Zone number, the same as on the [track map](Track-Map). |
+| **Zone** | Name of the corner. Click the pencil to rename it. |
+| **Peak** | Maximum brake pressure of the reference. |
+| **Trail** | Share of the braking that happens after the pressure peak, while the brake is being released (trail braking). |
+| **Gears** | Gear before and after the zone (for example, 6 → 2). |
+| **Entry** | Speed of the reference when it starts braking. |
+| **Min.** | Minimum speed of the reference in the corner. |
+| **Braking** | Metres the reference brakes for, from pressing the brake until releasing it. |
+| **Decel.** | Deceleration of the reference when braking starts. |
+| **Gap** | Seconds since the previous braking ends. It determines how much of the alert fits before this zone. |
+| **What it says** | The parts of the alert: **Br**, **Tr**, **Ge** and **Cnt** (see below). |
+
+Hover over a value to see its explanation.
+
+## Turning zones on and off
+
+- Use the switch at the start of each row to turn one zone on or off.
+- Use the **All** switch at the top right of the card to turn all zones on or
+  off at once.
+
+A zone that is turned off has no alert, but its brakings are still recorded
+and analysed. This is useful for corners you already master.
+
+## What each alert says
+
+Each zone has four chips. Click a chip to include or remove that part of the
+alert in that zone:
+
+| Chip | Part of the alert | Example |
+|---|---|---|
+| **Br** | Brake intensity: the pressure of the reference, in steps of 10 % | "Brake 70" |
+| **Tr** | Trail braking: long, short or none | "long trail" |
+| **Ge** | Gears to shift down | "Down 3" |
+| **Cnt** | Countdown before the brake signal | "three, two, one" |
+
+The brake signal itself ("brake", or a beep) always plays. See
+[Voice alerts](Voice-Alerts) for the full sequence.
+
+### Chips that cannot be turned on
+
+When two corners are very close together, there may not be enough time to
+say everything before the braking point. The program then removes the parts
+that do not fit, from the least to the most important:
+
+| What fits | What is said |
+|---|---|
+| Full alert | Brake, trail and gears |
+| Medium alert | Brake and gears, no trail |
+| Short alert | Brake only |
+| No braking information | Beeps only |
+
+A chip that does not fit in a zone is shown disabled. Hover over it to see
+why. If a part fits only because the previous zone is turned off, the
+tooltip says so: it may then be heard while you are still braking in that
+previous zone.
+
+### Parts turned off for all zones
+
+The chips **BRAKE**, **TRAIL**, **GEAR** and **COUNTDOWN** in
+**Settings > Basic > What each alert says** turn a part off in all zones at
+once. What you chose in each zone is kept and comes back when you turn the
+part on again.
+
+## Renaming a zone
+
+Click the pencil next to the name, type the new name and press Enter (or
+click anywhere outside the box). Names are saved per track and are used with
+any car.
+
+To use the names from the included turn guide, see
+[Turn names](Reference-Laps#turn-names).
+
+## How your choices are saved
+
+What you choose in each zone (on or off, and Br, Tr, Ge and Cnt) is saved for
+the car and track. It comes back with any reference lap of the same car and
+track: each zone is matched by its position on the track.
+
+## Grey rows: flat out with this car
+
+Rows in grey are corners that other reference laps of this track brake and
+the loaded one does not. They are marked **Flat out with this car**: no
+alert, recording or analysis, and no switch or chips. You can still select
+and rename them.
