@@ -1,3 +1,5 @@
+**English** | [Español](Modo-debug)
+
 # Debug mode and Simulate
 
 Debug mode adds tools to adapt the alerts to a track and a car without
@@ -21,9 +23,8 @@ With debug mode on:
 ## Simulating a recorded session
 
 **Simulate** replays a telemetry file recorded by iRacing (`.ibt`) in real
-time, as if you were driving: the alerts play and the brakings are recorded,
-so you can hear the alerts of a track or test settings without going on
-track.
+time, as if driving: the alerts play and the brakings are recorded, so the
+alerts of a track can be heard or settings tested without going on track.
 
 1. On the [iRacing session](iRacing-Session) card, click **Simulate**.
 2. Drop an `.ibt` file onto the window, click **Browse…**, or click one of
@@ -33,7 +34,7 @@ track.
 <img src="images/simulate.png" width="580" alt="Simulate a recorded session window">
 
 With **Settings > Basic > Load the reference lap automatically** on (the
-default), any file can be simulated as long as you have a reference lap for
+default), any file can be simulated as long as there is a reference lap for
 its car and track: the program loads it when the simulation starts. A file
 without a reference lap for its car and track is marked "✕ other track" and
 cannot be simulated.
@@ -45,7 +46,7 @@ During the simulation, use **Pause** / **Resume** and **Lap −** / **Lap +**
 on the session card. Click **Live** to stop the simulation and go back to
 Live mode.
 
-When you turn debug mode off, a simulation in progress stops and the program
+When debug mode is turned off, a simulation in progress stops and the program
 returns to Live.
 
 ## Recording telemetry in iRacing
@@ -57,13 +58,13 @@ and the date, for example `porsche9922cup_monza full 2026-09-21
 
 There are three ways to record:
 
-- press **Alt+L** once you are in the car (a red light and the word
+- press **Alt+L** once in the car (a red light and the word
   "telemetry" appear on the iRacing screen);
 - turn on automatic recording in the iRacing options;
 - in debug mode, leave **Settings > Advanced > Record iRacing telemetry** on:
-  the program turns iRacing's recording on when you get in the car and off
-  when you leave. If you already record telemetry yourself, the program does
-  not touch it.
+  the program turns iRacing's recording on when the driver gets in the car
+  and off when they leave. If telemetry is already being recorded by hand,
+  the program does not touch it.
 
 Each file takes 20 to 65 MB per session.
 

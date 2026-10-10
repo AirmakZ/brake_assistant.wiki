@@ -1,7 +1,10 @@
+**English** | [Español](Voces)
+
 # Voices
 
 The alerts and the race engineer announcements are spoken by a voice. The
-program includes voices in English and in Spanish, and you can add your own.
+program includes voices in English and in Spanish, and custom voices can be
+added.
 
 ## Choosing a voice
 
@@ -19,11 +22,11 @@ language.
 To turn the voice off, use **Settings > Basic > Voice**. The countdown and the
 brake signal then play as beeps.
 
-## Adding your own voice
+## Adding a custom voice
 
 A voice is a folder with one `.wav` file for each phrase the program says.
 
-1. Open the folder for your own voices with the **Folder** button next to
+1. Open the folder for custom voices with the **Folder** button next to
    **Race engineer** in Settings. It is
    `%APPDATA%\Brake Assistant\voices`.
 2. Create a folder named `voices_<name>`, for example `voices_john`.
@@ -35,8 +38,8 @@ The voice is offered only if it has every required phrase and every file is
 valid. If something is missing or wrong, the voice is not offered and the
 log says which file and why.
 
-If a voice of your own has the same name as one included with the program,
-yours is used.
+If a custom voice has the same name as one included with the program, the
+custom one is used.
 
 ### Phrases
 
@@ -72,6 +75,6 @@ Keep the phrases short. A file longer than these limits is ignored:
 
 ### Rights
 
-The origin of the voices you add, and the rights to use them, are your own
-responsibility. In particular, do not use the voice of a real person, or a
+The origin of added voices, and the rights to use them, are the
+responsibility of whoever adds them. In particular, do not use the voice of a real person, or a
 voice generated from it, without their consent.

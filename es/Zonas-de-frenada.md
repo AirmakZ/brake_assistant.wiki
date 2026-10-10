@@ -1,0 +1,119 @@
+[English](Braking-Zones) | **Español**
+
+# Zonas de frenada
+
+La tarjeta **Zonas de frenada** enumera todas las zonas de frenada
+encontradas en la vuelta de referencia, con sus datos y lo que dice su
+aviso. Aquí se elige qué curvas tienen aviso y qué información da cada uno.
+
+<img src="images/es/braking-zones.png" width="952" alt="Tarjeta Zonas de frenada">
+
+## Columnas
+
+| Columna | Descripción |
+|---|---|
+| Interruptor | Activa o desactiva el aviso de esta zona. |
+| **#** | Número de la zona, el mismo que en el [mapa del circuito](Mapa-del-circuito). |
+| **Zona** | Nombre de la curva. El lápiz sirve para cambiarlo. |
+| **Pico** | Presión máxima de freno de la referencia. |
+| **Trail** | Parte de la frenada que va después del pico de presión, mientras se suelta el freno (trail braking). |
+| **Marchas** | Marcha antes y después de la zona (por ejemplo, 6 → 2). |
+| **Entrada** | Velocidad de la referencia cuando empieza a frenar. |
+| **Mín.** | Velocidad mínima de la referencia en la curva. |
+| **Frenada** | Metros que frena la referencia, desde que pisa el freno hasta que lo suelta. |
+| **Decel.** | Deceleración de la referencia al empezar a frenar. |
+| **Hueco** | Segundos desde que acaba la frenada anterior. Decide cuánto del aviso cabe antes de esta zona. |
+| **Br**, **Tr**, **Ge**, **Cnt** | Las partes del aviso (ver más abajo). Los botones más pequeños del título de la columna cambian una columna entera. |
+
+Al pasar el ratón por encima de un valor se ve qué significa.
+
+## Activar y desactivar zonas
+
+- El interruptor al principio de cada fila activa o desactiva una zona.
+- El interruptor **Todas**, arriba a la derecha de la tarjeta, las activa o
+  desactiva todas a la vez.
+- Los botones pequeños **Br**, **Tr**, **Ge** y **Cnt** del título de la
+  columna activan o desactivan una parte del aviso en todas las zonas a la
+  vez (ver [Una columna entera a la vez](#una-columna-entera-a-la-vez)).
+
+Una zona desactivada no tiene aviso, pero sus frenadas se siguen grabando y
+analizando. Es útil para las curvas que ya se dominan.
+
+## Qué dice cada aviso
+
+Cada zona tiene cuatro botones. Cada uno pone o quita esa parte del aviso en
+esa zona:
+
+| Botón | Parte del aviso | Ejemplo |
+|---|---|---|
+| **Br** | Intensidad de frenada: la presión de la referencia, en pasos de 10 % | «Freno 70» |
+| **Tr** | Trail: largo, corto o sin trail | «trail largo» |
+| **Ge** | Marchas que reducir | «Baja 3» |
+| **Cnt** | Cuenta atrás antes del aviso de frenada | «tres, dos, uno» |
+
+Sin **Br**, **Tr** ni **Ge**, la zona se queda sin información de frenada
+pero conserva la cuenta atrás, si **Cnt** está activado.
+
+### Una columna entera a la vez
+
+Los botones **Br**, **Tr**, **Ge** y **Cnt** más pequeños del título de la
+columna ponen o quitan esa parte en todas las zonas activadas:
+
+- en verde: todas las zonas tienen esa parte;
+- apagado: ninguna la tiene;
+- con el borde verde a trazos: solo algunas la tienen.
+
+Al pulsar uno, si todas esas zonas tenían la parte se quita de todas, y si
+no, se pone en todas. Las zonas desactivadas y los botones que no se pueden
+activar (ver más abajo) se quedan como están. Igual que el botón de cada
+zona, cambia lo elegido para este coche y circuito.
+
+El aviso de frenada en sí («ya», o un pitido) suena siempre. La secuencia
+completa está en [Avisos por voz](Avisos-por-voz).
+
+### Botones que no se pueden activar
+
+Cuando dos curvas están muy juntas, puede que no dé tiempo a decirlo todo
+antes del punto de frenada. Entonces el programa quita las partes que no
+caben, de la menos a la más importante:
+
+| Lo que cabe | Lo que se dice |
+|---|---|
+| Aviso completo | Freno, trail y marchas |
+| Aviso medio | Freno y marchas, sin trail |
+| Aviso corto | Solo el freno |
+| Sin información de frenada | Solo la cuenta atrás |
+
+Un botón que no cabe en una zona sale desactivado. Al pasar el ratón por
+encima se ve por qué. Si una parte cabe solo porque la zona anterior está
+desactivada, la explicación lo dice: entonces puede sonar mientras aún se
+frena en esa zona anterior.
+
+### Partes desactivadas en todas las zonas
+
+Los botones **BRAKE**, **TRAIL**, **GEAR** y **COUNTDOWN** de
+**Ajustes > Básico > Qué dice cada aviso** desactivan una parte en todas las
+zonas a la vez. Lo elegido en cada zona se guarda y vuelve al activar otra
+vez esa parte.
+
+## Cambiar el nombre de una zona
+
+Pulsar el lápiz junto al nombre, escribir el nuevo y pulsar Enter (o pulsar
+en cualquier sitio fuera de la caja). Los nombres se guardan por circuito y
+valen para cualquier coche.
+
+Para usar los nombres de la guía de curvas incluida, ver
+[Nombres de las curvas](Vueltas-de-referencia#nombres-de-las-curvas).
+
+## Cómo se guarda lo elegido
+
+Lo elegido en cada zona (activada o no, y Br, Tr, Ge y Cnt) se guarda para
+el coche y el circuito. Vuelve con cualquier vuelta de referencia del mismo
+coche y circuito: cada zona se reconoce por su posición en la pista.
+
+## Filas en gris: a fondo con este coche
+
+Las filas en gris son curvas que otras vueltas de referencia de este
+circuito frenan y la cargada no. Están marcadas como **A fondo con este
+coche**: sin aviso, ni grabación, ni análisis, y sin interruptor ni botones.
+Aun así se pueden seleccionar y cambiarles el nombre.

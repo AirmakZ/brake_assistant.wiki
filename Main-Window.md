@@ -1,6 +1,8 @@
+**English** | [Español](Ventana-principal)
+
 # Main window
 
-Everything the program needs while you drive is on one screen. Secondary
+Everything the program needs while driving is on one screen. Secondary
 functions open in separate windows.
 
 <img src="images/main-window.png" width="1391" alt="Main window">
@@ -40,7 +42,7 @@ card moves or changes size depending on what it shows.
 
 To make the whole interface larger or smaller, use **Settings > Basic >
 Interface size**. **Automatic** uses 100 %, or a smaller size if the window
-does not fit on your screen.
+does not fit on the screen.
 
 ## Theme and language
 

@@ -1,0 +1,89 @@
+[English](Troubleshooting) | **Español**
+
+# Solución de problemas
+
+## Instalación
+
+**Windows muestra «Windows protegió su PC».**
+El instalador no está firmado digitalmente. Pulsar **Más información** y
+después **Ejecutar de todas formas**. Ver [Instalación](Instalación#instalar).
+
+## Conexión con iRacing
+
+**La tarjeta de la sesión se queda en «Buscando iRacing…».**
+iRacing tiene que estar abierto y con una sesión en curso (no basta con los
+menús de iRacing). El programa se conecta solo en unos segundos.
+
+**El asistente se para con «Carga una vuelta de referencia de este coche y circuito».**
+No hay ninguna vuelta de referencia guardada del coche y el circuito de la
+sesión. Hay que descargar una de Garage 61 y cargarla. Ver
+[Vueltas de referencia](Vueltas-de-referencia).
+
+**«La referencia es de otro circuito».**
+La vuelta de referencia cargada es de otro circuito o de otra
+configuración. Hay que cargar la buena, o activar **Ajustes > Básico >
+Cargar automáticamente la vuelta de referencia**.
+
+## Avisos
+
+**No se oye nada.**
+- El volumen de la cabecera puede estar al 0 % o en **Silenciado**.
+- En **Ajustes > Básico > Salida de audio**, **Probar** tiene que hacer
+  sonar «prueba de radio».
+- La zona tiene que estar activada en [Zonas de frenada](Zonas-de-frenada).
+- La vuelta de salida nunca tiene avisos. Ver
+  [Avisos por voz](Avisos-por-voz#vuelta-de-salida).
+
+**El aviso de frenada llega demasiado tarde o demasiado pronto.**
+Hay que calibrar el tiempo de reacción. Ver
+[Calibración del tiempo de reacción](Calibración-del-tiempo-de-reacción).
+Con auriculares o altavoces Bluetooth el retraso es demasiado alto y
+variable: mejor un dispositivo con cable.
+
+**Un aviso solo dice «tres, dos, uno, ya», o solo «ya».**
+La curva está demasiado cerca de la anterior para el aviso completo. Ver
+[Curvas muy juntas](Avisos-por-voz#curvas-muy-juntas).
+
+**Un aviso no sonó y en su lugar sonó «velocidad anormal».**
+El coche llegó a la zona a una velocidad muy distinta de la de la
+referencia. Ver [Velocidad anormal](Avisos-por-voz#velocidad-anormal).
+
+**Una voz añadida no sale en la lista.**
+Le falta una frase o un archivo no es válido. El registro dice cuál. Ver
+[Voces](Voces#añadir-una-voz-propia).
+
+## Análisis
+
+**Análisis de datos está vacío.**
+Todavía no se ha grabado ninguna frenada con la vuelta de referencia
+cargada. Las frenadas aparecen al conducir (o al simular un `.ibt` en modo
+debug).
+
+**Progreso no tiene datos.**
+Tiene que haber una vuelta de referencia cargada y sesiones guardadas con
+el mismo coche y circuito. **Ajustes > Avanzado > Guardar las frenadas al
+terminar** tiene que estar activado.
+
+**Progreso muestra sesiones, pero ninguna vuelta en la gráfica.**
+Una vuelta solo aparece cuando se grabaron todas sus zonas de frenada. Las
+vueltas con una salida de pista o un reset en alguna zona se dejan fuera.
+
+## La ventana
+
+**La ventana no cabe en la pantalla.**
+Poner **Ajustes > Básico > Tamaño de la interfaz** en un valor menor, o usar
+el [modo compacto](Modo-compacto).
+
+## Cualquier otra cosa
+
+**Un aviso o una zona de frenada se comporta raro en un circuito o con un coche.**
+Conviene informarlo como problema de conducción: el paquete permite
+reproducir la sesión exactamente. Para que el paquete pueda incluir la
+telemetría de iRacing, tiene que grabarse mientras se conduce: con el modo
+debug activado, el programa la graba solo; sin él, hay que pulsar **Alt+L**
+en el coche. Ver
+[Problema de conducción](Acerca-de-e-informar-de-un-problema#problema-de-conducción).
+
+**Cualquier otro problema.**
+Conviene informarlo como problema de la aplicación, con el diagnóstico. Ver
+[Problema de la aplicación](Acerca-de-e-informar-de-un-problema#problema-de-la-aplicación).

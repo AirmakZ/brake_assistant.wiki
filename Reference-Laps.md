@@ -1,8 +1,10 @@
+**English** | [Español](Vueltas-de-referencia)
+
 # Reference laps
 
-The reference lap is the lap you compare yourself with. Every braking zone,
-and everything the alerts say about it (braking point, pressure, trail
-braking and gears), comes from this lap. The analysis also measures your
+The reference lap is the lap the driving is compared with. Every braking
+zone, and everything the alerts say about it (braking point, pressure, trail
+braking and gears), comes from this lap. The analysis also measures the
 braking against it.
 
 ## Choosing a good reference lap
@@ -10,14 +12,15 @@ braking against it.
 The quality of the alerts depends directly on the reference lap. Choose a
 lap that is:
 
-- **From the same car and track** you are going to drive, including the
-  same track layout.
+- **From the same car and track** that will be driven, including the same
+  track layout.
 - **Clean**: no incidents and no off-tracks.
 - **Driven in similar conditions**: similar setup, track temperature and
   rubber.
-- **Not too far from your pace.** With a much faster lap you will brake too
-  late, and the analysis will compare you with something still out of
-  reach. A lap a little faster than yours is usually the most useful.
+- **Not too far from the driver's own pace.** With a much faster lap the
+  braking will be too late, and the analysis will compare with something
+  still out of reach. A lap a little faster than one's own is usually the
+  most useful.
 
 ## Downloading a lap from Garage 61
 
@@ -37,13 +40,12 @@ Click **Load…** on the **Reference lap** card of the main window.
 
 - **Drop a new Garage 61 CSV here**: drag the CSV file onto this box, or
   click **Browse…** to select it. The program checks the file before using
-  it and keeps a copy in its `reference_laps` folder, so you can delete the
-  downloaded file afterwards.
-- **Saved laps**: every lap you have loaded before. Filter the list by car
-  and by track with the two drop-down lists (type in the box at the top of
-  each list to find a car or track). The green dot marks the lap in
-  use. If iRacing is connected, the list starts filtered to the session's
-  track.
+  it and keeps a copy in its `reference_laps` folder, so the downloaded file
+  can be deleted afterwards.
+- **Saved laps**: every lap loaded before. Filter the list by car and by
+  track with the two drop-down lists (type in the box at the top of each
+  list to find a car or track). The green dot marks the lap in use. If
+  iRacing is connected, the list starts filtered to the session's track.
 - Select a lap and click **Use this reference** to load it.
 - The bin icon deletes a saved lap from disk. The lap in use cannot be
   deleted.
@@ -69,52 +71,52 @@ lap, and the number of braking zones found in it.
 
 With **Settings > Basic > Load the reference lap automatically** turned on
 (the default), the program checks the loaded lap when it connects to
-iRacing, or when you simulate an `.ibt` file. If the lap is not for that car
+iRacing, or when an `.ibt` file is simulated. If the lap is not for that car
 and track, the program loads:
 
-1. the last lap you used with that car and track, or
+1. the last lap used with that car and track, or
 2. if there is none, the fastest saved lap for that car and track.
 
-When you have laps for several layouts of the same track, the program asks
-which one you are driving:
+When there are laps for several layouts of the same track, the program asks
+which one is being driven:
 
 <img src="images/choose-layout.png" width="560" alt="Which layout window">
 
-If you have no lap for that car and track, the assistant stops and shows
+If there is no lap for that car and track, the assistant stops and shows
 "Load a reference lap for this car and track".
 
 **Open the last reference lap on startup** (also in Settings > Basic) loads
-the last lap you used every time the program starts.
+the last lap used every time the program starts.
 
-## Warning for a lap much faster than yours
+## Warning for a lap much faster than the driver's own
 
-When you load a lap from the **Load reference lap** window, the program
-compares it with your best lap recorded in the program with the same car and
-track. If the reference is more than 3 %
-faster, it shows a warning with the difference and your best time.
+When a lap is loaded from the **Load reference lap** window, the program
+compares it with the best lap recorded in the program with the same car and
+track. If the reference is more than 3 % faster, it shows a warning with the
+difference and the best time.
 
 <img src="images/fast-reference-warning.png" width="480" alt="Warning for a much faster reference lap">
 
-The warning is only advice: the lap stays loaded. Without recorded laps of
-your own for that car and track, there is no warning.
+The warning is only advice: the lap stays loaded. Without recorded laps for
+that car and track, there is no warning.
 
-Your best lap is taken from clean laps only: laps timed by iRacing, without
+The best lap is taken from clean laps only: laps timed by iRacing, without
 incidents, without leaving the track and without going through the pit
 lane.
 
 ## Turn names
 
-The first time you load a lap for a track you have not named yet, the
+The first time a lap is loaded for a track that has no names yet, the
 program can offer the turn names from a guide included with it:
 
 <img src="images/turn-names.png" width="460" alt="Turn names window">
 
 Click **Use these names** to apply them, or **No** to keep the default names
-(Zone 1, Zone 2…). The guide may contain mistakes; you can rename any zone
+(Zone 1, Zone 2…). The guide may contain mistakes; any zone can be renamed
 afterwards in [Braking zones](Braking-Zones). Names are saved per track and
 are used with any car.
 
-If you answer **No**, the program does not ask again for that track. To be
+After answering **No**, the program does not ask again for that track. To be
 asked again, use **Settings > Advanced > Reset turn names import
 decisions**. To stop being asked at all, turn off **Ask for track turn
 names**.

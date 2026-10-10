@@ -1,3 +1,5 @@
+**English** | [Español](Primer-arranque)
+
 # First launch
 
 ## Welcome window and licence
@@ -30,11 +32,11 @@ is dimmed.
 | **Back** (or Left arrow) | Previous step |
 | **Skip tutorial** (or Esc) | Close the tutorial |
 
-If you do not have any data yet, the cards are shown with example data so
-that you can see what each one looks like.
+If there is no data yet, the cards are shown with example data to show
+what each one looks like.
 
 The [Progress](Progress) and [Color thresholds](Color-Thresholds) windows
-have their own short tutorials, shown the first time you open them.
+have their own short tutorials, shown the first time they are opened.
 
 To see all the tutorials again, open **Settings > Basic > Tutorial** and
 click **Show tutorial**.

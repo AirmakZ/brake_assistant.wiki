@@ -1,7 +1,9 @@
+**English** | [Español](Sesiones-anteriores)
+
 # Previous sessions
 
-When a session ends, the program saves the telemetry of every braking. You
-can load any saved session later to review it in
+When a session ends, the program saves the telemetry of every braking. Any
+saved session can be loaded later to review it in
 [Data analysis](Data-Analysis).
 
 ## Opening a previous session
@@ -31,21 +33,21 @@ and track, the program asks how to view it:
 If the session's reference lap is no longer saved and the current one is for
 a different car or track, first load a reference lap for that car and track.
 
-## While you view a previous session
+## While viewing a previous session
 
 The assistant is **on hold**: no alerts and no recording, even if the car is
 moving in iRacing. The [iRacing session](iRacing-Session) card shows the
-date of the session you are viewing.
+date of the session being viewed.
 
 To go back, click the title of the **iRacing session** card. The assistant
 returns to Live and starts recording again.
 
 ## When sessions are saved
 
-A session is saved when the assistant stops recording: when you close the
-program, load another reference lap, open a previous session or start a
-simulation. Leaving the car or closing iRacing does not end the session: if
-you go back on track, the brakings are added to the same session. Only
+A session is saved when the assistant stops recording: when the program is
+closed, another reference lap is loaded, a previous session is opened or a
+simulation starts. Leaving the car or closing iRacing does not end the
+session: if the car goes back on track, the brakings are added to the same session. Only
 sessions with at least one complete braking zone are saved.
 
 Saving can be turned off with **Settings > Advanced > Save brakings when

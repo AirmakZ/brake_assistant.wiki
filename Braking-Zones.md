@@ -1,7 +1,9 @@
+**English** | [Español](Zonas-de-frenada)
+
 # Braking zones
 
 The **Braking zones** card lists every braking zone found in the reference
-lap, with its data and what its alert says. This is where you choose which
+lap, with its data and what its alert says. This is where to choose which
 corners have an alert and what information each alert gives.
 
 <img src="images/braking-zones.png" width="892" alt="Braking zones card">
@@ -21,7 +23,7 @@ corners have an alert and what information each alert gives.
 | **Braking** | Metres the reference brakes for, from pressing the brake until releasing it. |
 | **Decel.** | Deceleration of the reference when braking starts. |
 | **Gap** | Seconds since the previous braking ends. It determines how much of the alert fits before this zone. |
-| **What it says** | The parts of the alert: **Br**, **Tr**, **Ge** and **Cnt** (see below). |
+| **Br**, **Tr**, **Ge**, **Cnt** | The parts of the alert (see below). The smaller chips in the column title change a whole column. |
 
 Hover over a value to see its explanation.
 
@@ -30,9 +32,12 @@ Hover over a value to see its explanation.
 - Use the switch at the start of each row to turn one zone on or off.
 - Use the **All** switch at the top right of the card to turn all zones on or
   off at once.
+- Use the small **Br**, **Tr**, **Ge** and **Cnt** chips in the column title
+  to turn one part of the alert on or off in all the zones at once (see
+  [A whole column at once](#a-whole-column-at-once)).
 
 A zone that is turned off has no alert, but its brakings are still recorded
-and analysed. This is useful for corners you already master.
+and analysed. This is useful for corners already mastered.
 
 ## What each alert says
 
@@ -45,6 +50,23 @@ alert in that zone:
 | **Tr** | Trail braking: long, short or none | "long trail" |
 | **Ge** | Gears to shift down | "Down 3" |
 | **Cnt** | Countdown before the brake signal | "three, two, one" |
+
+With **Br**, **Tr** and **Ge** all removed, the zone has no braking
+information but keeps the countdown, if **Cnt** is on.
+
+### A whole column at once
+
+The smaller **Br**, **Tr**, **Ge** and **Cnt** chips in the column title
+turn that part on or off in all the zones that are turned on:
+
+- green: every zone has that part;
+- off: no zone has it;
+- dashed green border: only some zones have it.
+
+Clicking a chip removes the part from all those zones if every one had it,
+and otherwise adds it to all of them. Zones that are turned off, and chips
+that cannot be turned on (see below), are left as they are. Like the chip in
+each zone, this changes the choice saved for this car and track.
 
 The brake signal itself ("brake", or a beep) always plays. See
 [Voice alerts](Voice-Alerts) for the full sequence.
@@ -60,19 +82,19 @@ that do not fit, from the least to the most important:
 | Full alert | Brake, trail and gears |
 | Medium alert | Brake and gears, no trail |
 | Short alert | Brake only |
-| No braking information | Beeps only |
+| No braking information | Countdown only |
 
 A chip that does not fit in a zone is shown disabled. Hover over it to see
 why. If a part fits only because the previous zone is turned off, the
-tooltip says so: it may then be heard while you are still braking in that
-previous zone.
+tooltip says so: it may then be heard while still braking in that previous
+zone.
 
 ### Parts turned off for all zones
 
 The chips **BRAKE**, **TRAIL**, **GEAR** and **COUNTDOWN** in
 **Settings > Basic > What each alert says** turn a part off in all zones at
-once. What you chose in each zone is kept and comes back when you turn the
-part on again.
+once. The choice made in each zone is kept and comes back when the part is
+turned on again.
 
 ## Renaming a zone
 
@@ -83,9 +105,9 @@ any car.
 To use the names from the included turn guide, see
 [Turn names](Reference-Laps#turn-names).
 
-## How your choices are saved
+## How the choices are saved
 
-What you choose in each zone (on or off, and Br, Tr, Ge and Cnt) is saved for
+The choice made in each zone (on or off, and Br, Tr, Ge and Cnt) is saved for
 the car and track. It comes back with any reference lap of the same car and
 track: each zone is matched by its position on the track.
 
@@ -93,5 +115,5 @@ track: each zone is matched by its position on the track.
 
 Rows in grey are corners that other reference laps of this track brake and
 the loaded one does not. They are marked **Flat out with this car**: no
-alert, recording or analysis, and no switch or chips. You can still select
-and rename them.
+alert, recording or analysis, and no switch or chips. They can still be
+selected and renamed.

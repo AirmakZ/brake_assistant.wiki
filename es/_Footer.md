@@ -1,0 +1,1 @@
+[Descargar la última versión](https://github.com/AirmakZ/brake_assistant/releases) · [Informar de un problema](https://github.com/AirmakZ/brake_assistant/issues) · Brake Assistant es un proyecto independiente, sin relación con iRacing ni con Garage 61.

@@ -1,3 +1,5 @@
+**English** | [Español](Solución-de-problemas)
+
 # Troubleshooting
 
 ## Installation
@@ -9,8 +11,8 @@ anyway**. See [Installation](Installation#installing).
 ## Connection with iRacing
 
 **The session card stays on "Looking for iRacing…".**
-iRacing must be running and you must be in a session (not just in the iRacing
-menus). The program connects automatically within a few seconds.
+iRacing must be running with a session joined (the iRacing menus are not
+enough). The program connects automatically within a few seconds.
 
 **The assistant stops with "Load a reference lap for this car and track".**
 There is no saved reference lap for the session's car and track. Download one
@@ -24,14 +26,14 @@ one, or turn on **Settings > Basic > Load the reference lap automatically**.
 
 **I hear nothing.**
 - Check the volume in the header: it may be at 0 % or **Muted**.
-- Check **Settings > Basic > Audio output** and click **Test**: you should
-  hear "radio check".
+- Check **Settings > Basic > Audio output** and click **Test**: it should
+  play "radio check".
 - Check that the zone is turned on in [Braking zones](Braking-Zones).
 - The out lap never has alerts. See
   [Voice alerts](Voice-Alerts#out-lap).
 
 **The brake signal arrives too late or too early.**
-Calibrate your reaction time. See
+Calibrate the reaction time. See
 [Reaction time calibration](Reaction-Time-Calibration). With Bluetooth
 headphones or speakers the delay is too high and varies: use a wired device.
 
@@ -40,12 +42,12 @@ The corner is too close to the previous one for the full alert. See
 [Corners close together](Voice-Alerts#corners-close-together).
 
 **An alert did not play and I heard "abnormal speed".**
-You arrived at the zone at a speed very different from the reference. See
+The car arrived at the zone at a speed very different from the reference. See
 [Abnormal speed](Voice-Alerts#abnormal-speed).
 
 **A voice I added is not in the list.**
 It is missing a phrase or a file is not valid. The log says which one. See
-[Voices](Voices#adding-your-own-voice).
+[Voices](Voices#adding-a-custom-voice).
 
 ## Analysis
 
@@ -72,8 +74,9 @@ Set **Settings > Basic > Interface size** to a smaller value, or use
 
 **An alert or a braking zone behaves strangely on a track or with a car.**
 Report it as a driving problem: the package lets the session be reproduced
-exactly. Record the iRacing telemetry with **Alt+L** in the car so that the
-package can include it. See
+exactly. For the package to include the iRacing telemetry, it has to be
+recorded while driving: with debug mode on, the program records it
+automatically; without it, press **Alt+L** in the car. See
 [Driving problem](About-and-Diagnostics#driving-problem).
 
 **Any other problem.**

@@ -1,6 +1,8 @@
+**English** | [Español](Progreso)
+
 # Progress
 
-The **Progress** window shows your evolution session by session with the
+The **Progress** window shows the evolution session by session with the
 car and track of the loaded reference lap. All sessions are compared with
 that reference lap, including those recorded with another lap of the same
 car and track.
@@ -24,35 +26,35 @@ reference lap time:
 
 | Line | Meaning |
 |---|---|
-| **Best lap** (solid) | Your best complete lap of the session. |
-| **Typical lap** (dashed) | The median of your complete laps. |
-| **Consistency** (band) | The space between the two. The narrower the band, the more consistent you are. |
+| **Best lap** (solid) | The best complete lap of the session. |
+| **Typical lap** (dashed) | The median of the complete laps. |
+| **Consistency** (band) | The space between the two. The narrower the band, the more consistent the driving. |
 
 A lap counts as complete when every braking zone of the lap was recorded.
-Under each date you can see how many laps the session had.
+Under each date is the number of laps the session had.
 
-Vertical dashed lines and the times of earlier reference laps mark where you
-changed reference lap: see [Changing the reference lap](#changing-the-reference-lap).
+Vertical dashed lines and the times of earlier reference laps mark where the
+reference lap changed: see [Changing the reference lap](#changing-the-reference-lap).
 
 ## Summary
 
 | Item | Description |
 |---|---|
-| **Best lap** | Your best lap in the selected range, with its date, its difference from the reference and the improvement since the first session. |
+| **Best lap** | The best lap in the selected range, with its date, its difference from the reference and the improvement since the first session. |
 | **Typical lap** | The typical lap of the last session, and the value before. |
-| **Consistency (braking point)** | How much your braking point varies from lap to lap, in metres (median of the corners). |
-| **Reaction to the voice** | Your median reaction time to the brake signal. |
-| **Next goal** | The corner where you lose the most time per lap, and the main reason, for example "You release the brake 2.0 s later." |
+| **Consistency (braking point)** | How much the braking point varies from lap to lap, in metres (median of the corners). |
+| **Reaction to the voice** | The median reaction time to the brake signal. |
+| **Next goal** | The corner where the most time is lost per lap, and the main reason, for example "You release the brake 2.0 s later." |
 
 ## By corner
 
 The table shows the time lost per lap in each corner (median), session by
 session, coloured with the [color thresholds](Color-Thresholds). The
 **Trend** column compares the latest sessions with the earlier ones: ▼ means
-you lose less time than before.
+less time lost than before.
 
-The two rows at the bottom show, per session, your **Consistency** (± m)
-and your **Reaction to the voice** (s).
+The two rows at the bottom show, per session, the **Consistency** (± m)
+and the **Reaction to the voice** (s).
 
 Click a corner to see its evolution below. The chart icon at the end of
 each row opens all the brakings of that corner in the selected sessions, one
@@ -75,14 +77,14 @@ Under each chart, a word sums up the trend:
 
 ## Changing the reference lap
 
-As you get faster, it is usual to move to a faster reference lap. Progress
+With more pace, it is usual to move to a faster reference lap. Progress
 keeps measuring every session against the reference lap loaded now, so that
-the evolution stays comparable, and marks where you changed:
+the evolution stays comparable, and marks where the reference changed:
 
 | Mark | Where | Meaning |
 |---|---|---|
-| Vertical dashed line | **Difference from the reference**, **By corner** and **Zone evolution** | From this session on, you drove with another reference lap. In the first chart, its lap time is shown at the top: "new ref. 1:48.142". |
-| Horizontal dashed line | **Difference from the reference** | The lap time of an earlier reference compared with the loaded one, over the sessions you drove with it, for example "+1.98 s · ref. Erik Brandt". It shows what you were aiming at then. |
+| Vertical dashed line | **Difference from the reference**, **By corner** and **Zone evolution** | From this session on, the sessions were driven with another reference lap. In the first chart, its lap time is shown at the top: "new ref. 1:48.142". |
+| Horizontal dashed line | **Difference from the reference** | The lap time of an earlier reference compared with the loaded one, over the sessions driven with it, for example "+1.98 s · ref. Erik Brandt". It shows the target at that time. |
 
 Hover over a session in **Difference from the reference** or over a date
 in **By corner** to see which reference lap it was recorded with.

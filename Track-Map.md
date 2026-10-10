@@ -1,7 +1,9 @@
+**English** | [Español](Mapa-del-circuito)
+
 # Track map
 
 The **Track map** card draws the track of the reference lap with its braking
-zones and, while you drive, the position of your car.
+zones and, while driving, the position of the car.
 
 <img src="images/track-map.png" width="526" alt="Track map">
 
@@ -13,7 +15,7 @@ zones and, while you drive, the position of your car.
 | Numbered circles | Each braking zone, with its number from the [Braking zones](Braking-Zones) list. |
 | Coloured segments | The stretch where the reference brakes in each zone. |
 | Chequered line and arrow | The start/finish line and the direction of travel. |
-| Orange dot | Your car. |
+| Orange dot | The car. |
 | Grey segments | Corners that other reference laps of this track brake and the loaded one does not ("flat out with this car"). |
 
 ## Using the map

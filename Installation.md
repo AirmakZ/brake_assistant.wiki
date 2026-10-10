@@ -1,3 +1,5 @@
+**English** | [Español](Instalación)
+
 # Installation
 
 ## Requirements
@@ -25,9 +27,9 @@ need administrator rights. It is placed in
 When the installation finishes, the program opens the
 [welcome window](First-Launch).
 
-## Where your data is kept
+## Where the data is kept
 
-Your settings, reference laps, recorded sessions and logs are stored
+The settings, reference laps, recorded sessions and logs are stored
 separately from the program, in:
 
 ```
@@ -40,11 +42,11 @@ Updates replace the program folder but never touch this folder. See
 ## Updating
 
 When a new version is available, the program offers it on startup and can
-download and install it for you. See [Updates](Updates).
+download and install it. See [Updates](Updates).
 
 ## Uninstalling
 
 Uninstall Brake Assistant from **Windows Settings > Apps > Installed apps**.
-The uninstaller asks whether to delete your data folder as well. Answer
-**No** if you plan to install the program again: your settings, reference
-laps and sessions will be there when you do.
+The uninstaller asks whether to delete the data folder as well. Answer
+**No** if the program will be installed again: the settings, reference laps
+and sessions will still be there.

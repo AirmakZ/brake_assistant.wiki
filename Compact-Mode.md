@@ -1,3 +1,5 @@
+**English** | [Español](Modo-compacto)
+
 # Compact mode
 
 Compact mode shrinks the program to a small window with only the

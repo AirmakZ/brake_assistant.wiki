@@ -1,12 +1,13 @@
+**English** | [Español](Cómo-funcionan-los-avisos)
+
 # How the alerts work
 
-Before each braking zone, the assistant tells you by voice how the
-[reference lap](Reference-Laps) brakes in that corner, and then tells you
-when to brake. This page explains what you hear and how to use it while
-driving.
+Before each braking zone, the assistant says by voice how the
+[reference lap](Reference-Laps) brakes in that corner, and then says when
+to brake. This page explains what plays and how to use it while driving.
 
 The drawings show a straight and a right-hand corner. The green rectangle is
-your car. They are not to scale, but the timing is: each stretch of track
+the car. They are not to scale, but the timing is: each stretch of track
 takes as long to drive as the part of the alert that plays there.
 
 ## The three parts of an alert
@@ -24,18 +25,18 @@ Every alert has three parts, always in this order:
 
 <img src="images/alert-message.png" width="1031" alt="The message plays on the orange stretch of track: «Brake 70, long trail, down 2»">
 
-A few seconds before the braking point, a short message tells you three
-things about the reference in this corner, for example "Brake 70, long
-trail, down 2":
+A few seconds before the braking point, a short message gives three things
+about the reference in this corner, for example "Brake 70, long trail,
+down 2":
 
-| Part | Example | What it tells you |
+| Part | Example | What it says |
 |---|---|---|
 | [Braking intensity](#braking-intensity) | "Brake 70" | How hard to press the brake |
 | [Trail braking](#trail-braking) | "long trail" | How to release the brake into the corner |
 | [Gears](#gears) | "Down 2" | How many gears to shift down |
 
-The message ends 1.5 seconds before the countdown starts, so that you have
-time to take it in.
+The message ends 1.5 seconds before the countdown starts, leaving time to
+take it in.
 
 ### Braking intensity
 
@@ -54,7 +55,7 @@ rise of the pedal.
 How the reference releases the brake into the corner, from the pressure
 peak to the apex:
 
-| You hear | The reference releases the brake |
+| It says | The reference releases the brake |
 |---|---|
 | "long trail" | Slowly: at least half of the braking happens after the peak |
 | "short trail" | Quickly: at least a fifth of the braking happens after the peak |
@@ -64,11 +65,11 @@ peak to the apex:
 
 <img src="images/alert-gears.png" width="1031" alt="Reference gears: from 5th to 3rd is «down 2»">
 
-How many gears the reference shifts down, **not the gear you have to
-select**. If the reference goes from 5th to 3rd, you hear "Down 2". It goes
-from "Down 1" to "Down 6", or "Stay in gear" when no shift is needed.
+How many gears the reference shifts down, **not the gear to select**. If the
+reference goes from 5th to 3rd, it says "Down 2". It goes from "Down 1" to
+"Down 6", or "Stay in gear" when no shift is needed.
 
-The count assumes that you arrive at the corner in the same gear as the
+The count assumes that the car arrives at the corner in the same gear as the
 reference.
 
 ## Countdown
@@ -81,24 +82,24 @@ one", half a second apart. It can be spoken or played as beeps (see
 
 ## Brake signal
 
-<img src="images/alert-brake.png" width="1031" alt="The car reaches the braking point and hears «brake!»">
+<img src="images/alert-brake.png" width="1031" alt="The car reaches the braking point and «brake!» plays">
 
 "Brake" means brake now. The white line is the point where the reference
 starts braking, and the red area is its braking, which goes on into the
 corner.
 
-The signal plays a little before the braking point, as much as you take to
-react, so that you press the pedal where the reference pressed it. For it to
-arrive at the right moment, [calibrate your reaction
+The signal plays a little before the braking point, as much as it takes to
+react, so that the pedal is pressed where the reference pressed it. For it
+to arrive at the right moment, [calibrate the reaction
 time](Reaction-Time-Calibration). While the countdown runs, the program also
-follows your speed: see
+follows the car's speed: see
 [How the timing is calculated](Voice-Alerts#how-the-timing-is-calculated).
 
 ## Choosing what plays in each corner
 
 The sequence repeats at every corner of the lap. In
-[Braking zones](Braking-Zones) you choose, for each corner, which parts
-play:
+[Braking zones](Braking-Zones), each corner has its own choice of which
+parts play:
 
 | Chip | Part |
 |---|---|

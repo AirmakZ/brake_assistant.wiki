@@ -1,3 +1,5 @@
+**English** | [Español](Actualizaciones)
+
 # Updates
 
 ## Automatic check
@@ -13,7 +15,7 @@ When a new version exists, it shows this window:
 
 | Button | Action |
 |---|---|
-| **Download and install** | Downloads the installer, closes the program, installs the new version and opens it again. Your data is kept. |
+| **Download and install** | Downloads the installer, closes the program, installs the new version and opens it again. The data is kept. |
 | **Later** | Closes the window. The version is offered again on the next start. |
 | **Skip this version** | This version is not offered again. Later versions are. |
 
@@ -28,9 +30,9 @@ date ✓** or the new version available.
 
 All versions are published on the
 [releases page](https://github.com/AirmakZ/brake_assistant/releases). Download
-the installer and run it over the installed version: your data is kept.
+the installer and run it over the installed version: the data is kept.
 
-## Your data during an update
+## The data during an update
 
-Updates replace only the program folder. Your settings, reference laps and
+Updates replace only the program folder. The settings, reference laps and
 sessions, in the [data folder](Data-Folder), are never touched.
