@@ -16,9 +16,14 @@ La ventana muestra:
 - el enlace **Licencia y componentes de terceros**, que abre la ventana de
   bienvenida con la licencia completa.
 
+Brake Assistant es gratuito y no desbloquea nada a cambio de dinero. Para
+apoyarlo, **Apoya este proyecto gratuito** abre su página en
+[Ko-fi](https://ko-fi.com/L5Q328FPL9), donde se puede donar sin crear una
+cuenta. Las versiones beta no muestran este botón.
+
 | Botón | Acción |
 |---|---|
-| **Abrir carpeta** | Abre la [carpeta de datos](Carpeta-de-datos) en el Explorador de Windows. |
+| **Abrir carpeta de datos** | Abre la [carpeta de datos](Carpeta-de-datos) en el Explorador de Windows. |
 | **Informar de un problema…** | Prepara lo necesario para informar de un problema (ver más abajo). |
 | **Buscar actualizaciones** | Mira si hay una versión nueva. Ver [Actualizaciones](Actualizaciones). |
 

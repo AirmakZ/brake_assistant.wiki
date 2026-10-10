@@ -16,9 +16,14 @@ The window shows:
 - the **Licence and third-party components** link, which opens the welcome
   window with the full licence.
 
+Brake Assistant is free and unlocks nothing in exchange for money. To support
+it, **Support this free project** opens its page on
+[Ko-fi](https://ko-fi.com/L5Q328FPL9), where a donation can be made without
+an account. Beta versions do not show this button.
+
 | Button | Action |
 |---|---|
-| **Open folder** | Opens the [data folder](Data-Folder) in Windows Explorer. |
+| **Open data folder** | Opens the [data folder](Data-Folder) in Windows Explorer. |
 | **Report a problem…** | Prepares what is needed to report a problem (see below). |
 | **Check for updates** | Checks whether a new version exists. See [Updates](Updates). |
 
