@@ -28,7 +28,7 @@ De izquierda a derecha:
 | Nombre y versión | La versión instalada. |
 | **Salida de audio** | El dispositivo por el que suenan los avisos, el driver de audio y su retraso. Se cambia en [Ajustes](Ajustes#audio). |
 | **Volumen** | El volumen del asistente. Al pulsarlo sale un deslizador. Silenciado, muestra **Silenciado**. El volumen también se cambia con los [atajos de volumen](Atajos-de-volumen). |
-| **Voz** | La voz que dice los avisos. Al pulsarla se elige otra en un menú. Muestra **Desactivada** cuando la voz está desactivada y **Sin voz** cuando no encuentra ninguna voz válida. |
+| **Voz** | La voz que dice los avisos, con su idioma junto al nombre (ver [Voces](Voces#idioma-de-la-voz)). Al pulsarla se elige otra en un menú. Muestra **Desactivada** cuando la voz está desactivada y **Sin voz** cuando no encuentra ninguna voz válida. |
 | **Ajustes** | Abre la ventana de [Ajustes](Ajustes). |
 | **Logs** | Abre el registro de la sesión. Solo en [modo debug](Modo-debug). |
 | **Acerca de** | Versión, carpetas de datos, informar de un problema y actualizaciones. Ver [Acerca de e informar de un problema](Acerca-de-e-informar-de-un-problema). |

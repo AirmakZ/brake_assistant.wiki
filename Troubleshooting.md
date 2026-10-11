@@ -49,6 +49,10 @@ The car arrived at the zone at a speed very different from the reference. See
 It is missing a phrase or a file is not valid. The log says which one. See
 [Voices](Voices#adding-a-custom-voice).
 
+**A voice I added does not show its language.**
+Its folder has no `voice.toml` file, or the code in it is not valid (the log
+says why). See [Voice language](Voices#voice-language).
+
 ## Analysis
 
 **Data analysis is empty.**

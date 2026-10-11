@@ -45,7 +45,7 @@ day, and **Advanced**, with everything else.
 | Setting | Description |
 |---|---|
 | **Voice** | Turns the voice on or off. Without voice, the countdown and the brake signal play as beeps and there is no braking information. |
-| **Race engineer** | The voice that speaks. The speaker button plays a sample. **Folder** opens the folder for custom voices. See [Voices](Voices). |
+| **Race engineer** | The voice that speaks, with its language next to the name. The speaker button plays a sample. **Folder** opens the folder for custom voices. See [Voices](Voices). |
 
 ### Volume shortcuts
 

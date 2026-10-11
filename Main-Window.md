@@ -28,7 +28,7 @@ From left to right:
 | Name and version | The version installed. |
 | **Audio output** | The device the alerts play on, the audio driver and its delay. Change it in [Settings](Settings#audio). |
 | **Volume** | Assistant volume. Click it to show a slider. When muted, it shows **Muted**. The volume can also be changed with [volume shortcuts](Volume-Shortcuts). |
-| **Voice** | The voice that speaks the alerts. Click it to choose another voice from a menu. It shows **Off** when the voice is turned off and **No voice** when no valid voice is found. |
+| **Voice** | The voice that speaks the alerts, with its language next to the name (see [Voices](Voices#voice-language)). Click it to choose another voice from a menu. It shows **Off** when the voice is turned off and **No voice** when no valid voice is found. |
 | **Settings** | Opens the [Settings](Settings) window. |
 | **Logs** | Opens the session log. Only in [debug mode](Debug-Mode). |
 | **About** | Version, data folders, reporting a problem and updates. See [About and reporting a problem](About-and-Diagnostics). |

@@ -3,8 +3,8 @@
 # Voices
 
 The alerts and the race engineer announcements are spoken by a voice. The
-program includes voices in English and in Spanish, and custom voices can be
-added.
+program includes voices in English, Spanish and Catalan, and custom voices can
+be added.
 
 ## Choosing a voice
 
@@ -16,8 +16,12 @@ Choose the voice in either of these places:
   plays a sample.
 - The **Voice** menu in the header of the main window.
 
+Each voice shows the language it speaks next to its name, for example
+**George (English)** or **Enric (Català)**.
+
 Without a choice, the program uses the default voice for the interface
-language.
+language. If that voice is not available, it uses another voice that speaks
+the interface language (see [Voice language](#voice-language)).
 
 To turn the voice off, use **Settings > Basic > Voice**. The countdown and the
 brake signal then play as beeps.
@@ -32,7 +36,10 @@ A voice is a folder with one `.wav` file for each phrase the program says.
 2. Create a folder named `voices_<name>`, for example `voices_john`.
 3. Put inside it one `.wav` file per phrase, named `<name>_<phrase>.wav`, for
    example `john_brake_50.wav`.
-4. Restart the program. The voice appears in the list as "John".
+4. Optionally, add a `voice.toml` file with its language (see
+   [Voice language](#voice-language)).
+5. Restart the program. The voice appears in the list as "John", or as
+   "John (English)" with its language.
 
 The voice is offered only if it has every required phrase and every file is
 valid. If something is missing or wrong, the voice is not offered and the
@@ -41,7 +48,33 @@ log says which file and why.
 If a custom voice has the same name as one included with the program, the
 custom one is used.
 
+### Voice language
+
+To show the language next to the name, put a `voice.toml` file in the voice
+folder with this line:
+
+```toml
+language = "en"
+```
+
+- Use the ISO 639 code of the language: `en`, `es`, `ca`, `fr`, `de`…
+- To name a regional variant, add the region: `en-GB` shows
+  "British English".
+- The language is shown in that language: "English", "Español", "Català".
+- Lines that start with `#` are comments. The voices included with the
+  program have their own `voice.toml`, which can be copied as an example.
+
+Without the file the voice is still offered, with just its name. The same
+happens if the code is not valid, and then the log says why.
+
+The language also helps to choose the voice when none is chosen: if the
+default voice for the interface language is missing, a voice that speaks
+that language is used.
+
 ### Phrases
+
+The file names are always the same, in any language. These are the phrases
+of a voice in English:
 
 | File suffix | Phrase |
 |---|---|

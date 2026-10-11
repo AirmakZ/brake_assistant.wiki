@@ -45,7 +45,7 @@ configura el primer día, y **Avanzado**, con todo lo demás.
 | Ajuste | Descripción |
 |---|---|
 | **Voz** | Activa o desactiva la voz. Sin voz, la cuenta atrás y el aviso de frenada suenan como pitidos y no hay información de frenada. |
-| **Ingeniero de pista** | La voz que habla. El botón del altavoz hace sonar una muestra. **Carpeta** abre la carpeta de las voces propias. Ver [Voces](Voces). |
+| **Ingeniero de pista** | La voz que habla, con su idioma junto al nombre. El botón del altavoz hace sonar una muestra. **Carpeta** abre la carpeta de las voces propias. Ver [Voces](Voces). |
 
 ### Atajos de volumen
 

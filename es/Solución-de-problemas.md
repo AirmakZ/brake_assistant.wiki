@@ -52,6 +52,10 @@ referencia. Ver [Velocidad anormal](Avisos-por-voz#velocidad-anormal).
 Le falta una frase o un archivo no es válido. El registro dice cuál. Ver
 [Voces](Voces#añadir-una-voz-propia).
 
+**Una voz añadida no muestra su idioma.**
+Su carpeta no tiene el archivo `voice.toml`, o el código que pone no es
+válido (el registro dice por qué). Ver [Idioma de la voz](Voces#idioma-de-la-voz).
+
 ## Análisis
 
 **Análisis de datos está vacío.**

@@ -3,7 +3,7 @@
 # Voces
 
 Los avisos y los anuncios del ingeniero de pista los dice una voz. El
-programa trae voces en inglés y en español, y se pueden añadir otras.
+programa trae voces en inglés, español y catalán, y se pueden añadir otras.
 
 ## Elegir una voz
 
@@ -15,8 +15,12 @@ La voz se elige en cualquiera de estos dos sitios:
   al lado hace sonar una muestra.
 - El menú **Voz** de la cabecera de la ventana principal.
 
+Cada voz muestra junto a su nombre el idioma en que habla, por ejemplo
+**Paco (Español)** o **Enric (Català)**.
+
 Si no se elige ninguna, el programa usa la voz por defecto del idioma de la
-interfaz.
+interfaz. Si esa voz no está, usa otra que hable el idioma de la interfaz
+(ver [Idioma de la voz](#idioma-de-la-voz)).
 
 La voz se desactiva con **Ajustes > Básico > Voz**. Entonces la cuenta atrás
 y el aviso de frenada suenan como pitidos.
@@ -32,7 +36,10 @@ programa.
 2. Crear una carpeta llamada `voices_<nombre>`, por ejemplo `voices_juan`.
 3. Meter dentro un archivo `.wav` por frase, llamado `<nombre>_<frase>.wav`,
    por ejemplo `juan_brake_50.wav`.
-4. Volver a arrancar el programa. La voz sale en la lista como «Juan».
+4. Si se quiere, añadir un archivo `voice.toml` con su idioma (ver
+   [Idioma de la voz](#idioma-de-la-voz)).
+5. Volver a arrancar el programa. La voz sale en la lista como «Juan», o
+   como «Juan (Español)» con su idioma.
 
 La voz solo se ofrece si tiene todas las frases obligatorias y todos los
 archivos son válidos. Si falta algo o algo está mal, la voz no se ofrece y
@@ -40,6 +47,29 @@ el registro dice qué archivo y por qué.
 
 Si una voz propia se llama igual que una de las que trae el programa, se
 usa la propia.
+
+### Idioma de la voz
+
+Para que se vea el idioma junto al nombre, se pone en la carpeta de la voz
+un archivo `voice.toml` con esta línea:
+
+```toml
+language = "es"
+```
+
+- Se usa el código ISO 639 del idioma: `es`, `en`, `ca`, `fr`, `de`…
+- Para indicar una variante regional, se añade la región: `en-GB` se
+  muestra como «British English».
+- El idioma se muestra en ese mismo idioma: «English», «Español», «Català».
+- Las líneas que empiezan por `#` son comentarios. Las voces que trae el
+  programa tienen su propio `voice.toml`, que se puede copiar como ejemplo.
+
+Sin el archivo la voz se sigue ofreciendo, solo con su nombre. Lo mismo pasa
+si el código no es válido, y entonces el registro dice por qué.
+
+El idioma también sirve para elegir la voz cuando no se ha elegido ninguna:
+si falta la voz por defecto del idioma de la interfaz, se usa una que hable
+ese idioma.
 
 ### Frases
 
