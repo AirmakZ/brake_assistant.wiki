@@ -19,7 +19,9 @@ When a new version exists, it shows this window:
 | **Later** | Closes the window. The version is offered again on the next start. |
 | **Skip this version** | This version is not offered again. Later versions are. |
 
-The window lists what is new in the version.
+The window lists what is new in the version, and in every version
+released since the installed one, so nothing is missed when a version is
+skipped.
 
 ## Checking manually
 

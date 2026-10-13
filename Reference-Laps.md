@@ -45,8 +45,15 @@ Click **Load…** on the **Reference lap** card of the main window.
 - **Saved laps**: every lap loaded before. Filter the list by car and by
   track with the two drop-down lists (type in the box at the top of each
   list to find a car or track). The green dot marks the lap in use. If
-  iRacing is connected, the list starts filtered to the session's track.
+  iRacing is connected, the list starts filtered to the session's car and
+  track layout. If that car has no lap there, all the laps of the track are
+  shown, to choose one by hand.
 - Select a lap and click **Use this reference** to load it.
+- With iRacing connected, the file check also compares the lap with the
+  session: **Session track** and **Session car**. If they do not match, they
+  are shown in amber, but the lap can still be used: the program remembers
+  it for that car and track in the next sessions (see
+  [When the names do not match](#when-the-names-do-not-match)).
 - The bin icon deletes a saved lap from disk. The lap in use cannot be
   deleted.
 - **Open folder** opens the `reference_laps` folder in Windows Explorer.
@@ -82,8 +89,24 @@ which one is being driven:
 
 <img src="images/choose-layout.png" width="560" alt="Which layout window">
 
+The program knows the exact layout of each iRacing session (Spa Endurance
+or Grand Prix Pits, Le Mans 24 Heures or Historic), and only uses a lap of
+that layout, never one of another layout of similar length.
+
 If there is no lap for that car and track, the assistant stops and shows
 "Load a reference lap for this car and track".
+
+### When the names do not match
+
+iRacing and Garage 61 sometimes name a car or a track differently (for
+example, **Mazda MX-5 Cup** in iRacing and **Global Mazda MX-5 Cup** in
+Garage 61). Then the program does not find the lap by itself, although it is
+saved. Load it once by hand with **Load…** while the iRacing session is
+open: the program remembers it, and from then on loads it automatically for
+that car and track.
+
+The same works to use, on purpose, a lap of another car or layout: load it
+by hand in the session. To change it, load another one by hand.
 
 **Open the last reference lap on startup** (also in Settings > Basic) loads
 the last lap used every time the program starts.

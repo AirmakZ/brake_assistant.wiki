@@ -19,6 +19,12 @@ No hay ninguna vuelta de referencia guardada del coche y el circuito de la
 sesión. Hay que descargar una de Garage 61 y cargarla. Ver
 [Vueltas de referencia](Vueltas-de-referencia).
 
+**El programa no encuentra una vuelta guardada del mismo coche y circuito.**
+iRacing y Garage 61 pueden llamar de forma distinta al coche o al circuito.
+Hay que cargar la vuelta a mano con **Cargar…** con la sesión de iRacing
+abierta: el programa la recuerda para las próximas sesiones. Ver
+[Vueltas de referencia](Vueltas-de-referencia#cuando-los-nombres-no-coinciden).
+
 **«La referencia es de otro circuito».**
 La vuelta de referencia cargada es de otro circuito o de otra
 configuración. Hay que cargar la buena, o activar **Ajustes > Básico >

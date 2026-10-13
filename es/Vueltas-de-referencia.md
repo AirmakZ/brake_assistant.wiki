@@ -47,8 +47,16 @@ principal.
   filtra por coche y por circuito con los dos desplegables (escribiendo en
   la caja de arriba de cada lista se busca un coche o un circuito). El punto
   verde marca la vuelta en uso. Si iRacing está conectado, la lista empieza
-  filtrada por el circuito de la sesión.
+  filtrada por el coche y la configuración del circuito de la sesión. Si ese
+  coche no tiene ninguna vuelta allí, salen todas las del circuito, para
+  elegir una a mano.
 - Para cargar una vuelta: elegirla y pulsar **Usar esta referencia**.
+- Con iRacing conectado, la comprobación del archivo también compara la
+  vuelta con la sesión: **Circuito de la sesión** y **Coche de la sesión**.
+  Si no coinciden salen en ámbar, pero la vuelta se puede usar igualmente:
+  el programa la recuerda para ese coche y circuito en las próximas
+  sesiones (ver
+  [Cuando los nombres no coinciden](#cuando-los-nombres-no-coinciden)).
 - La papelera borra del disco una vuelta guardada. La vuelta en uso no se
   puede borrar.
 - **Abrir carpeta** abre la carpeta `reference_laps` en el Explorador de
@@ -86,8 +94,25 @@ pregunta cuál se está conduciendo:
 
 <img src="images/es/choose-layout.png" width="560" alt="Ventana ¿Qué configuración?">
 
+El programa sabe la configuración exacta de cada sesión de iRacing (Spa
+Endurance o Grand Prix Pits, Le Mans 24 Heures o Historic) y solo usa una
+vuelta de esa configuración, nunca la de otra de longitud parecida.
+
 Si no hay ninguna vuelta de ese coche y circuito, el asistente se para y
 muestra «Carga una vuelta de referencia de este coche y circuito».
+
+### Cuando los nombres no coinciden
+
+iRacing y Garage 61 a veces llaman de forma distinta a un coche o a un
+circuito (por ejemplo, **Mazda MX-5 Cup** en iRacing y **Global Mazda MX-5
+Cup** en Garage 61). Entonces el programa no encuentra la vuelta por sí
+solo, aunque esté guardada. Hay que cargarla una vez a mano con **Cargar…**
+con la sesión de iRacing abierta: el programa la recuerda y, desde
+entonces, la carga sola para ese coche y circuito.
+
+Lo mismo sirve para usar a propósito la vuelta de otro coche o de otra
+configuración: cargarla a mano en la sesión. Para cambiarla, cargar otra a
+mano.
 
 **Abrir la última vuelta de referencia al arrancar** (también en Ajustes >
 Básico) carga la última vuelta usada cada vez que arranca el programa.

@@ -19,7 +19,8 @@ Cuando hay una versión nueva, muestra esta ventana:
 | **Más tarde** | Cierra la ventana. La versión se vuelve a ofrecer en el próximo arranque. |
 | **Saltar esta versión** | Esta versión no se vuelve a ofrecer. Las siguientes sí. |
 
-La ventana enumera las novedades de la versión.
+La ventana enumera las novedades de la versión y de todas las publicadas
+desde la instalada, así que no se pierde nada al saltarse una versión.
 
 ## Buscar a mano
 
