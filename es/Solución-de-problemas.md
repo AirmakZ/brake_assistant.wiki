@@ -16,7 +16,8 @@ menús de iRacing). El programa se conecta solo en unos segundos.
 
 **El asistente se para con «Carga una vuelta de referencia de este coche y circuito».**
 No hay ninguna vuelta de referencia guardada del coche y el circuito de la
-sesión. Hay que descargar una de Garage 61 y cargarla. Ver
+sesión. Hay que descargar una de Garage 61 y cargarla, o cambiar a un coche
+y circuito que la tengan: el programa la elige solo. Ver
 [Vueltas de referencia](Vueltas-de-referencia).
 
 **El programa no encuentra una vuelta guardada del mismo coche y circuito.**

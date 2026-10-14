@@ -24,6 +24,7 @@ próxima vez que arranque.
 | Botón | Acción |
 |---|---|
 | Altavoz | Silencia el asistente o le devuelve el sonido. |
+| Rueda dentada | Abre los [Ajustes](Ajustes). |
 | Chincheta | **Mantener encima de las demás ventanas**: la ventana compacta se queda por encima de las demás, también de iRacing en modo ventana. Otra pulsación lo quita. |
 | Volver a la ventana completa | Vuelve a la ventana completa. |
 | Minimizar, cerrar | Los botones de siempre de una ventana. |

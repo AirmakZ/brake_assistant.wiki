@@ -16,7 +16,8 @@ enough). The program connects automatically within a few seconds.
 
 **The assistant stops with "Load a reference lap for this car and track".**
 There is no saved reference lap for the session's car and track. Download one
-from Garage 61 and load it. See [Reference laps](Reference-Laps).
+from Garage 61 and load it, or change to a car and track that have one: the
+program chooses it by itself. See [Reference laps](Reference-Laps).
 
 **The program does not find a saved lap of the same car and track.**
 iRacing and Garage 61 may name the car or the track differently. Load the

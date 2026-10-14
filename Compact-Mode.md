@@ -24,6 +24,7 @@ the next time it starts.
 | Button | Action |
 |---|---|
 | Speaker | Mutes or unmutes the assistant. |
+| Gear | Opens [Settings](Settings). |
 | Pin | **Keep on top of other windows**: the compact window stays above other windows, including iRacing in windowed mode. Click again to stop. |
 | Back to the full window | Returns to the full window. |
 | Minimise, close | Standard window buttons. |

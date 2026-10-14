@@ -71,13 +71,14 @@ cargada, y cuántas zonas de frenada se han encontrado en ella.
 
 - **Lap ID**: copia al portapapeles el identificador de la vuelta en
   Garage 61.
-- La etiqueta de abajo compara la vuelta con la sesión de iRacing:
+- Las dos etiquetas de abajo, **Coche** y **Circuito**, comparan la vuelta
+  con la sesión de iRacing, cada una por su lado:
 
-| Etiqueta | Qué significa |
+| Color | Qué significa |
 |---|---|
-| **Coincide con la sesión** | Mismo coche y circuito que la sesión de iRacing |
-| **Es de otro coche** / **Es de otro circuito** | La vuelta no corresponde a la sesión; hay que cargar la buena |
-| **Sin comprobar con iRacing** | iRacing todavía no está conectado |
+| Verde | El mismo coche (o circuito) que la sesión de iRacing |
+| Rojo | Otro coche (o circuito): hay que cargar la vuelta buena |
+| Gris | Sin comprobar: iRacing todavía no está conectado |
 
 ## Cargar la vuelta buena automáticamente
 
@@ -99,7 +100,9 @@ Endurance o Grand Prix Pits, Le Mans 24 Heures o Historic) y solo usa una
 vuelta de esa configuración, nunca la de otra de longitud parecida.
 
 Si no hay ninguna vuelta de ese coche y circuito, el asistente se para y
-muestra «Carga una vuelta de referencia de este coche y circuito».
+muestra «Carga una vuelta de referencia de este coche y circuito». Sigue
+atento a iRacing: al cambiar de coche o de circuito, vuelve a elegir la
+vuelta por sí solo.
 
 ### Cuando los nombres no coinciden
 

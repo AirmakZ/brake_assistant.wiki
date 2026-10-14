@@ -66,13 +66,14 @@ The card shows the track, the car, the driver and the lap time of the loaded
 lap, and the number of braking zones found in it.
 
 - **Lap ID**: copies the Garage 61 identifier of the lap to the clipboard.
-- The label at the bottom compares the lap with the iRacing session:
+- The two labels at the bottom, **Car** and **Track**, compare the lap with
+  the iRacing session, each one separately:
 
-| Label | Meaning |
+| Color | Meaning |
 |---|---|
-| **Matches the session** | Same car and track as the session in iRacing |
-| **Different car** / **Different track** | The lap does not match the session; load the right one |
-| **Not checked against iRacing** | iRacing is not connected yet |
+| Green | Same car (or track) as the session in iRacing |
+| Red | Different car (or track): load the right lap |
+| Grey | Not checked: iRacing is not connected yet |
 
 ## Loading the right lap automatically
 
@@ -94,7 +95,9 @@ or Grand Prix Pits, Le Mans 24 Heures or Historic), and only uses a lap of
 that layout, never one of another layout of similar length.
 
 If there is no lap for that car and track, the assistant stops and shows
-"Load a reference lap for this car and track".
+"Load a reference lap for this car and track". It keeps listening to
+iRacing: after changing to another car or track, it chooses the lap again
+by itself.
 
 ### When the names do not match
 
