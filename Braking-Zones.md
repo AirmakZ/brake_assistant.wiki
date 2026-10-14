@@ -89,6 +89,11 @@ why. If a part fits only because the previous zone is turned off, the
 tooltip says so: it may then be heard while still braking in that previous
 zone.
 
+A zone where nothing fits (no voice and no countdown) never makes a sound,
+so the next zone measures its gap from the zone before it, as if that zone
+were turned off. A zone very close to the previous one does not leave the
+next one without its alert.
+
 ### Parts turned off for all zones
 
 The chips **BRAKE**, **TRAIL**, **GEAR** and **COUNTDOWN** in

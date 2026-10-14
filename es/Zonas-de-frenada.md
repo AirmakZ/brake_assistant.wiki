@@ -89,6 +89,11 @@ encima se ve por qué. Si una parte cabe solo porque la zona anterior está
 desactivada, la explicación lo dice: entonces puede sonar mientras aún se
 frena en esa zona anterior.
 
+Una zona en la que no cabe nada (ni voz ni cuenta atrás) nunca suena, así
+que la siguiente mide su hueco desde la zona de antes, como si esa estuviera
+desactivada. Una zona muy pegada a la anterior no deja sin aviso a la
+siguiente.
+
 ### Partes desactivadas en todas las zonas
 
 Los botones **BRAKE**, **TRAIL**, **GEAR** y **COUNTDOWN** de
