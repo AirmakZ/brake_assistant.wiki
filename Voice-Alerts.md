@@ -105,6 +105,10 @@ The out lap never has alerts. On the out lap it plays:
 The first corner after the start/finish line has its alert on time, even if
 the alert starts before the line.
 
+On tracks where the pit lane ends just before the line (Summit Point, for
+example), crossing the line a few seconds after leaving the pits does not
+end the out lap: the next full lap is the out lap.
+
 For more laps without alerts after leaving the pits, increase
 **Settings > Advanced > Laps without alerts after the pits**. On the last of
 those laps it plays "Last warm-up lap." when crossing the line.

@@ -106,6 +106,11 @@ La vuelta de salida nunca tiene avisos. En ella suenan:
 La primera curva después de la línea de meta tiene su aviso a su hora,
 aunque el aviso empiece antes de la línea.
 
+En los circuitos donde el pit lane termina justo antes de la línea de meta
+(por ejemplo, Summit Point), cruzarla unos segundos después de salir de
+boxes no termina la vuelta de salida: la vuelta de salida es la siguiente
+vuelta completa.
+
 Para tener más vueltas sin avisos al salir de boxes: **Ajustes > Avanzado >
 Vueltas sin avisos tras boxes**. En la última de esas vueltas suena «Última
 vuelta de calentamiento.» al cruzar la línea.
