@@ -19,11 +19,11 @@ Every alert has three parts, always in this order:
 2. **Countdown**: "three, two, one".
 3. **Brake signal**: "brake", the moment to start braking.
 
-<img src="images/alert-sequence.png" width="1031" alt="The message, the countdown and the braking point on the track">
+<img src="images/alert-sequence.png" width="1100" alt="The message, the countdown and the braking point on the track">
 
 ## Message
 
-<img src="images/alert-message.png" width="1031" alt="The message plays on the orange stretch of track: «Brake 70, long trail, down 2»">
+<img src="images/alert-message.png" width="1100" alt="The message plays on the orange stretch of track: «Brake 70, long trail, down 2»">
 
 A few seconds before the braking point, a short message gives three things
 about the reference in this corner, for example "Brake 70, long trail,
@@ -40,7 +40,7 @@ take it in.
 
 ### Braking intensity
 
-<img src="images/alert-intensity.png" width="1031" alt="Reference braking: the pedal rises to 70 %">
+<img src="images/alert-intensity.png" width="1100" alt="Reference braking: the pedal rises to 70 %">
 
 How hard the reference presses the brake, from "Brake 10" to "Brake 100" in
 steps of 10 %. "Brake 70" means pressing the pedal at 70 %.
@@ -50,7 +50,7 @@ rise of the pedal.
 
 ### Trail braking
 
-<img src="images/alert-trail.png" width="1031" alt="Reference braking: the pedal is released gradually up to the apex">
+<img src="images/alert-trail.png" width="1100" alt="Reference braking: the pedal is released gradually up to the apex">
 
 How the reference releases the brake into the corner, from the pressure
 peak to the apex:
@@ -63,7 +63,7 @@ peak to the apex:
 
 ### Gears
 
-<img src="images/alert-gears.png" width="1031" alt="Reference gears: from 5th to 3rd is «down 2»">
+<img src="images/alert-gears.png" width="1100" alt="Reference gears: from 5th to 3rd is «down 2»">
 
 How many gears the reference shifts down, **not the gear to select**. If the
 reference goes from 5th to 3rd, it says "Down 2". It goes from "Down 1" to
@@ -74,7 +74,7 @@ reference.
 
 ## Countdown
 
-<img src="images/alert-countdown.png" width="1031" alt="The countdown plays on the blue stretch of track, one step at each line">
+<img src="images/alert-countdown.png" width="1100" alt="The countdown plays on the blue stretch of track, one step at each line">
 
 After the message comes the countdown to the braking point: "three, two,
 one", half a second apart. It can be spoken or played as beeps (see
@@ -82,7 +82,7 @@ one", half a second apart. It can be spoken or played as beeps (see
 
 ## Brake signal
 
-<img src="images/alert-brake.png" width="1031" alt="The car reaches the braking point and «brake!» plays">
+<img src="images/alert-brake.png" width="1100" alt="The car reaches the braking point and «brake!» plays">
 
 "Brake" means brake now. The white line is the point where the reference
 starts braking, and the red area is its braking, which goes on into the

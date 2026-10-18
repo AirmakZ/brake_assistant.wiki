@@ -5,7 +5,7 @@
 Todo lo que el programa necesita durante la conducción está en una sola
 pantalla. Las funciones secundarias se abren en ventanas aparte.
 
-<img src="images/es/main-window.png" width="1454" alt="Ventana principal">
+<img src="images/es/main-window.png" width="1534" alt="Ventana principal">
 
 | Zona | Página |
 |---|---|
@@ -19,7 +19,7 @@ pantalla. Las funciones secundarias se abren en ventanas aparte.
 
 ## Cabecera
 
-<img src="images/es/header.png" width="1454" alt="Cabecera">
+<img src="images/es/header.png" width="1534" alt="Cabecera">
 
 De izquierda a derecha:
 

@@ -24,7 +24,7 @@ After the welcome window, a tutorial presents each part of the main window
 in turn. The part being explained is highlighted and the rest of the window
 is dimmed.
 
-<img src="images/tutorial.png" width="1391" alt="Tutorial step on the braking zones">
+<img src="images/tutorial.png" width="1482" alt="Tutorial step on the braking zones">
 
 | Control | Action |
 |---|---|

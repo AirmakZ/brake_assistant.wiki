@@ -18,7 +18,7 @@ Con el modo debug activado:
 - si **Grabar la telemetría de iRacing** está activado, se graba la
   telemetría de iRacing (ver más abajo).
 
-<img src="images/es/header-debug.png" width="1454" alt="Cabecera en modo debug">
+<img src="images/es/header-debug.png" width="1534" alt="Cabecera en modo debug">
 
 ## Simular una sesión grabada
 

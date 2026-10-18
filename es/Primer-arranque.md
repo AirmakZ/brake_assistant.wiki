@@ -23,7 +23,7 @@ Después de la bienvenida, un tutorial presenta una a una las partes de la
 ventana principal. La parte que se explica se resalta y el resto de la
 ventana se oscurece.
 
-<img src="images/es/tutorial.png" width="1454" alt="Paso del tutorial sobre las zonas de frenada">
+<img src="images/es/tutorial.png" width="1534" alt="Paso del tutorial sobre las zonas de frenada">
 
 | Control | Acción |
 |---|---|

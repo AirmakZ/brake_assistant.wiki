@@ -16,7 +16,7 @@ they are recorded: a zone can be reviewed while the session is still running.
 
 ## One zone in detail
 
-<img src="images/braking-chart.png" width="477" alt="Braking chart and metrics of one zone">
+<img src="images/braking-chart.png" width="568" alt="Braking chart and metrics of one zone">
 
 ### Toolbar
 
@@ -53,7 +53,7 @@ The table at the bottom of the card shows every braking zone of the session
 at a glance, each row next to the same zone in
 [Braking zones](Braking-Zones).
 
-<img src="images/session-analysis.png" width="477" alt="Session analysis table">
+<img src="images/session-analysis.png" width="568" alt="Session analysis table">
 
 ## Metrics
 

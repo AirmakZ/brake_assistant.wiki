@@ -3,12 +3,12 @@
 # Brake Assistant
 
 Brake Assistant es un asistente de frenada para iRacing. Compara la vuelta
-en curso con una vuelta de referencia exportada de Garage 61, avisa por voz
+en curso con una vuelta de referencia de Garage 61, avisa por voz
 de cada frenada con una cuenta atrás que termina en el punto de frenada y,
 después, analiza cómo fue la frenada en cada zona comparada con la
 referencia.
 
-<img src="images/es/main-window.png" width="1454" alt="Ventana principal conduciendo en Monza">
+<img src="images/es/main-window.png" width="1534" alt="Ventana principal conduciendo en Monza">
 
 Esta wiki es un manual de consulta. Cada página trata de una ventana o de
 una función y se puede leer sola. El menú lateral lleva directamente a cada
@@ -22,7 +22,7 @@ parte.
 | [Primer arranque](Primer-arranque) | Ventana de bienvenida, licencia y el tutorial guiado |
 | [Guía rápida](Guía-rápida) | Lo mínimo para oír los primeros avisos de frenada |
 | [Cómo funcionan los avisos](Cómo-funcionan-los-avisos) | Qué se oye antes de cada frenada y cómo usarlo |
-| [Vueltas de referencia](Vueltas-de-referencia) | Conseguir una vuelta en Garage 61 y cargarla |
+| [Vueltas de referencia](Vueltas-de-referencia) | Buscar y descargar una vuelta de Garage 61 desde el programa, o exportarla, y cargarla |
 
 ## La ventana principal
 

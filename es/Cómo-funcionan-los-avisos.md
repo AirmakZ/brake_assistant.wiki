@@ -18,11 +18,11 @@ Todos los avisos tienen tres partes, siempre en este orden:
 2. **Cuenta atrás**: «tres, dos, uno».
 3. **Aviso de frenada**: «ya», el momento de empezar a frenar.
 
-<img src="images/es/alert-sequence.png" width="1078" alt="El mensaje, la cuenta atrás y el punto de frenada en la pista">
+<img src="images/es/alert-sequence.png" width="1138" alt="El mensaje, la cuenta atrás y el punto de frenada en la pista">
 
 ## Mensaje
 
-<img src="images/es/alert-message.png" width="1078" alt="El mensaje suena en el tramo naranja de la pista: «Freno 70, trail largo, baja 2»">
+<img src="images/es/alert-message.png" width="1138" alt="El mensaje suena en el tramo naranja de la pista: «Freno 70, trail largo, baja 2»">
 
 Unos segundos antes del punto de frenada, un mensaje corto dice tres cosas
 de la referencia en esta curva, por ejemplo «Freno 70, trail largo, baja 2»:
@@ -38,7 +38,7 @@ que dé tiempo a asimilarlo.
 
 ### Intensidad de frenada
 
-<img src="images/es/alert-intensity.png" width="1078" alt="Frenada de la referencia: el pedal sube hasta el 70 %">
+<img src="images/es/alert-intensity.png" width="1138" alt="Frenada de la referencia: el pedal sube hasta el 70 %">
 
 Cuánto pisa el freno la referencia, de «Freno 10» a «Freno 100» en pasos de
 10 %. «Freno 70» quiere decir pisar el pedal al 70 %.
@@ -48,7 +48,7 @@ subida del pedal.
 
 ### Trail
 
-<img src="images/es/alert-trail.png" width="1078" alt="Frenada de la referencia: el pedal se suelta poco a poco hasta el vértice">
+<img src="images/es/alert-trail.png" width="1138" alt="Frenada de la referencia: el pedal se suelta poco a poco hasta el vértice">
 
 Cómo suelta el freno la referencia al entrar en la curva, desde el pico de
 presión hasta el vértice:
@@ -61,7 +61,7 @@ presión hasta el vértice:
 
 ### Marchas
 
-<img src="images/es/alert-gears.png" width="1078" alt="Marchas de la referencia: de 5.ª a 3.ª es «baja 2»">
+<img src="images/es/alert-gears.png" width="1138" alt="Marchas de la referencia: de 5.ª a 3.ª es «baja 2»">
 
 Cuántas marchas reduce la referencia, **no la marcha que hay que poner**.
 Si la referencia pasa de 5.ª a 3.ª, suena «Baja 2». Va de «Baja 1» a
@@ -72,7 +72,7 @@ referencia.
 
 ## Cuenta atrás
 
-<img src="images/es/alert-countdown.png" width="1078" alt="La cuenta atrás suena en el tramo azul de la pista, un paso en cada línea">
+<img src="images/es/alert-countdown.png" width="1138" alt="La cuenta atrás suena en el tramo azul de la pista, un paso en cada línea">
 
 Después del mensaje viene la cuenta atrás hasta el punto de frenada: «tres,
 dos, uno», con medio segundo entre cada uno. Puede sonar hablada o con
@@ -80,7 +80,7 @@ pitidos (ver [Voz o pitidos](Avisos-por-voz#voz-o-pitidos)).
 
 ## Aviso de frenada
 
-<img src="images/es/alert-brake.png" width="1078" alt="El coche llega al punto de frenada y suena «¡ya!»">
+<img src="images/es/alert-brake.png" width="1138" alt="El coche llega al punto de frenada y suena «¡ya!»">
 
 «Ya» quiere decir frenar ahora. La línea blanca es el punto donde la
 referencia empieza a frenar, y la zona roja es su frenada, que sigue dentro

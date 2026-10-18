@@ -29,6 +29,29 @@ remembers it for the next sessions. See
 The loaded reference lap is for a different track or layout. Load the right
 one, or turn on **Settings > Basic > Load the reference lap automatically**.
 
+## Garage 61
+
+**After clicking Authorize, the browser cannot reach the page and the
+program keeps waiting.**
+The browser returns to the program through `127.0.0.1` on port 53682. A
+firewall or antivirus may block it: allow Brake Assistant, or click
+**Cancel** and try again. Meanwhile, the lap can be exported as CSV on
+garage61.net and loaded in the **Local** tab.
+
+**"Garage 61 has not given permission to read your driving data".**
+**Read driving data visible to you** was switched off when authorizing.
+Disconnect in **Settings > Basic > Garage 61 account** and connect again,
+leaving it switched on.
+
+**The search finds no laps, or only my own.**
+For now, the program can only access the user's own laps and those of their
+teams on Garage 61. Also check the filters: season, setup, session type and
+**Track conditions** (without an iRacing session, only dry laps).
+
+**"Search limit: wait N s".**
+Searches are limited and recover over time. Wait for the countdown; the
+magnifier turns on again by itself.
+
 ## Alerts
 
 **I hear nothing.**

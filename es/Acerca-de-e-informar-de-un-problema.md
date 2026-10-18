@@ -13,6 +13,8 @@ La ventana muestra:
   archivos `.ibt`) y Garage 61 (vueltas de referencia exportadas como CSV);
 - dónde están los **Ajustes**, la **Carpeta de datos** y los **Logs**;
 - el enlace a la página de **Descargas**;
+- el correo de **Contacto**, brakeassistant.app@gmail.com, para quien
+  prefiera no usar GitHub o quiera escribir en privado;
 - el enlace **Licencia y componentes de terceros**, que abre la ventana de
   bienvenida con la licencia completa.
 

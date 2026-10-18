@@ -5,7 +5,7 @@
 Everything the program needs while driving is on one screen. Secondary
 functions open in separate windows.
 
-<img src="images/main-window.png" width="1391" alt="Main window">
+<img src="images/main-window.png" width="1482" alt="Main window">
 
 | Area | Page |
 |---|---|
@@ -19,7 +19,7 @@ functions open in separate windows.
 
 ## Header
 
-<img src="images/header.png" width="1391" alt="Header">
+<img src="images/header.png" width="1482" alt="Header">
 
 From left to right:
 

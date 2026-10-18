@@ -22,7 +22,75 @@ lap that is:
   still out of reach. A lap a little faster than one's own is usually the
   most useful.
 
-## Downloading a lap from Garage 61
+## Getting a lap from Garage 61
+
+There are two ways: search and download it from the program, in the
+**Garage 61 Community** tab, or export it as CSV on the Garage 61 website.
+
+### From the program: the Garage 61 Community tab
+
+Click **Load…** on the **Reference lap** card and open the **Garage 61
+Community** tab.
+
+**Connecting the account (only the first time).**
+
+<img src="images/garage61-connect.png" width="860" alt="Connect your Garage 61 account">
+
+1. Click **Connect to Garage 61**. The browser opens on garage61.net.
+2. Sign in to Garage 61 (the account is free) and click **Authorize**.
+   Leave **Read driving data visible to you** switched on: without it no
+   laps can be found.
+3. Back in the program, the tab shows the search.
+
+The program never sees the Garage 61 password. The session is kept in the
+Windows Credential Manager, so the program stays connected after closing
+it. To disconnect, use **Settings > Basic > Garage 61 account**.
+
+For now, Brake Assistant can only access **the user's own laps and those of
+their teams** on Garage 61. Without a team, only one's own laps are shown.
+
+**Searching.**
+
+<img src="images/garage61-tab.png" width="860" alt="Garage 61 Community tab">
+
+| Filter | What it does |
+|---|---|
+| **Session type** | All sessions, or only practice, qualifying or race. |
+| **Laps from** | **Myself**, **Drivers I follow** and the drivers of each of the user's teams, combined. |
+| **Track**, **car** and **season** | The track layout, the car, and how many seasons back (current season up to the last 4). |
+| **Setup** | Any setup, fixed or open. |
+| **Track conditions** | Wetness, rubber and asphalt temperature, as ranges (see below). |
+| **Filter by iRacing session** | With an iRacing session open, sets the session's car and track, and its wetness, rubber and asphalt temperature (±5 °C). |
+
+Changing a filter does not search: the magnifier turns orange, and the
+search starts when it is clicked. The list shows the best lap of each
+driver, fastest first; click a column header to sort by it. A helmet marks
+one's own laps (blue), the teammates' (yellow) and those of followed
+drivers (green). A ✓ marks the laps already downloaded.
+
+**Track conditions** opens a window with a two-handle slider for each
+condition:
+
+<img src="images/garage61-conditions.png" width="600" alt="Track conditions window">
+
+Each slider sets a range: from dry to wet, from clean to maximum rubber, and
+the asphalt temperature. A full range does not filter. **Any** removes all
+three filters. Without an iRacing session, the search starts with dry
+laps only.
+
+**Downloading a lap.** Click a row to see the lap's details:
+
+<img src="images/garage61-lap.png" width="540" alt="Garage 61 lap details">
+
+**Download and use** downloads the lap, checks it and loads it as the
+reference. For a lap already downloaded, the button is **Use this lap**.
+Laps are downloaded one at a time, on purpose.
+
+Searches are limited and recover over time. With few searches left, the
+bottom of the tab shows **Few searches left**; when the limit is reached,
+the magnifier is disabled and a countdown shows how long to wait.
+
+### From the website: export to CSV
 
 1. Sign in to [garage61.net](https://garage61.net) (the account is free).
 2. Find a lap with the same car and track.
@@ -30,24 +98,25 @@ lap that is:
    **Export to CSV**.
 
 **Do not rename the file.** The program reads the driver, car, track and lap
-time from the file name.
+time from the file name. Then load it in the **Local** tab (see below).
 
 ## Loading a lap
 
-Click **Load…** on the **Reference lap** card of the main window.
+Click **Load…** on the **Reference lap** card of the main window. The
+**Local** tab lists the laps already saved in the program.
 
-<img src="images/load-reference.png" width="860" alt="Load reference lap window">
+<img src="images/load-reference.png" width="860" alt="Load reference lap window, Local tab">
 
 - **Drop a new Garage 61 CSV here**: drag the CSV file onto this box, or
   click **Browse…** to select it. The program checks the file before using
   it and keeps a copy in its `reference_laps` folder, so the downloaded file
   can be deleted afterwards.
-- **Saved laps**: every lap loaded before. Filter the list by car and by
-  track with the two drop-down lists (type in the box at the top of each
-  list to find a car or track). The green dot marks the lap in use. If
-  iRacing is connected, the list starts filtered to the session's car and
-  track layout. If that car has no lap there, all the laps of the track are
-  shown, to choose one by hand.
+- **Matches**: the saved laps, filtered by track and by car with the two
+  drop-down lists (type in the box at the top of each list to find a track
+  or car). The green dot marks the lap in use. If iRacing is connected, the
+  list starts filtered to the session's track layout and car; if not, to
+  those of the lap in use. When there is no saved lap for them, the list
+  says so: find one in the **Garage 61 Community** tab.
 - Select a lap and click **Use this reference** to load it.
 - With iRacing connected, the file check also compares the lap with the
   session: **Session track** and **Session car**. If they do not match, they

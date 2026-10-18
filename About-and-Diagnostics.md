@@ -13,6 +13,8 @@ The window shows:
   Garage 61 (reference laps exported as CSV);
 - where the **Settings**, **Data folder** and **Logs** are;
 - the link to the **Downloads** page;
+- the **Contact** email, brakeassistant.app@gmail.com, for anyone who prefers
+  not to use GitHub or wants to write privately;
 - the **Licence and third-party components** link, which opens the welcome
   window with the full licence.
 

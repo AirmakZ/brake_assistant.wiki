@@ -29,6 +29,10 @@ Se abre con **Abrir carpeta** en
 | `last_references.json` | La última vuelta de referencia usada con cada coche y circuito. |
 | `analysis_thresholds.json` | Los perfiles de [umbrales de color](Umbrales-de-color). |
 
+La sesión de Garage 61 no se guarda en esta carpeta, sino en el
+Administrador de credenciales de Windows (como `BrakeAssistant/Garage61`).
+Al pasar a otro ordenador hay que volver a conectar la cuenta.
+
 ## Hacer una copia de seguridad
 
 Para hacer una copia, basta con copiar la carpeta entera. Para recuperarla,

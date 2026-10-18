@@ -31,6 +31,31 @@ La vuelta de referencia cargada es de otro circuito o de otra
 configuración. Hay que cargar la buena, o activar **Ajustes > Básico >
 Cargar automáticamente la vuelta de referencia**.
 
+## Garage 61
+
+**Tras pulsar Authorize, el navegador no llega a la página y el programa
+se queda esperando.**
+El navegador vuelve al programa por `127.0.0.1`, en el puerto 53682. Un
+cortafuegos o un antivirus puede bloquearlo: hay que permitir Brake
+Assistant, o pulsar **Cancelar** y probar otra vez. Mientras tanto, la vuelta
+se puede exportar en CSV desde garage61.net y cargar en la pestaña
+**Local**.
+
+**«Garage 61 no ha dado permiso para leer tus datos de conducción».**
+Se desactivó **Read driving data visible to you** al autorizar. Hay que
+desconectar en **Ajustes > Básico > Cuenta de Garage 61** y volver a
+conectar dejándolo activado.
+
+**La búsqueda no encuentra vueltas, o solo las propias.**
+Por el momento, el programa solo puede ver las vueltas propias y las de los
+equipos en Garage 61. Conviene revisar también los filtros: season, setup,
+tipo de sesión y **Condiciones de pista** (sin sesión de iRacing, solo
+vueltas en seco).
+
+**«Límite de búsquedas: espera N s».**
+Las búsquedas son limitadas y se recuperan con el tiempo. Hay que esperar a
+que termine la cuenta atrás; la lupa vuelve a activarse sola.
+
 ## Avisos
 
 **No se oye nada.**

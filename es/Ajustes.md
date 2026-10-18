@@ -32,6 +32,7 @@ configura el primer día, y **Avanzado**, con todo lo demás.
 | **Abrir la última vuelta de referencia al arrancar** | Carga la última vuelta de referencia usada cuando arranca el programa. |
 | **Cargar automáticamente la vuelta de referencia** | Cuando el coche y el circuito de la sesión no corresponden a la vuelta de referencia cargada, carga la buena. Ver [Vueltas de referencia](Vueltas-de-referencia#cargar-la-vuelta-buena-automáticamente). |
 | **Tutorial** | **Ver tutorial** vuelve a mostrar el tutorial de la ventana principal y, la próxima vez que se abran, los de Progreso y Umbrales de color. |
+| **Cuenta de Garage 61** | La cuenta conectada y **Desconectar**. Sin cuenta, **Conectar** abre la pestaña **Comunidad Garage 61** de **Cargar vuelta de referencia**, que explica la conexión. Ver [Vueltas de referencia](Vueltas-de-referencia#desde-el-programa-la-pestaña-comunidad-garage-61). |
 
 ### Audio
 

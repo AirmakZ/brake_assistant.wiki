@@ -7,11 +7,14 @@ enlaza con la página que lo explica entero.
 
 ## 1. Cargar una vuelta de referencia
 
-1. En [garage61.net](https://garage61.net), buscar una vuelta con el mismo
-   coche y circuito que se va a conducir.
-2. Exportarla con **Export to CSV**. No cambiar el nombre del archivo.
-3. En el programa, pulsar **Cargar…** en la tarjeta **Vuelta de referencia**
-   y arrastrar el CSV a la ventana.
+1. En el programa, pulsar **Cargar…** en la tarjeta **Vuelta de
+   referencia**.
+2. En la pestaña **Comunidad Garage 61**, conectar la cuenta de Garage 61
+   (solo la primera vez), buscar el coche y el circuito que se van a
+   conducir, pulsar en una vuelta y elegir **Descargar y usar**.
+3. O bien, en [garage61.net](https://garage61.net), exportar una vuelta con
+   **Export to CSV** (sin cambiarle el nombre) y arrastrarla a la pestaña
+   **Local**.
 
 Ver [Vueltas de referencia](Vueltas-de-referencia).
 

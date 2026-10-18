@@ -18,7 +18,7 @@ marcha.
 
 ## Una zona en detalle
 
-<img src="images/es/braking-chart.png" width="480" alt="Gráfica de frenada y métricas de una zona">
+<img src="images/es/braking-chart.png" width="560" alt="Gráfica de frenada y métricas de una zona">
 
 ### Barra de herramientas
 
@@ -56,7 +56,7 @@ La tabla de abajo de la tarjeta muestra todas las zonas de frenada de la
 sesión de un vistazo, cada fila al lado de la misma zona en
 [Zonas de frenada](Zonas-de-frenada).
 
-<img src="images/es/session-analysis.png" width="480" alt="Tabla del análisis de la sesión">
+<img src="images/es/session-analysis.png" width="560" alt="Tabla del análisis de la sesión">
 
 ## Métricas
 

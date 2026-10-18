@@ -28,6 +28,10 @@ To open it, click **Open folder** in [About](About-and-Diagnostics).
 | `last_references.json` | The last reference lap used with each car and track. |
 | `analysis_thresholds.json` | The [color thresholds](Color-Thresholds) profiles. |
 
+The Garage 61 session is not kept in this folder but in the Windows
+Credential Manager (as `BrakeAssistant/Garage61`). After moving to another
+computer, connect the account again.
+
 ## Backing up
 
 To make a backup, copy the whole folder. To restore it, close the program

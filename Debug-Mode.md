@@ -18,7 +18,7 @@ With debug mode on:
 - if **Record iRacing telemetry** is on, the iRacing telemetry is recorded
   (see below).
 
-<img src="images/header-debug.png" width="1391" alt="Header in debug mode">
+<img src="images/header-debug.png" width="1482" alt="Header in debug mode">
 
 ## Simulating a recorded session
 

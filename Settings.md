@@ -32,6 +32,7 @@ day, and **Advanced**, with everything else.
 | **Open the last reference lap on startup** | Loads the last reference lap used when the program starts. |
 | **Load the reference lap automatically** | When the session's car and track do not match the loaded reference lap, loads the right one. See [Reference laps](Reference-Laps#loading-the-right-lap-automatically). |
 | **Tutorial** | **Show tutorial** shows the main window tutorial again and, the next time they are opened, the Progress and Color thresholds tutorials. |
+| **Garage 61 account** | The connected account and **Disconnect**. Without an account, **Connect** opens the **Garage 61 Community** tab of **Load reference lap**, which explains the connection. See [Reference laps](Reference-Laps#from-the-program-the-garage-61-community-tab). |
 
 ### Audio
 

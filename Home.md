@@ -3,11 +3,11 @@
 # Brake Assistant
 
 Brake Assistant is a braking assistant for iRacing. It compares the lap in
-progress with a reference lap exported from Garage 61, calls out every
+progress with a reference lap from Garage 61, calls out every
 braking zone by voice with a countdown that ends on the braking point, and
 afterwards analyses the braking in each zone compared with the reference.
 
-<img src="images/main-window.png" width="1391" alt="Main window while driving at Monza">
+<img src="images/main-window.png" width="1482" alt="Main window while driving at Monza">
 
 This wiki is a reference manual. Each page covers one window or one feature
 and can be read on its own. The sidebar goes straight to each part.
@@ -20,7 +20,7 @@ and can be read on its own. The sidebar goes straight to each part.
 | [First launch](First-Launch) | Welcome window, licence and the guided tutorial |
 | [Quick start](Quick-Start) | The minimum steps to hear the first braking alerts |
 | [How the alerts work](How-Alerts-Work) | What plays before each braking zone and how to use it |
-| [Reference laps](Reference-Laps) | Getting a lap from Garage 61 and loading it |
+| [Reference laps](Reference-Laps) | Searching and downloading a Garage 61 lap from the program, or exporting it, and loading it |
 
 ## The main window
 

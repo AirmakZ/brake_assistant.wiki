@@ -7,11 +7,12 @@ the page with the full details.
 
 ## 1. Load a reference lap
 
-1. On [garage61.net](https://garage61.net), find a lap with the same car and
-   track that will be driven.
-2. Export it with **Export to CSV**. Do not rename the file.
-3. In the program, click **Load…** on the **Reference lap** card and drop the
-   CSV file onto the window.
+1. In the program, click **Load…** on the **Reference lap** card.
+2. In the **Garage 61 Community** tab, connect the Garage 61 account (only
+   the first time), search the car and track that will be driven, click a
+   lap and choose **Download and use**.
+3. Or, on [garage61.net](https://garage61.net), export a lap with **Export
+   to CSV** (do not rename the file) and drop it in the **Local** tab.
 
 See [Reference laps](Reference-Laps).
 
