@@ -121,11 +121,13 @@ Click **Load…** on the **Reference lap** card of the main window. The
 - With iRacing connected, the file check also compares the lap with the
   session: **Session track** and **Session car**. If they do not match, they
   are shown in amber, but the lap can still be used: the program remembers
-  it for that car and track in the next sessions (see
-  [When the names do not match](#when-the-names-do-not-match)).
+  the track for the next sessions, and a lap of another car adds that car as
+  a compatible car of yours (see [Compatible cars](#compatible-cars)).
 - The bin icon deletes a saved lap from disk. The lap in use cannot be
   deleted.
 - **Open folder** opens the `reference_laps` folder in Windows Explorer.
+- **Compatible cars** opens the window of the same name (see
+  [Compatible cars](#compatible-cars)).
 
 ## The Reference lap card
 
@@ -140,7 +142,7 @@ lap, and the number of braking zones found in it.
 
 | Color | Meaning |
 |---|---|
-| Green | Same car (or track) as the session in iRacing |
+| Green | Same car (or track) as the session in iRacing, or a compatible car (the tooltip says so) |
 | Red | Different car (or track): load the right lap |
 | Grey | Not checked: iRacing is not connected yet |
 
@@ -152,7 +154,9 @@ iRacing, or when an `.ibt` file is simulated. If the lap is not for that car
 and track, the program loads:
 
 1. the last lap used with that car and track, or
-2. if there is none, the fastest saved lap for that car and track.
+2. if there is none, the fastest saved lap for that car and track, or
+3. if there is no lap of that car on that track, the lap of the first
+   compatible car that has one there (see [Compatible cars](#compatible-cars)).
 
 When there are laps for several layouts of the same track, the program asks
 which one is being driven:
@@ -163,7 +167,7 @@ The program knows the exact layout of each iRacing session (Spa Endurance
 or Grand Prix Pits, Le Mans 24 Heures or Historic), and only uses a lap of
 that layout, never one of another layout of similar length.
 
-If there is no lap for that car and track, the assistant stops and shows
+If there is no lap for that car and track (nor of a compatible car), the assistant stops and shows
 "Load a reference lap for this car and track". It keeps listening to
 iRacing: after changing to another car or track, it chooses the lap again
 by itself.
@@ -172,16 +176,48 @@ by itself.
 
 iRacing and Garage 61 sometimes name a car or a track differently (for
 example, **Mazda MX-5 Cup** in iRacing and **Global Mazda MX-5 Cup** in
-Garage 61). Then the program does not find the lap by itself, although it is
-saved. Load it once by hand with **Load…** while the iRacing session is
-open: the program remembers it, and from then on loads it automatically for
-that car and track.
-
-The same works to use, on purpose, a lap of another car or layout: load it
-by hand in the session. To change it, load another one by hand.
+Garage 61). With the Garage 61 account connected (**Settings > Basic**), the
+program recognizes them by their iRacing number. Without it, it may not find
+the lap by itself, although it is saved: load it once by hand with
+**Load…** while the iRacing session is open. The program remembers the track,
+and the car is added as a compatible car, so from then on the lap is loaded
+automatically.
 
 **Open the last reference lap on startup** (also in Settings > Basic) loads
 the last lap used every time the program starts.
+
+## Compatible cars
+
+<img src="images/compatible-cars.png" width="517" alt="Compatible cars window">
+
+A compatible car is another car whose reference laps are used when there is
+no lap of your car on a track: for example, another GT3 for yours. Where you
+have a lap of your car, yours always comes first.
+
+Each car in race (the car you drive in iRacing) has its own list, in order
+of preference: on each track, the lap of the first compatible car that has
+one there is used.
+
+- **Adding**: loading by hand a lap of another car while the iRacing session
+  is open adds that car at the end of your car's list. In the window,
+  **Add compatible** adds one to a car, and **Add car in race** starts the
+  list of another car. A car is not offered if it is already in the list, or
+  if the same link already exists the other way round.
+- **Order**: drag a car by its three lines to change its place. The numbers
+  change while dragging, and the order is saved when the car is dropped.
+- **Removing**: the bin icon removes the link. The laps are not deleted.
+- Under each car, on how many tracks there are saved laps of it (which ones,
+  hovering over it).
+- With many cars, a search box appears at the top: it shows the cars in race
+  whose name, or the name of one of their compatible cars, contains what is
+  typed.
+
+The window opens from **Compatible cars** in **Load reference lap** and from
+**Settings > Advanced > Application > Compatible cars**.
+
+The braking points of another car of the same class are usually close, but
+brake pressure, ABS, gears and trail can differ: in the analysis, part of
+the differences may come from the car.
 
 ## Warning for a lap much faster than the driver's own
 

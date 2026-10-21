@@ -126,13 +126,15 @@ programa.
 - Con iRacing conectado, la comprobación del archivo también compara la
   vuelta con la sesión: **Circuito de la sesión** y **Coche de la sesión**.
   Si no coinciden salen en ámbar, pero la vuelta se puede usar igualmente:
-  el programa la recuerda para ese coche y circuito en las próximas
-  sesiones (ver
-  [Cuando los nombres no coinciden](#cuando-los-nombres-no-coinciden)).
+  el programa recuerda el circuito para las próximas sesiones, y una vuelta
+  de otro coche añade ese coche como compatible del tuyo (ver
+  [Coches compatibles](#coches-compatibles)).
 - La papelera borra del disco una vuelta guardada. La vuelta en uso no se
   puede borrar.
 - **Abrir carpeta** abre la carpeta `reference_laps` en el Explorador de
   Windows.
+- **Coches compatibles** abre la ventana del mismo nombre (ver
+  [Coches compatibles](#coches-compatibles)).
 
 ## La tarjeta Vuelta de referencia
 
@@ -148,7 +150,7 @@ cargada, y cuántas zonas de frenada se han encontrado en ella.
 
 | Color | Qué significa |
 |---|---|
-| Verde | El mismo coche (o circuito) que la sesión de iRacing |
+| Verde | El mismo coche (o circuito) que la sesión de iRacing, o un coche compatible (lo dice al pasar por encima) |
 | Rojo | Otro coche (o circuito): hay que cargar la vuelta buena |
 | Gris | Sin comprobar: iRacing todavía no está conectado |
 
@@ -160,7 +162,9 @@ conectarse a iRacing o al simular un archivo `.ibt`. Si la vuelta no es de
 ese coche y circuito, el programa carga:
 
 1. la última vuelta usada con ese coche y circuito, o
-2. si no hay ninguna, la vuelta guardada más rápida de ese coche y circuito.
+2. si no hay ninguna, la vuelta guardada más rápida de ese coche y circuito, o
+3. si no hay ninguna vuelta de ese coche en ese circuito, la del primer coche
+   compatible que tenga una allí (ver [Coches compatibles](#coches-compatibles)).
 
 Si hay vueltas de varias configuraciones del mismo circuito, el programa
 pregunta cuál se está conduciendo:
@@ -171,7 +175,7 @@ El programa sabe la configuración exacta de cada sesión de iRacing (Spa
 Endurance o Grand Prix Pits, Le Mans 24 Heures o Historic) y solo usa una
 vuelta de esa configuración, nunca la de otra de longitud parecida.
 
-Si no hay ninguna vuelta de ese coche y circuito, el asistente se para y
+Si no hay ninguna vuelta de ese coche y circuito (ni de un coche compatible), el asistente se para y
 muestra «Carga una vuelta de referencia de este coche y circuito». Sigue
 atento a iRacing: al cambiar de coche o de circuito, vuelve a elegir la
 vuelta por sí solo.
@@ -180,17 +184,49 @@ vuelta por sí solo.
 
 iRacing y Garage 61 a veces llaman de forma distinta a un coche o a un
 circuito (por ejemplo, **Mazda MX-5 Cup** en iRacing y **Global Mazda MX-5
-Cup** en Garage 61). Entonces el programa no encuentra la vuelta por sí
-solo, aunque esté guardada. Hay que cargarla una vez a mano con **Cargar…**
-con la sesión de iRacing abierta: el programa la recuerda y, desde
-entonces, la carga sola para ese coche y circuito.
-
-Lo mismo sirve para usar a propósito la vuelta de otro coche o de otra
-configuración: cargarla a mano en la sesión. Para cambiarla, cargar otra a
-mano.
+Cup** en Garage 61). Con la cuenta de Garage 61 conectada (**Ajustes >
+Básico**), el programa los reconoce por su número de iRacing. Sin ella,
+puede que no encuentre la vuelta por sí solo aunque esté guardada: hay que
+cargarla una vez a mano con **Cargar…** con la sesión de iRacing abierta.
+El programa recuerda el circuito y el coche queda como coche compatible,
+así que desde entonces la vuelta se carga sola.
 
 **Abrir la última vuelta de referencia al arrancar** (también en Ajustes >
 Básico) carga la última vuelta usada cada vez que arranca el programa.
+
+## Coches compatibles
+
+<img src="images/es/compatible-cars.png" width="517" alt="Ventana Coches compatibles">
+
+Un coche compatible es otro coche cuyas vueltas de referencia se usan
+cuando no hay vuelta de tu coche en un circuito: por ejemplo, otro GT3 para
+el tuyo. Donde tienes una vuelta de tu coche, la tuya va siempre primero.
+
+Cada coche en carrera (el que conduces en iRacing) tiene su propia lista,
+en orden de preferencia: en cada circuito se usa la vuelta del primer coche
+compatible que tenga una allí.
+
+- **Añadir**: cargar a mano una vuelta de otro coche con la sesión de
+  iRacing abierta añade ese coche al final de la lista del tuyo. En la
+  ventana, **Añadir compatible** añade uno a un coche, y **Añadir coche en
+  carrera** empieza la lista de otro coche. No se ofrece un coche que ya
+  está en la lista, ni el mismo vínculo al revés si ya existe.
+- **Orden**: se arrastra un coche por sus tres rayitas para cambiarlo de
+  sitio. Los números cambian mientras se arrastra, y el orden se guarda al
+  soltarlo.
+- **Quitar**: la papelera quita el vínculo. Las vueltas no se borran.
+- Debajo de cada coche, en cuántos circuitos hay vueltas guardadas suyas
+  (cuáles, al pasar por encima).
+- Con muchos coches, arriba sale un buscador: deja los coches en carrera
+  cuyo nombre, o el de alguno de sus compatibles, contiene lo escrito.
+
+La ventana se abre desde **Coches compatibles** en **Cargar vuelta de
+referencia** y desde **Ajustes > Avanzado > Aplicación > Coches
+compatibles**.
+
+Los puntos de frenada de otro coche de la misma clase suelen parecerse,
+pero la presión de freno, el ABS, las marchas y el trail pueden cambiar: en
+el análisis, parte de las diferencias puede venir del coche.
 
 ## Aviso de una vuelta mucho más rápida que las propias
 

@@ -15,13 +15,13 @@ day, and **Advanced**, with everything else.
 | **Search settings…** | Type a word to list the matching settings from both tabs. |
 | **?** next to a setting | Shows its explanation. |
 | ↺ at the end of a row | Returns that setting to its default value. |
-| **Reset basic** / **Reset advanced** | Returns every setting of the tab to its default value, except the audio output, the languages and the theme. |
+| **Reset basic** / **Reset advanced** | Returns every setting of the tab to its default value, except the audio output, the languages, the theme and starting with Windows. |
 
 ## Basic tab
 
-<img src="images/settings-basic.png" width="1148" alt="Settings, Basic tab">
+<img src="images/settings-basic.png" width="1198" alt="Settings, Basic tab">
 
-### System
+### Application
 
 | Setting | Description |
 |---|---|
@@ -48,6 +48,24 @@ day, and **Advanced**, with everything else.
 | **Voice** | Turns the voice on or off. Without voice, the countdown and the brake signal play as beeps and there is no braking information. |
 | **Race engineer** | The voice that speaks, with its language next to the name. The speaker button plays a sample. **Folder** opens the folder for custom voices. See [Voices](Voices). |
 
+### System
+
+| Setting | Description |
+|---|---|
+| **Start with Windows** | Opens the program when you sign in to Windows. Only in the installed program. It can also be turned off in the Task Manager (**Startup apps**). |
+| **Close to the system tray** | The window's X hides it in the system tray, next to the clock, and the assistant keeps running and playing the alerts. Click the icon to open the window again. To quit, right-click the icon and choose **Quit**. The first time, a Windows notification says so. |
+| **Start in the system tray** | Only with **Close to the system tray** on. The program always starts hidden in the system tray, without the window. If there is a new version, a notification next to the icon offers it. |
+
+The tray icon shows the assistant's state with a dot in the center of the
+disc: **gray** without iRacing, **amber** connected, **green** driving and
+**red** when something leaves you without alerts (no reference lap for the car
+and track, a lap from another track, no audio output or an unexpected error).
+Muted, a red cross covers the whole icon. Hovering over it shows the state in a few
+words.
+
+Only one copy of the program runs at a time: opening it again shows the
+window of the one already running.
+
 ### Volume shortcuts
 
 **Volume up**, **Volume down**, **Mute** and **Volume step**. See
@@ -64,15 +82,16 @@ day, and **Advanced**, with everything else.
 
 ## Advanced tab
 
-<img src="images/settings-advanced.png" width="1148" alt="Settings, Advanced tab">
+<img src="images/settings-advanced.png" width="1198" alt="Settings, Advanced tab">
 
-### System
+### Application
 
 | Setting | Description | Default |
 |---|---|---|
 | **Pause the window while driving** | In Live, while driving, the map, the chart, the speed and the brake are not updated, to save resources. The window catches up when the car stops. | Off |
 | **Ask for track turn names** | Offers the names of the included turn guide when loading a lap for a track that has no names yet. | On |
 | **Reset turn names import decisions** | If the guide's names were declined on some tracks, asks again on all of them the next time they are loaded. Tracks with edited names keep them. | — |
+| **Compatible cars** | Cars whose reference laps are used when you have none of your car on that track. **Manage…** opens their window (see [Compatible cars](Reference-Laps#compatible-cars)). | — |
 
 ### Brake signals
 

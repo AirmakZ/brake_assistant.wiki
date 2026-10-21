@@ -15,13 +15,13 @@ configura el primer día, y **Avanzado**, con todo lo demás.
 | **Buscar un ajuste…** | Al escribir una palabra salen los ajustes de las dos pestañas que la contienen. |
 | **?** junto a un ajuste | Muestra su explicación. |
 | ↺ al final de una fila | Devuelve ese ajuste a su valor por defecto. |
-| **Restablecer básico** / **Restablecer avanzado** | Devuelve todos los ajustes de la pestaña a su valor por defecto, salvo la salida de audio, los idiomas y el tema. |
+| **Restablecer básico** / **Restablecer avanzado** | Devuelve todos los ajustes de la pestaña a su valor por defecto, salvo la salida de audio, los idiomas, el tema y el inicio con Windows. |
 
 ## Pestaña Básico
 
-<img src="images/es/settings-basic.png" width="1148" alt="Ajustes, pestaña Básico">
+<img src="images/es/settings-basic.png" width="1198" alt="Ajustes, pestaña Básico">
 
-### Sistema
+### Aplicación
 
 | Ajuste | Descripción |
 |---|---|
@@ -48,6 +48,24 @@ configura el primer día, y **Avanzado**, con todo lo demás.
 | **Voz** | Activa o desactiva la voz. Sin voz, la cuenta atrás y el aviso de frenada suenan como pitidos y no hay información de frenada. |
 | **Ingeniero de pista** | La voz que habla, con su idioma junto al nombre. El botón del altavoz hace sonar una muestra. **Carpeta** abre la carpeta de las voces propias. Ver [Voces](Voces). |
 
+### Sistema
+
+| Ajuste | Descripción |
+|---|---|
+| **Iniciar con Windows** | Abre el programa al iniciar sesión en Windows. Solo en el programa instalado. También se puede desactivar en el Administrador de tareas (**Aplicaciones de arranque**). |
+| **Cerrar a la bandeja del sistema** | La X de la ventana la esconde en la bandeja del sistema, junto al reloj, y el asistente sigue funcionando y dando los avisos. Al pulsar el icono se vuelve a abrir la ventana. Para salir, botón derecho sobre el icono y **Salir**. La primera vez lo avisa una notificación de Windows. |
+| **Arrancar en la bandeja del sistema** | Solo con **Cerrar a la bandeja del sistema** activado. El programa arranca siempre escondido en la bandeja, sin la ventana. Si hay una versión nueva, la ofrece una notificación junto al icono. |
+
+El icono de la bandeja dice cómo está el asistente con un punto en el centro
+del disco: **gris** sin iRacing, **ámbar** conectado, **verde** conduciendo y
+**rojo** si algo te deja sin avisos (sin vuelta de referencia para el coche y
+el circuito, una vuelta de otro circuito, sin salida de audio o un error
+inesperado). Silenciado, una cruz roja tacha todo el icono. Al pasar el ratón
+sale el estado en pocas palabras.
+
+Solo funciona una copia del programa a la vez: al abrirlo otra vez se
+enseña la ventana de la que ya está abierta.
+
 ### Atajos de volumen
 
 **Subir volumen**, **Bajar volumen**, **Silenciar** y **Paso de volumen**.
@@ -64,15 +82,16 @@ Ver [Atajos de volumen](Atajos-de-volumen).
 
 ## Pestaña Avanzado
 
-<img src="images/es/settings-advanced.png" width="1148" alt="Ajustes, pestaña Avanzado">
+<img src="images/es/settings-advanced.png" width="1198" alt="Ajustes, pestaña Avanzado">
 
-### Sistema
+### Aplicación
 
 | Ajuste | Descripción | Por defecto |
 |---|---|---|
 | **Pausar la ventana mientras conduces** | En Live, durante la conducción, el mapa, la gráfica, la velocidad y el freno no se actualizan, para ahorrar recursos. La ventana se pone al día al parar. | Desactivado |
 | **Preguntar por los nombres de curva** | Ofrece los nombres de la guía de curvas incluida al cargar una vuelta de un circuito que aún no tiene nombres. | Activado |
 | **Restablecer las respuestas a los nombres** | Si se rechazaron los nombres de la guía en algunos circuitos, vuelve a preguntar en todos la próxima vez que se carguen. Los circuitos con nombres editados conservan esos nombres. | — |
+| **Coches compatibles** | Coches cuyas vueltas de referencia se usan cuando no tienes ninguna de tu coche en ese circuito. **Gestionar…** abre su ventana (ver [Coches compatibles](Vueltas-de-referencia#coches-compatibles)). | — |
 
 ### Avisos de frenada
 
