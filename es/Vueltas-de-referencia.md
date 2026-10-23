@@ -27,6 +27,10 @@ Conviene una vuelta:
 Hay dos formas: buscarla y descargarla desde el programa, en la pestaña
 **Comunidad Garage 61**, o exportarla en CSV desde la web de Garage 61.
 
+Mejor desde el programa: la búsqueda ya viene filtrada por el coche y el
+circuito de la sesión, así que no se puede elegir por error una vuelta de
+otro coche o de otra variante del circuito.
+
 ### Desde el programa: la pestaña Comunidad Garage 61
 
 Pulsar **Cargar…** en la tarjeta **Vuelta de referencia** y abrir la
@@ -46,6 +50,11 @@ El programa nunca ve la contraseña de Garage 61. La sesión se guarda en el
 Administrador de credenciales de Windows, así que el programa sigue
 conectado al cerrarlo. Para desconectar: **Ajustes > Básico > Cuenta de
 Garage 61**.
+
+Al conectar también se trae la lista de coches y circuitos de Garage 61 con
+su número de iRacing: con ella se elige la vuelta correcta en cada sesión
+aunque Garage 61 llame al coche o al circuito de otra forma (ver
+[Cuando los nombres no coinciden](#cuando-los-nombres-no-coinciden)).
 
 Por el momento, Brake Assistant solo puede ver **las vueltas propias y las
 de los equipos** en Garage 61. Sin equipo, solo salen las propias.

@@ -25,6 +25,7 @@ start braking.
 | Gears | "Down 1" to "Down 6", or "Stay in gear" | **Ge** |
 | Countdown | "three, two, one" | **Cnt** |
 | Brake signal | "brake" | Always plays |
+| Throttle signal | "power", where the reference gets back on the throttle (optional, see [below](#throttle-signal)) | **Th** |
 
 Trail braking is "long" when at least half of the braking happens after the
 pressure peak, and "short" when at least a fifth does.
@@ -32,13 +33,15 @@ pressure peak, and "short" when at least a fifth does.
 ## Voice or beeps
 
 **Settings > Basic > Brake signals** chooses, separately, whether the
-countdown and the brake signal are spoken or played as beeps:
+countdown, the brake signal and the throttle signal are spoken or played as
+beeps:
 
 - **Countdown**: **Voice** ("three, two, one") or **Beep**.
 - **Brake signal**: **Voice** ("brake") or **Beep**.
+- **Throttle signal**: **Voice** ("power") or **Beep**.
 
 With **Settings > Basic > Voice** turned off, the countdown and the brake
-signal always play as beeps and there is no braking information. The level
+and throttle signals always play as beeps and there is no braking information. The level
 of the beeps compared with the voice is set in **Settings > Advanced > Beeps
 level vs voice**.
 
@@ -59,6 +62,18 @@ It takes into account:
 If the brakings are consistently late compared with the reference, increase
 the reaction time; if they are early, reduce it. Calibrating is the most
 reliable way to set it.
+
+## Throttle signal
+
+The throttle signal ("power", or a beep) plays after the braking, where the
+reference gets back on the throttle, early by the reaction time like the
+brake signal. It plays once per pass and only if the zone gave its alert,
+and it is skipped when the next braking is less than 2 seconds away, so it
+does not step on its countdown.
+
+It is off by default: turn on **THROTTLE** in **Settings > Basic > What
+each alert says**. Each zone has its own **Th** chip in
+[Braking zones](Braking-Zones).
 
 ## Corners close together
 

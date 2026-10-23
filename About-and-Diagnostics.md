@@ -19,9 +19,9 @@ The window shows:
   window with the full licence.
 
 Brake Assistant is free and unlocks nothing in exchange for money. To support
-it, **Support this free project** opens its page on
+it, **Support this project** opens its page on
 [Ko-fi](https://ko-fi.com/L5Q328FPL9), where a donation can be made without
-an account. Beta versions do not show this button.
+an account. The same button appears when a new version is offered.
 
 | Button | Action |
 |---|---|

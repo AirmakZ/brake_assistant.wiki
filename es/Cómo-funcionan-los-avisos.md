@@ -18,6 +18,9 @@ Todos los avisos tienen tres partes, siempre en este orden:
 2. **Cuenta atrás**: «tres, dos, uno».
 3. **Aviso de frenada**: «ya», el momento de empezar a frenar.
 
+Después de la frenada, un [aviso de gas](#aviso-de-gas) opcional marca
+dónde volver a acelerar.
+
 <img src="images/es/alert-sequence.png" width="1138" alt="El mensaje, la cuenta atrás y el punto de frenada en la pista">
 
 ## Mensaje
@@ -93,6 +96,22 @@ llegue en el momento justo hay que
 Mientras corre la cuenta atrás, el programa también sigue la velocidad del
 coche: ver [Cómo se calcula el momento](Avisos-por-voz#cómo-se-calcula-el-momento).
 
+## Aviso de gas
+
+<img src="images/es/alert-throttle.png" width="1138" alt="El coche llega a la línea verde, donde la referencia vuelve a acelerar, y suena «¡gas!»">
+
+Opcional y apagado de inicio. Después de la frenada, «gas» (o un pitido)
+marca dónde vuelve a acelerar la referencia, casi siempre cerca del
+vértice: la línea verde. Como el aviso de frenada, suena un poco antes, lo
+que se tarda en reaccionar. También marca hasta dónde puede llegar el trail
+como mucho: si suena y aún se está frenando, el trail es demasiado largo.
+
+Para usarlo hay que encender **THROTTLE** en **Ajustes > Básico > Qué dice
+cada aviso** y elegir **Voz** o **Pitido** en **Aviso de gas**.
+
+La línea a trazos es la trazada: por la izquierda en la recta, tocando el
+vértice y abriendo a la salida.
+
 ## Elegir qué suena en cada curva
 
 La secuencia se repite en cada curva de la vuelta. En
@@ -105,6 +124,7 @@ suenan:
 | **Tr** | Trail |
 | **Ge** | Marchas |
 | **Cnt** | Cuenta atrás |
+| **Th** | Aviso de gas |
 
 El aviso de frenada suena siempre. Cuando una recta es demasiado corta para
 el mensaje entero, el programa lo acorta solo (ver

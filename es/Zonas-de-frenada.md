@@ -22,8 +22,7 @@ aviso. Aquí se elige qué curvas tienen aviso y qué información da cada uno.
 | **Mín.** | Velocidad mínima de la referencia en la curva. |
 | **Frenada** | Metros que frena la referencia, desde que pisa el freno hasta que lo suelta. |
 | **Decel.** | Deceleración de la referencia al empezar a frenar. |
-| **Hueco** | Segundos desde que acaba la frenada anterior. Decide cuánto del aviso cabe antes de esta zona. |
-| **Br**, **Tr**, **Ge**, **Cnt** | Las partes del aviso (ver más abajo). Los botones más pequeños del título de la columna cambian una columna entera. |
+| **Br**, **Tr**, **Ge**, **Cnt**, **Th** | Las partes del aviso (ver más abajo). Los botones más pequeños del título de la columna cambian una columna entera. |
 
 Al pasar el ratón por encima de un valor se ve qué significa.
 
@@ -32,7 +31,7 @@ Al pasar el ratón por encima de un valor se ve qué significa.
 - El interruptor al principio de cada fila activa o desactiva una zona.
 - El interruptor **Todas**, arriba a la derecha de la tarjeta, las activa o
   desactiva todas a la vez.
-- Los botones pequeños **Br**, **Tr**, **Ge** y **Cnt** del título de la
+- Los botones pequeños **Br**, **Tr**, **Ge**, **Cnt** y **Th** del título de la
   columna activan o desactivan una parte del aviso en todas las zonas a la
   vez (ver [Una columna entera a la vez](#una-columna-entera-a-la-vez)).
 
@@ -41,7 +40,7 @@ analizando. Es útil para las curvas que ya se dominan.
 
 ## Qué dice cada aviso
 
-Cada zona tiene cuatro botones. Cada uno pone o quita esa parte del aviso en
+Cada zona tiene cinco botones. Cada uno pone o quita esa parte del aviso en
 esa zona:
 
 | Botón | Parte del aviso | Ejemplo |
@@ -50,14 +49,20 @@ esa zona:
 | **Tr** | Trail: largo, corto o sin trail | «trail largo» |
 | **Ge** | Marchas que reducir | «Baja 3» |
 | **Cnt** | Cuenta atrás antes del aviso de frenada | «tres, dos, uno» |
+| **Th** | Aviso de gas: donde la referencia vuelve a acelerar, un poco antes por el tiempo de reacción | «gas», o un pitido |
 
 Sin **Br**, **Tr** ni **Ge**, la zona se queda sin información de frenada
 pero conserva la cuenta atrás, si **Cnt** está activado.
 
+**Th** viene apagado: se enciende con **THROTTLE** en **Ajustes > Básico >
+Qué dice cada aviso**, y en **Aviso de gas** se elige voz o pitido. No se
+puede activar en una zona donde la referencia no vuelve a acelerar antes de
+la frenada siguiente.
+
 ### Una columna entera a la vez
 
-Los botones **Br**, **Tr**, **Ge** y **Cnt** más pequeños del título de la
-columna ponen o quitan esa parte en todas las zonas activadas:
+Los botones **Br**, **Tr**, **Ge**, **Cnt** y **Th** más pequeños del título
+de la columna ponen o quitan esa parte en todas las zonas activadas:
 
 - en verde: todas las zonas tienen esa parte;
 - apagado: ninguna la tiene;
@@ -96,7 +101,7 @@ siguiente.
 
 ### Partes desactivadas en todas las zonas
 
-Los botones **BRAKE**, **TRAIL**, **GEAR** y **COUNTDOWN** de
+Los botones **BRAKE**, **TRAIL**, **GEAR**, **COUNTDOWN** y **THROTTLE** de
 **Ajustes > Básico > Qué dice cada aviso** desactivan una parte en todas las
 zonas a la vez. Lo elegido en cada zona se guarda y vuelve al activar otra
 vez esa parte.
@@ -112,7 +117,7 @@ Para usar los nombres de la guía de curvas incluida, ver
 
 ## Cómo se guarda lo elegido
 
-Lo elegido en cada zona (activada o no, y Br, Tr, Ge y Cnt) se guarda para
+Lo elegido en cada zona (activada o no, y Br, Tr, Ge, Cnt y Th) se guarda para
 el coche y el circuito. Vuelve con cualquier vuelta de referencia del mismo
 coche y circuito: cada zona se reconoce por su posición en la pista.
 

@@ -45,7 +45,7 @@ configura el primer día, y **Avanzado**, con todo lo demás.
 
 | Ajuste | Descripción |
 |---|---|
-| **Voz** | Activa o desactiva la voz. Sin voz, la cuenta atrás y el aviso de frenada suenan como pitidos y no hay información de frenada. |
+| **Voz** | Activa o desactiva la voz. Sin voz, la cuenta atrás y los avisos de frenada y de gas suenan como pitidos y no hay información de frenada. |
 | **Ingeniero de pista** | La voz que habla, con su idioma junto al nombre. El botón del altavoz hace sonar una muestra. **Carpeta** abre la carpeta de las voces propias. Ver [Voces](Voces). |
 
 ### Sistema
@@ -76,9 +76,10 @@ Ver [Atajos de volumen](Atajos-de-volumen).
 | Ajuste | Descripción |
 |---|---|
 | **Tiempo de reacción** | Tiempo desde que se oye el aviso de frenada hasta que se pisa el freno, incluido el retraso del audio del equipo. **Calibrar** lo mide. Ver [Calibración del tiempo de reacción](Calibración-del-tiempo-de-reacción). |
-| **Qué dice cada aviso** | **BRAKE**, **TRAIL**, **GEAR** y **COUNTDOWN** activan o desactivan cada parte del aviso en todas las zonas. Lo elegido en cada zona se guarda. Ver [Zonas de frenada](Zonas-de-frenada#qué-dice-cada-aviso). |
+| **Qué dice cada aviso** | **BRAKE**, **TRAIL**, **GEAR**, **COUNTDOWN** y **THROTTLE** activan o desactivan cada parte del aviso en todas las zonas. Lo elegido en cada zona se guarda. Ver [Zonas de frenada](Zonas-de-frenada#qué-dice-cada-aviso). |
 | **Cuenta atrás** | **Voz** («tres, dos, uno») o **Pitido**. |
 | **Aviso de frenada** | **Voz** («ya») o **Pitido**. |
+| **Aviso de gas** | **Voz** («gas») o **Pitido**: el aviso donde la referencia vuelve a acelerar, con **THROTTLE** encendido. Ver [Avisos por voz](Avisos-por-voz#aviso-de-gas). |
 
 ## Pestaña Avanzado
 
@@ -108,14 +109,12 @@ Ver [Atajos de volumen](Atajos-de-volumen).
 | **Diferencia de velocidad máxima** | Cuánta diferencia con la velocidad de la referencia hace que se omita el aviso. | 35 % |
 | **Vueltas sin avisos tras boxes** | Vueltas completas sin avisos después de la de salida (la vuelta de salida nunca tiene avisos). | 0 |
 
-### Datos y depuración
+### Voz
 
 | Ajuste | Descripción | Por defecto |
 |---|---|---|
-| **Guardar las frenadas al terminar** | Guarda la telemetría de cada frenada cuando acaba la sesión. [Sesiones anteriores](Sesiones-anteriores) y [Progreso](Progreso) usan estos archivos. | Activado |
-| **Guardar datos de sesión de iRacing** | Guarda la información de la sesión que manda iRacing (circuito, coche, meteorología…) en la carpeta `session_info`. | Activado |
-| **DEBUG MODE** | Apunta en el registro el detalle de cada zona, muestra el botón **Logs** y el modo **Simular**, y activa el guardado de los datos de sesión de iRacing. Ver [Modo debug](Modo-debug). | Desactivado |
-| **Grabar la telemetría de iRacing** | En modo debug, activa la grabación de telemetría de iRacing (`.ibt`) al subir al coche y la desactiva al salir. Solo si no se está grabando ya a mano. | Activado |
+| **Anuncios del ingeniero de pista** | «prueba de radio», «velocidad anormal», «fin de la tanda», «El pit está abierto. Puedes salir» y los mensajes de la vuelta de salida. Ver [Avisos por voz](Avisos-por-voz#anuncios-del-ingeniero-de-pista). | Activado |
+| **Espera antes de «clear to go»** | Segundos que el coche tiene que estar listo en el box antes del anuncio «El pit está abierto. Puedes salir». | 2,0 s |
 
 ### Audio
 
@@ -125,13 +124,6 @@ Ver [Atajos de volumen](Atajos-de-volumen).
 | **Compensar el retraso del audio** | Adelanta cada sonido de la cuenta atrás lo que tarda en llegar a los oídos. | Activado |
 | **Modo del driver de audio** | **Automático** usa WASAPI (unos 25 ms de retraso) y, si no funciona, MME (unos 93 ms). También se puede forzar WASAPI, MME o DirectSound. | Automático |
 
-### Voz
-
-| Ajuste | Descripción | Por defecto |
-|---|---|---|
-| **Anuncios del ingeniero de pista** | «prueba de radio», «velocidad anormal», «fin de la tanda», «El pit está abierto. Puedes salir» y los mensajes de la vuelta de salida. Ver [Avisos por voz](Avisos-por-voz#anuncios-del-ingeniero-de-pista). | Activado |
-| **Espera antes de «clear to go»** | Segundos que el coche tiene que estar listo en el box antes del anuncio «El pit está abierto. Puedes salir». | 2,0 s |
-
 ### Efecto de radio
 
 | Ajuste | Descripción | Por defecto |
@@ -139,6 +131,15 @@ Ver [Atajos de volumen](Atajos-de-volumen).
 | **Efecto de radio** | La voz suena como si llegara por la radio del equipo. Mejor dejarlo puesto: sin él, el ingeniero de pista suena como si fuera sentado en el asiento del copiloto, y eso le quita toda la gracia. | Activado |
 | **Intensidad** | Cuánto se distorsiona la voz. | 0,35 |
 | **Estática de fondo** | Nivel del ruido de la radio. 1,0 es lo normal. | 1,0 |
+
+### Datos y depuración
+
+| Ajuste | Descripción | Por defecto |
+|---|---|---|
+| **Guardar las frenadas al terminar** | Guarda la telemetría de cada frenada cuando acaba la sesión. [Sesiones anteriores](Sesiones-anteriores) y [Progreso](Progreso) usan estos archivos. | Activado |
+| **Guardar datos de sesión de iRacing** | Guarda la información de la sesión que manda iRacing (circuito, coche, meteorología…) en la carpeta `session_info`. | Activado |
+| **DEBUG MODE** | Apunta en el registro el detalle de cada zona, muestra el botón **Logs** y el modo **Simular**, y activa el guardado de los datos de sesión de iRacing. Ver [Modo debug](Modo-debug). | Desactivado |
+| **Grabar la telemetría de iRacing** | En modo debug, activa la grabación de telemetría de iRacing (`.ibt`) al subir al coche y la desactiva al salir. Solo si no se está grabando ya a mano. | Activado |
 
 ## Dónde se guardan los ajustes
 

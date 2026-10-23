@@ -19,6 +19,9 @@ Every alert has three parts, always in this order:
 2. **Countdown**: "three, two, one".
 3. **Brake signal**: "brake", the moment to start braking.
 
+After the braking, an optional [throttle signal](#throttle-signal) marks
+where to get back on the throttle.
+
 <img src="images/alert-sequence.png" width="1100" alt="The message, the countdown and the braking point on the track">
 
 ## Message
@@ -95,6 +98,22 @@ time](Reaction-Time-Calibration). While the countdown runs, the program also
 follows the car's speed: see
 [How the timing is calculated](Voice-Alerts#how-the-timing-is-calculated).
 
+## Throttle signal
+
+<img src="images/alert-throttle.png" width="1100" alt="The car reaches the green line, where the reference gets back on the throttle, and «power!» plays">
+
+Optional and off by default. After the braking, "power" (or a beep) marks
+where the reference gets back on the throttle, usually near the apex: the
+green line. Like the brake signal, it plays a little early, as much as it
+takes to react. It also marks how far trail braking can go at most: still
+braking when it plays means the trail is too long.
+
+To use it, turn on **THROTTLE** in **Settings > Basic > What each alert
+says**, and choose **Voice** or **Beep** in **Throttle signal**.
+
+The dashed line is the racing line: on the left of the straight, touching
+the apex and back out on the exit.
+
 ## Choosing what plays in each corner
 
 The sequence repeats at every corner of the lap. In
@@ -107,6 +126,7 @@ parts play:
 | **Tr** | Trail braking |
 | **Ge** | Gears |
 | **Cnt** | Countdown |
+| **Th** | Throttle signal |
 
 The brake signal always plays. When a straight is too short for the whole
 message, the program shortens it automatically (see

@@ -27,6 +27,10 @@ lap that is:
 There are two ways: search and download it from the program, in the
 **Garage 61 Community** tab, or export it as CSV on the Garage 61 website.
 
+Better from the program: the search is already filtered by the car and
+track of the session, so a lap of another car or layout cannot be picked
+by mistake.
+
 ### From the program: the Garage 61 Community tab
 
 Click **Load…** on the **Reference lap** card and open the **Garage 61
@@ -45,6 +49,11 @@ Community** tab.
 The program never sees the Garage 61 password. The session is kept in the
 Windows Credential Manager, so the program stays connected after closing
 it. To disconnect, use **Settings > Basic > Garage 61 account**.
+
+Connecting also brings the list of Garage 61 cars and tracks with their
+iRacing numbers: with it the right lap is chosen for each session even when
+Garage 61 names the car or the track differently (see
+[When the names do not match](#when-the-names-do-not-match)).
 
 For now, Brake Assistant can only access **the user's own laps and those of
 their teams** on Garage 61. Without a team, only one's own laps are shown.

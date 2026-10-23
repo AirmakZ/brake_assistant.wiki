@@ -25,6 +25,7 @@ momento de empezar a frenar.
 | Marchas | «Baja 1» a «Baja 6», o «No bajes» | **Ge** |
 | Cuenta atrás | «tres, dos, uno» | **Cnt** |
 | Aviso de frenada | «ya» | Suena siempre |
+| Aviso de gas | «gas», donde la referencia vuelve a acelerar (opcional, ver [más abajo](#aviso-de-gas)) | **Th** |
 
 El trail es «largo» cuando al menos la mitad de la frenada va después del
 pico de presión, y «corto» cuando va al menos una quinta parte.
@@ -32,13 +33,15 @@ pico de presión, y «corto» cuando va al menos una quinta parte.
 ## Voz o pitidos
 
 En **Ajustes > Básico > Avisos de frenada** se elige, por separado, si la
-cuenta atrás y el aviso de frenada se dicen con voz o suenan como pitidos:
+cuenta atrás, el aviso de frenada y el aviso de gas se dicen con voz o
+suenan como pitidos:
 
 - **Cuenta atrás**: **Voz** («tres, dos, uno») o **Pitido**.
 - **Aviso de frenada**: **Voz** («ya») o **Pitido**.
+- **Aviso de gas**: **Voz** («gas») o **Pitido**.
 
-Con **Ajustes > Básico > Voz** desactivado, la cuenta atrás y el aviso de
-frenada suenan siempre como pitidos y no hay información de frenada. El
+Con **Ajustes > Básico > Voz** desactivado, la cuenta atrás y los avisos de
+frenada y de gas suenan siempre como pitidos y no hay información de frenada. El
 nivel de los pitidos frente a la voz se ajusta en **Ajustes > Avanzado >
 Nivel de los pitidos frente a la voz**.
 
@@ -59,6 +62,18 @@ empezar a frenar. Tiene en cuenta:
 Si las frenadas llegan siempre tarde comparadas con la referencia, hay que
 subir el tiempo de reacción; si llegan pronto, bajarlo. Calibrar es la forma
 más fiable de ajustarlo.
+
+## Aviso de gas
+
+El aviso de gas («gas», o un pitido) suena después de la frenada, donde la
+referencia vuelve a acelerar, adelantado el tiempo de reacción igual que el
+aviso de frenada. Suena una vez por pasada y solo si la zona dio su aviso,
+y se calla si la frenada siguiente está a menos de 2 segundos, para no
+pisar su cuenta atrás.
+
+Viene apagado: se enciende con **THROTTLE** en **Ajustes > Básico > Qué dice
+cada aviso**. Cada zona tiene su botón **Th** en
+[Zonas de frenada](Zonas-de-frenada).
 
 ## Curvas muy juntas
 

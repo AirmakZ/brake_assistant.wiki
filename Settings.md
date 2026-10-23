@@ -45,7 +45,7 @@ day, and **Advanced**, with everything else.
 
 | Setting | Description |
 |---|---|
-| **Voice** | Turns the voice on or off. Without voice, the countdown and the brake signal play as beeps and there is no braking information. |
+| **Voice** | Turns the voice on or off. Without voice, the countdown and the brake and throttle signals play as beeps and there is no braking information. |
 | **Race engineer** | The voice that speaks, with its language next to the name. The speaker button plays a sample. **Folder** opens the folder for custom voices. See [Voices](Voices). |
 
 ### System
@@ -76,9 +76,10 @@ window of the one already running.
 | Setting | Description |
 |---|---|
 | **Reaction time** | Time from hearing the brake signal to pressing the brake, including the audio delay of the setup. **Calibrate** measures it. See [Reaction time calibration](Reaction-Time-Calibration). |
-| **What each alert says** | **BRAKE**, **TRAIL**, **GEAR** and **COUNTDOWN** turn each part of the alert on or off in all zones. The choice made in each zone is kept. See [Braking zones](Braking-Zones#what-each-alert-says). |
+| **What each alert says** | **BRAKE**, **TRAIL**, **GEAR**, **COUNTDOWN** and **THROTTLE** turn each part of the alert on or off in all zones. The choice made in each zone is kept. See [Braking zones](Braking-Zones#what-each-alert-says). |
 | **Countdown** | **Voice** ("three, two, one") or **Beep**. |
 | **Brake signal** | **Voice** ("brake") or **Beep**. |
+| **Throttle signal** | **Voice** ("power") or **Beep**: the signal where the reference gets back on the throttle, with **THROTTLE** on. See [Voice alerts](Voice-Alerts#throttle-signal). |
 
 ## Advanced tab
 
@@ -108,14 +109,12 @@ window of the one already running.
 | **Maximum speed difference** | How much difference from the reference speed skips the alert. | 35 % |
 | **Laps without alerts after the pits** | Complete laps without alerts after the out lap (the out lap never has alerts). | 0 |
 
-### Data and debugging
+### Voice
 
 | Setting | Description | Default |
 |---|---|---|
-| **Save brakings when finished** | Saves the telemetry of every braking when the session ends. [Previous sessions](Previous-Sessions) and [Progress](Progress) use these files. | On |
-| **Save iRacing session data** | Saves the session information sent by iRacing (track, car, weather…) to the `session_info` folder. | On |
-| **DEBUG MODE** | Logs the detail of every zone, shows the **Logs** button and the **Simulate** mode, and turns on saving the iRacing session data. See [Debug mode](Debug-Mode). | Off |
-| **Record iRacing telemetry** | In debug mode, turns on iRacing's telemetry recording (`.ibt`) when the driver gets in the car and turns it off when they leave. Only when it is not already being recorded by hand. | On |
+| **Race engineer announcements** | "radio check", "abnormal speed", "run ended", "clear to go" and the out lap messages. See [Voice alerts](Voice-Alerts#race-engineer-announcements). | On |
+| **Delay before «clear to go»** | Seconds the car must be ready in the pit box before the announcement. | 2.0 s |
 
 ### Audio
 
@@ -125,13 +124,6 @@ window of the one already running.
 | **Compensate audio delay** | Plays each countdown sound early by the time it takes to reach the ears. | On |
 | **Audio driver mode** | **Automatic** uses WASAPI (about 25 ms of delay) and, if it does not work, MME (about 93 ms). WASAPI, MME or DirectSound can also be forced. | Automatic |
 
-### Voice
-
-| Setting | Description | Default |
-|---|---|---|
-| **Race engineer announcements** | "radio check", "abnormal speed", "run ended", "clear to go" and the out lap messages. See [Voice alerts](Voice-Alerts#race-engineer-announcements). | On |
-| **Delay before «clear to go»** | Seconds the car must be ready in the pit box before the announcement. | 2.0 s |
-
 ### Radio effect
 
 | Setting | Description | Default |
@@ -139,6 +131,15 @@ window of the one already running.
 | **Radio effect** | The voice sounds as if it came over the team radio. Best kept on: without it, the race engineer sounds like they are sitting in the passenger seat, and that takes all the fun out of it. | On |
 | **Intensity** | How much the voice is distorted. | 0.35 |
 | **Background static** | Level of the radio noise. 1.0 is normal. | 1.0 |
+
+### Data and debugging
+
+| Setting | Description | Default |
+|---|---|---|
+| **Save brakings when finished** | Saves the telemetry of every braking when the session ends. [Previous sessions](Previous-Sessions) and [Progress](Progress) use these files. | On |
+| **Save iRacing session data** | Saves the session information sent by iRacing (track, car, weather…) to the `session_info` folder. | On |
+| **DEBUG MODE** | Logs the detail of every zone, shows the **Logs** button and the **Simulate** mode, and turns on saving the iRacing session data. See [Debug mode](Debug-Mode). | Off |
+| **Record iRacing telemetry** | In debug mode, turns on iRacing's telemetry recording (`.ibt`) when the driver gets in the car and turns it off when they leave. Only when it is not already being recorded by hand. | On |
 
 ## Where settings are stored
 

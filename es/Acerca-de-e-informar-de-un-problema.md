@@ -19,9 +19,9 @@ La ventana muestra:
   bienvenida con la licencia completa.
 
 Brake Assistant es gratuito y no desbloquea nada a cambio de dinero. Para
-apoyarlo, **Apoya este proyecto gratuito** abre su página en
+apoyarlo, **Apoya este proyecto** abre su página en
 [Ko-fi](https://ko-fi.com/L5Q328FPL9), donde se puede donar sin crear una
-cuenta. Las versiones beta no muestran este botón.
+cuenta. El mismo botón sale al ofrecer una versión nueva.
 
 | Botón | Acción |
 |---|---|
