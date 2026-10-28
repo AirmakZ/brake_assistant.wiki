@@ -48,7 +48,7 @@ pestaña **Comunidad Garage 61**.
 
 El programa nunca ve la contraseña de Garage 61. La sesión se guarda en el
 Administrador de credenciales de Windows, así que el programa sigue
-conectado al cerrarlo. Para desconectar: **Ajustes > Básico > Cuenta de
+conectado al cerrarlo. Para desconectar: **Ajustes > Aplicación > Cuenta de
 Garage 61**.
 
 Al conectar también se trae la lista de coches y circuitos de Garage 61 con
@@ -165,7 +165,7 @@ cargada, y cuántas zonas de frenada se han encontrado en ella.
 
 ## Cargar la vuelta buena automáticamente
 
-Con **Ajustes > Básico > Cargar automáticamente la vuelta de referencia**
+Con **Ajustes > Aplicación > Cargar automáticamente la vuelta de referencia**
 activado (lo está por defecto), el programa comprueba la vuelta cargada al
 conectarse a iRacing o al simular un archivo `.ibt`. Si la vuelta no es de
 ese coche y circuito, el programa carga:
@@ -194,14 +194,14 @@ vuelta por sí solo.
 iRacing y Garage 61 a veces llaman de forma distinta a un coche o a un
 circuito (por ejemplo, **Mazda MX-5 Cup** en iRacing y **Global Mazda MX-5
 Cup** en Garage 61). Con la cuenta de Garage 61 conectada (**Ajustes >
-Básico**), el programa los reconoce por su número de iRacing. Sin ella,
+Aplicación**), el programa los reconoce por su número de iRacing. Sin ella,
 puede que no encuentre la vuelta por sí solo aunque esté guardada: hay que
 cargarla una vez a mano con **Cargar…** con la sesión de iRacing abierta.
 El programa recuerda el circuito y el coche queda como coche compatible,
 así que desde entonces la vuelta se carga sola.
 
 **Abrir la última vuelta de referencia al arrancar** (también en Ajustes >
-Básico) carga la última vuelta usada cada vez que arranca el programa.
+Aplicación) carga la última vuelta usada cada vez que arranca el programa.
 
 ## Coches compatibles
 
@@ -230,7 +230,7 @@ compatible que tenga una allí.
   cuyo nombre, o el de alguno de sus compatibles, contiene lo escrito.
 
 La ventana se abre desde **Coches compatibles** en **Cargar vuelta de
-referencia** y desde **Ajustes > Avanzado > Aplicación > Coches
+referencia** y desde **Ajustes > Aplicación > Vuelta de referencia > Coches
 compatibles**.
 
 Los puntos de frenada de otro coche de la misma clase suelen parecerse,
@@ -266,7 +266,7 @@ nombre de cualquier zona en [Zonas de frenada](Zonas-de-frenada). Los
 nombres se guardan por circuito y valen para cualquier coche.
 
 Con la respuesta **No**, el programa no vuelve a preguntar en ese circuito.
-Para que vuelva a preguntar: **Ajustes > Avanzado > Restablecer las
+Para que vuelva a preguntar: **Ajustes > Aplicación > Restablecer las
 respuestas a los nombres**. Para que no pregunte nunca: desactivar
 **Preguntar por los nombres de curva**.
 

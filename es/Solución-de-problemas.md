@@ -28,7 +28,7 @@ abierta: el programa la recuerda para las próximas sesiones. Ver
 
 **«La referencia es de otro circuito».**
 La vuelta de referencia cargada es de otro circuito o de otra
-configuración. Hay que cargar la buena, o activar **Ajustes > Básico >
+configuración. Hay que cargar la buena, o activar **Ajustes > Aplicación >
 Cargar automáticamente la vuelta de referencia**.
 
 ## Garage 61
@@ -43,7 +43,7 @@ se puede exportar en CSV desde garage61.net y cargar en la pestaña
 
 **«Garage 61 no ha dado permiso para leer tus datos de conducción».**
 Se desactivó **Read driving data visible to you** al autorizar. Hay que
-desconectar en **Ajustes > Básico > Cuenta de Garage 61** y volver a
+desconectar en **Ajustes > Aplicación > Cuenta de Garage 61** y volver a
 conectar dejándolo activado.
 
 **La búsqueda no encuentra vueltas, o solo las propias.**
@@ -60,7 +60,7 @@ que termine la cuenta atrás; la lupa vuelve a activarse sola.
 
 **No se oye nada.**
 - El volumen de la cabecera puede estar al 0 % o en **Silenciado**.
-- En **Ajustes > Básico > Salida de audio**, **Probar** tiene que hacer
+- En **Ajustes > Audio y voz > Salida de audio**, **Probar** tiene que hacer
   sonar «prueba de radio».
 - La zona tiene que estar activada en [Zonas de frenada](Zonas-de-frenada).
 - La vuelta de salida nunca tiene avisos. Ver
@@ -97,7 +97,7 @@ debug).
 
 **Progreso no tiene datos.**
 Tiene que haber una vuelta de referencia cargada y sesiones guardadas con
-el mismo coche y circuito. **Ajustes > Avanzado > Guardar las frenadas al
+el mismo coche y circuito. **Ajustes > Aplicación > Guardar las frenadas al
 terminar** tiene que estar activado.
 
 **Progreso muestra sesiones, pero ninguna vuelta en la gráfica.**
@@ -107,7 +107,7 @@ vueltas con una salida de pista o un reset en alguna zona se dejan fuera.
 ## La ventana
 
 **La ventana no cabe en la pantalla.**
-Poner **Ajustes > Básico > Tamaño de la interfaz** en un valor menor, o usar
+Poner **Ajustes > Aplicación > Tamaño de la interfaz** en un valor menor, o usar
 el [modo compacto](Modo-compacto).
 
 ## Cualquier otra cosa

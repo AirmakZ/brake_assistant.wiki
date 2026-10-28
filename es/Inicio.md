@@ -48,7 +48,7 @@ parte.
 | Página | Contenido |
 |---|---|
 | [Calibración del tiempo de reacción](Calibración-del-tiempo-de-reacción) | Medir el tiempo de reacción con el propio equipo de audio |
-| [Ajustes](Ajustes) | Todas las opciones de las pestañas Básico y Avanzado |
+| [Ajustes](Ajustes) | Todas las opciones de las pestañas Aplicación, Audio y voz y Avisos |
 | [Atajos de volumen](Atajos-de-volumen) | Cambiar el volumen desde el volante o el teclado |
 | [Voces](Voces) | Elegir una voz y añadir voces propias |
 | [Modo compacto](Modo-compacto) | Una ventana pequeña con solo la sesión y la vuelta de referencia |

@@ -5,9 +5,9 @@
 The assistant's volume can be changed while driving with a key or a button on
 the wheel, controller or button box, without leaving iRacing.
 
-The shortcuts are set in **Settings > Basic > Volume shortcuts**.
+The shortcuts are set in **Settings > Audio and voice > Volume shortcuts**.
 
-<img src="images/settings-volume-shortcuts.png" width="558" alt="Volume shortcuts in Settings">
+<img src="images/settings-volume-shortcuts.png" width="604" alt="Volume shortcuts in Settings">
 
 | Shortcut | Action |
 |---|---|

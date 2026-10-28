@@ -50,6 +50,6 @@ simulation starts. Leaving the car or closing iRacing does not end the
 session: if the car goes back on track, the brakings are added to the same session. Only
 sessions with at least one complete braking zone are saved.
 
-Saving can be turned off with **Settings > Advanced > Save brakings when
+Saving can be turned off with **Settings > Application > Save brakings when
 finished**. Without saved sessions, previous sessions and [Progress](Progress)
 have no data.

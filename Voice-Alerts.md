@@ -32,7 +32,7 @@ pressure peak, and "short" when at least a fifth does.
 
 ## Voice or beeps
 
-**Settings > Basic > Brake signals** chooses, separately, whether the
+**Settings > Alerts > Brake signals** chooses, separately, whether the
 countdown, the brake signal and the throttle signal are spoken or played as
 beeps:
 
@@ -40,9 +40,9 @@ beeps:
 - **Brake signal**: **Voice** ("brake") or **Beep**.
 - **Throttle signal**: **Voice** ("power") or **Beep**.
 
-With **Settings > Basic > Voice** turned off, the countdown and the brake
+With **Settings > Audio and voice > Voice** turned off, the countdown and the brake
 and throttle signals always play as beeps and there is no braking information. The level
-of the beeps compared with the voice is set in **Settings > Advanced > Beeps
+of the beeps compared with the voice is set in **Settings > Audio and voice > Beeps
 level vs voice**.
 
 ## How the timing is calculated
@@ -57,7 +57,7 @@ It takes into account:
   brake. It is measured with the
   [reaction time calibration](Reaction-Time-Calibration);
 - **the delay of the audio device**, when **Compensate audio delay** is
-  on (Settings > Advanced).
+  on (Settings > Audio and voice).
 
 If the brakings are consistently late compared with the reference, increase
 the reaction time; if they are early, reduce it. Calibrating is the most
@@ -71,9 +71,40 @@ brake signal. It plays once per pass and only if the zone gave its alert,
 and it is skipped when the next braking is less than 2 seconds away, so it
 does not step on its countdown.
 
-It is off by default: turn on **THROTTLE** in **Settings > Basic > What
+It is off by default: turn on **THROTTLE** in **Settings > Alerts > What
 each alert says**. Each zone has its own **Th** chip in
 [Braking zones](Braking-Zones).
+
+## Soft braking
+
+Where the reference only touches the brake lightly (below 20 %) but still
+loses at least 3 km/h, the zone is a **soft braking**: on a gray background
+in [Braking zones](Braking-Zones) and on the map. The alert says "soft
+brake" instead of the brake intensity, with no trail or gears, then the
+countdown and "brake" as in any other zone. It is recorded and analyzed like
+any other braking.
+
+They are turned on or off with **Soft Braking Alerts** in **Settings >
+Alerts**.
+
+## Lift alerts
+
+Where the reference lifts off the throttle without braking, the zone is a
+**lift**: blue in [Braking zones](Braking-Zones) and on the map, with the
+reference's lowest throttle in the **PEAK** column ("3% Th") and **Lft**
+instead of **Br** in its chips. The alert says
+"Small lift" or "Full lift" instead of the brake intensity, with no trail or
+gears, then the countdown and "lift" at the point where the reference lifts
+off. "Full lift" is when the reference goes down to 10 % throttle or less.
+
+A lift that ends in a braking less than 60 m later is part of that braking,
+and a small lift only counts if the reference loses speed. Lifts are not
+analyzed yet.
+
+In **Settings > Alerts > Lifting off**: **Lift Alerts** turns them on or off,
+**Countdown on lifts** off says "Small lift" or "Full lift" right at the
+point, without the countdown, and **Full lift below** sets the throttle that
+counts as a full lift (0 to 30 %).
 
 ## Corners close together
 
@@ -85,7 +116,7 @@ chips in [Braking zones](Braking-Zones#chips-that-cannot-be-turned-on) show
 what fits in each zone.
 
 When an alert has no braking information, by default the countdown still
-plays. With **Settings > Advanced > Countdown on linked corners** turned
+plays. With **Settings > Alerts > Countdown on linked corners** turned
 off, only the brake signal plays in that case. This setting does not apply
 when the braking information was removed from a zone with its chips: the
 countdown then always plays (if **Cnt** is on).
@@ -94,7 +125,7 @@ countdown then always plays (if **Cnt** is on).
 
 If an alert is due while still braking for the previous corner, its braking
 information waits until the brake is released, plus the time set in
-**Settings > Advanced > Delay after releasing the brake** (0.3 s by
+**Settings > Alerts > Delay after releasing the brake** (0.3 s by
 default). The countdown and the brake signal are never delayed.
 
 ## Abnormal speed
@@ -104,7 +135,7 @@ If the car arrives at a zone at a speed very different from the reference
 plays "abnormal speed". The speed is checked again just before the
 countdown; if it is abnormal at that point, the countdown is cancelled.
 
-The allowed difference is set in **Settings > Advanced > Maximum speed
+The allowed difference is set in **Settings > Alerts > Maximum speed
 difference** (35 % by default). The check can be turned off with **Skip
 braking guidance at abnormal speed**. In the analysis, these brakings are
 marked "skipped for speed".
@@ -125,7 +156,7 @@ example), crossing the line a few seconds after leaving the pits does not
 end the out lap: the next full lap is the out lap.
 
 For more laps without alerts after leaving the pits, increase
-**Settings > Advanced > Laps without alerts after the pits**. On the last of
+**Settings > Alerts > Laps without alerts after the pits**. On the last of
 those laps it plays "Last warm-up lap." when crossing the line.
 
 ## Race engineer announcements
@@ -141,13 +172,13 @@ Besides the braking alerts, the race engineer announces:
 | Out lap messages | See [Out lap](#out-lap). |
 | Calibration messages | During a [reaction time calibration](Reaction-Time-Calibration). |
 
-Turn these announcements off with **Settings > Advanced > Race engineer
+Turn these announcements off with **Settings > Audio and voice > Race engineer
 announcements**. The braking alerts are not affected.
 
 ## Radio effect
 
 By default the voice sounds as if it came over the team radio. Adjust it in
-**Settings > Advanced > Radio effect**: **Intensity** sets how much the voice
+**Settings > Audio and voice > Radio effect**: **Intensity** sets how much the voice
 is distorted and **Background static** the level of the radio noise.
 
 Best kept on: without it, the race engineer sounds like they are sitting in

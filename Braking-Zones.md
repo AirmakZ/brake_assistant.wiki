@@ -15,7 +15,7 @@ corners have an alert and what information each alert gives.
 | Switch | Turns the alert for this zone on or off. |
 | **#** | Zone number, the same as on the [track map](Track-Map). |
 | **Zone** | Name of the corner. Click the pencil to rename it. |
-| **Peak** | Maximum brake pressure of the reference. |
+| **Peak** | Maximum brake pressure of the reference. In a [lift](#lifts), its lowest throttle ("3% Th"). |
 | **Trail** | Share of the braking that happens after the pressure peak, while the brake is being released (trail braking). |
 | **Gears** | Gear before and after the zone (for example, 6 → 2). |
 | **Entry** | Speed of the reference when it starts braking. |
@@ -45,7 +45,7 @@ alert in that zone:
 
 | Chip | Part of the alert | Example |
 |---|---|---|
-| **Br** | Brake intensity: the pressure of the reference, in steps of 10 % | "Brake 70" |
+| **Br** | Brake intensity: the pressure of the reference, in steps of 10 %. In a lift it shows **Lft**, in blue: "Small lift" or "Full lift" (see [Lift alerts](Voice-Alerts#lift-alerts)) | "Brake 70" |
 | **Tr** | Trail braking: long, short or none | "long trail" |
 | **Ge** | Gears to shift down | "Down 3" |
 | **Cnt** | Countdown before the brake signal | "three, two, one" |
@@ -54,7 +54,7 @@ alert in that zone:
 With **Br**, **Tr** and **Ge** all removed, the zone has no braking
 information but keeps the countdown, if **Cnt** is on.
 
-**Th** is off by default: turn on **THROTTLE** in **Settings > Basic > What
+**Th** is off by default: turn on **THROTTLE** in **Settings > Alerts > What
 each alert says**, and choose voice or beep in **Throttle signal**. It cannot
 be turned on in a zone where the reference does not get back on the
 throttle before the next braking.
@@ -102,9 +102,26 @@ next one without its alert.
 ### Parts turned off for all zones
 
 The chips **BRAKE**, **TRAIL**, **GEAR**, **COUNTDOWN** and **THROTTLE** in
-**Settings > Basic > What each alert says** turn a part off in all zones at
+**Settings > Alerts > What each alert says** turn a part off in all zones at
 once. The choice made in each zone is kept and comes back when the part is
 turned on again.
+
+### Soft brakings
+
+A zone where the reference only touches the brake lightly but still loses
+speed is a **soft braking** (see [Soft braking](Voice-Alerts#soft-braking)):
+its **Br** chip has a gray background and its **Peak** is in green; turning
+**Br** off removes "soft brake". **Tr** and **Ge** are disabled, because a
+soft braking has no trail or gears.
+
+### Lifts
+
+A zone where the reference lifts off the throttle without braking is a
+**lift** (see [Lift alerts](Voice-Alerts#lift-alerts)), shown in blue:
+**Peak** has the lowest throttle of the reference ("3% Th") and the brake
+chip reads **Lft**; turning it off removes "Small lift" or "Full lift".
+**Tr** and **Ge** are disabled, because a lift has no trail or gears, and so
+is **Cnt** when **Countdown on lifts** is off in **Settings > Alerts**.
 
 ## Renaming a zone
 

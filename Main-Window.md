@@ -40,12 +40,12 @@ From left to right:
 The window can be resized and maximised, but the cards keep their layout: no
 card moves or changes size depending on what it shows.
 
-To make the whole interface larger or smaller, use **Settings > Basic >
+To make the whole interface larger or smaller, use **Settings > Application >
 Interface size**. **Automatic** uses 100 %, or a smaller size if the window
 does not fit on the screen.
 
 ## Theme and language
 
 The interface is available in English and Spanish, with a light and a dark
-theme. Change them in **Settings > Basic**. **System** follows the Windows
+theme. Change them in **Settings > Application**. **System** follows the Windows
 light or dark setting.

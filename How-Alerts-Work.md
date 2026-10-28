@@ -108,11 +108,21 @@ green line. Like the brake signal, it plays a little early, as much as it
 takes to react. It also marks how far trail braking can go at most: still
 braking when it plays means the trail is too long.
 
-To use it, turn on **THROTTLE** in **Settings > Basic > What each alert
+To use it, turn on **THROTTLE** in **Settings > Alerts > What each alert
 says**, and choose **Voice** or **Beep** in **Throttle signal**.
 
 The dashed line is the racing line: on the left of the straight, touching
 the apex and back out on the exit.
+
+## Soft brakings and lifts
+
+Where the reference only touches the brake lightly, the alert says "soft
+brake" instead of the braking information (see
+[Soft braking](Voice-Alerts#soft-braking)).
+
+Where the reference lifts off the throttle without braking, the alert says
+"Small lift" or "Full lift" instead of the braking information, and the
+countdown ends in "lift". See [Lift alerts](Voice-Alerts#lift-alerts).
 
 ## Choosing what plays in each corner
 

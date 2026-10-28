@@ -4,7 +4,7 @@
 
 ## Automatic check
 
-With **Settings > Basic > Check for new versions on startup** on (the
+With **Settings > Application > Check for new versions on startup** on (the
 default), the program checks on startup whether a new version has been
 published. Without an internet connection, nothing happens and the program
 starts normally.

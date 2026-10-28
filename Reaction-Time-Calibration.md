@@ -19,7 +19,7 @@ the brake signal.
 ## Starting a calibration
 
 1. Load a reference lap for the car and track that will be driven.
-2. Open **Settings > Basic > Brake signals > Reaction time** and click
+2. Open **Settings > Alerts > Reaction time** and click
    **Calibrate**.
 
 <img src="images/calibration.png" width="500" alt="Calibration window">

@@ -40,12 +40,12 @@ De izquierda a derecha:
 La ventana se puede redimensionar y maximizar, pero las tarjetas mantienen
 su disposición: ninguna se mueve ni cambia de tamaño según lo que muestra.
 
-Para agrandar o achicar toda la interfaz: **Ajustes > Básico > Tamaño de la
+Para agrandar o achicar toda la interfaz: **Ajustes > Aplicación > Tamaño de la
 interfaz**. **Automático** usa el 100 %, o un tamaño menor si la ventana no
 cabe en la pantalla.
 
 ## Tema e idioma
 
 La interfaz está en inglés y en español, con un tema claro y uno oscuro. Se
-cambian en **Ajustes > Básico**. **Sistema** sigue el modo claro u oscuro de
+cambian en **Ajustes > Aplicación**. **Sistema** sigue el modo claro u oscuro de
 Windows.

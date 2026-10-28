@@ -27,7 +27,7 @@ remembers it for the next sessions. See
 
 **"The reference is from another track".**
 The loaded reference lap is for a different track or layout. Load the right
-one, or turn on **Settings > Basic > Load the reference lap automatically**.
+one, or turn on **Settings > Application > Load the reference lap automatically**.
 
 ## Garage 61
 
@@ -40,7 +40,7 @@ garage61.net and loaded in the **Local** tab.
 
 **"Garage 61 has not given permission to read your driving data".**
 **Read driving data visible to you** was switched off when authorizing.
-Disconnect in **Settings > Basic > Garage 61 account** and connect again,
+Disconnect in **Settings > Application > Garage 61 account** and connect again,
 leaving it switched on.
 
 **The search finds no laps, or only my own.**
@@ -56,7 +56,7 @@ magnifier turns on again by itself.
 
 **I hear nothing.**
 - Check the volume in the header: it may be at 0 % or **Muted**.
-- Check **Settings > Basic > Audio output** and click **Test**: it should
+- Check **Settings > Audio and voice > Audio output** and click **Test**: it should
   play "radio check".
 - Check that the zone is turned on in [Braking zones](Braking-Zones).
 - The out lap never has alerts. See
@@ -91,7 +91,7 @@ simulate an `.ibt` in debug mode) and the brakings appear.
 
 **Progress has no data.**
 A reference lap must be loaded, and there must be saved sessions with the
-same car and track. Check that **Settings > Advanced > Save brakings when
+same car and track. Check that **Settings > Application > Save brakings when
 finished** is on.
 
 **Progress shows sessions but no lap in the chart.**
@@ -101,7 +101,7 @@ with an off-track or a reset in one zone are left out.
 ## The window
 
 **The window does not fit on my screen.**
-Set **Settings > Basic > Interface size** to a smaller value, or use
+Set **Settings > Application > Interface size** to a smaller value, or use
 [compact mode](Compact-Mode).
 
 ## Anything else

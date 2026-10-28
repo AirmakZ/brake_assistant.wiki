@@ -20,7 +20,7 @@ Ver [Vueltas de referencia](Vueltas-de-referencia).
 
 ## 2. Comprobar el audio
 
-1. Abrir **Ajustes > Básico**.
+1. Abrir **Ajustes > Audio y voz**.
 2. En **Salida de audio**, elegir los auriculares o altavoces y pulsar
    **Probar**: debe oírse «prueba de radio». Mejor un dispositivo con cable:
    los auriculares o altavoces Bluetooth y otros inalámbricos añaden un
@@ -33,7 +33,7 @@ Ver [Ajustes](Ajustes) y [Voces](Voces).
 
 ## 3. Calibrar el tiempo de reacción (recomendado)
 
-En **Ajustes > Básico > Tiempo de reacción**, pulsar **Calibrar** y seguir
+En **Ajustes > Avisos > Tiempo de reacción**, pulsar **Calibrar** y seguir
 las instrucciones: unas vueltas frenando justo con el aviso de frenada. Así
 el aviso llega en el momento justo con el equipo de audio que se usa.
 

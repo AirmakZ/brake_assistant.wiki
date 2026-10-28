@@ -20,7 +20,7 @@ auriculares, de altavoces o de aviso de frenada.
 
 1. Cargar una vuelta de referencia del coche y el circuito que se va a
    conducir.
-2. Abrir **Ajustes > Básico > Avisos de frenada > Tiempo de reacción** y
+2. Abrir **Ajustes > Avisos > Tiempo de reacción** y
    pulsar **Calibrar**.
 
 <img src="images/es/calibration.png" width="500" alt="Ventana de la calibración">

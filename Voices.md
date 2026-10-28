@@ -8,11 +8,11 @@ be added.
 
 ## Choosing a voice
 
-<img src="images/settings-voice.png" width="558" alt="Voice settings">
+<img src="images/settings-voice.png" width="604" alt="Voice settings">
 
 Choose the voice in either of these places:
 
-- **Settings > Basic > Voice > Race engineer**. The speaker button next to it
+- **Settings > Audio and voice > Voice > Race engineer**. The speaker button next to it
   plays a sample.
 - The **Voice** menu in the header of the main window.
 
@@ -23,7 +23,7 @@ Without a choice, the program uses the default voice for the interface
 language. If that voice is not available, it uses another voice that speaks
 the interface language (see [Voice language](#voice-language)).
 
-To turn the voice off, use **Settings > Basic > Voice**. The countdown and the
+To turn the voice off, use **Settings > Audio and voice > Voice**. The countdown and the
 brake signal then play as beeps.
 
 ## Adding a custom voice
@@ -84,6 +84,10 @@ of a voice in English:
 | `gear_1` … `gear_6` | "Down 1" … "Down 6" |
 | `count_3`, `count_2`, `count_1` | "three", "two", "one" |
 | `count_go` | "brake" (the brake signal) |
+| `brake_soft` | "Soft brake" (optional) |
+| `lift_small`, `lift_full` | "Small lift", "Full lift" (optional) |
+| `lift_go` | "lift" (the signal of a lift; optional) |
+| `power` | "power" (the throttle signal; optional) |
 | `radio_check` | "radio check" |
 | `abnormal_speed` | "abnormal speed" |
 | `run_ended` | "run ended" |
@@ -91,6 +95,9 @@ of a voice in English:
 | `calibration_start` | "calibration session" |
 | `calibration_go` | "we are ready, we are starting calibration" |
 | `calibration_box` | "calibration done, box box" |
+| `calibration_pit_ready` | "Full throttle, and brake as I call it." (optional) |
+| `calibration_pit_done` | "Calibration done." (optional) |
+| `calibration_pit_throttle` | "You can go straight back on the throttle." (optional) |
 | `warm_tyres` | "Remember, we need to warm up the tyres." (optional) |
 | `last_warmup_lap` | "Last warm-up lap." (optional) |
 | `alerts_start` | "Ready? Let's start." (optional) |
@@ -102,8 +109,8 @@ Keep the phrases short. A file longer than these limits is ignored:
 
 | Phrases | Maximum length |
 |---|---|
-| Countdown and brake signal | 1 second |
-| Braking information (brake, trail, gears) | 2 seconds |
+| Countdown, brake signal and `lift_go` | 1 second |
+| Braking information (brake, trail, gears, lifts) | 2 seconds |
 | Race engineer announcements | 5 seconds |
 
 ### Rights

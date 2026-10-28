@@ -52,6 +52,6 @@ empezar una simulación. Salir del coche o cerrar iRacing no termina la
 sesión: al volver a pista, las frenadas se añaden a la misma sesión. Solo
 se guardan las sesiones con al menos una zona de frenada completa.
 
-El guardado se puede desactivar con **Ajustes > Avanzado > Guardar las
+El guardado se puede desactivar con **Ajustes > Aplicación > Guardar las
 frenadas al terminar**. Sin sesiones guardadas, las sesiones anteriores y
 [Progreso](Progreso) no tienen datos.

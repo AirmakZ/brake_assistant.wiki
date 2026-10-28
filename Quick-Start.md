@@ -18,7 +18,7 @@ See [Reference laps](Reference-Laps).
 
 ## 2. Check the audio
 
-1. Open **Settings > Basic**.
+1. Open **Settings > Audio and voice**.
 2. In **Audio output**, select the headphones or speakers and click
    **Test**: it should play "radio check". Use a wired device: Bluetooth
    and other wireless headphones or speakers add a delay that is too long,
@@ -30,7 +30,7 @@ See [Settings](Settings) and [Voices](Voices).
 
 ## 3. Calibrate the reaction time (recommended)
 
-In **Settings > Basic > Reaction time**, click **Calibrate** and follow the
+In **Settings > Alerts > Reaction time**, click **Calibrate** and follow the
 instructions: a few laps braking exactly on the brake signal. This makes the
 signal arrive at the right moment with the audio setup in use.
 

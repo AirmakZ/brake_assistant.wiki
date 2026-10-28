@@ -4,7 +4,7 @@
 
 El modo debug añade herramientas para adaptar los avisos a un circuito y un
 coche sin conducir, y para ver en detalle qué hace el asistente. Se activa
-en **Ajustes > Avanzado > DEBUG MODE**.
+en **Ajustes > Aplicación > DEBUG MODE**.
 
 Con el modo debug activado:
 
@@ -34,7 +34,7 @@ probar ajustes sin salir a pista.
 
 <img src="images/es/simulate.png" width="580" alt="Ventana Simular una sesión grabada">
 
-Con **Ajustes > Básico > Cargar automáticamente la vuelta de referencia**
+Con **Ajustes > Aplicación > Cargar automáticamente la vuelta de referencia**
 activado (lo está por defecto), se puede simular cualquier archivo siempre
 que haya una vuelta de referencia de su coche y circuito: el programa la
 carga al empezar la simulación. Un archivo sin vuelta de referencia de su
@@ -62,7 +62,7 @@ Hay tres formas de grabarla:
 - pulsar **Alt+L** nada más subir al coche (en la pantalla de iRacing
   aparecen una luz roja y la palabra «telemetry»);
 - activar la grabación automática en las opciones de iRacing;
-- en modo debug, dejar activado **Ajustes > Avanzado > Grabar la telemetría
+- en modo debug, dejar activado **Ajustes > Aplicación > Grabar la telemetría
   de iRacing**: el programa activa la grabación de iRacing al subir al coche
   y la desactiva al salir. Si la telemetría ya se graba a mano, el programa
   no la toca.

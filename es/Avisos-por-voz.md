@@ -32,7 +32,7 @@ pico de presión, y «corto» cuando va al menos una quinta parte.
 
 ## Voz o pitidos
 
-En **Ajustes > Básico > Avisos de frenada** se elige, por separado, si la
+En **Ajustes > Avisos > Avisos de frenada** se elige, por separado, si la
 cuenta atrás, el aviso de frenada y el aviso de gas se dicen con voz o
 suenan como pitidos:
 
@@ -40,9 +40,9 @@ suenan como pitidos:
 - **Aviso de frenada**: **Voz** («ya») o **Pitido**.
 - **Aviso de gas**: **Voz** («gas») o **Pitido**.
 
-Con **Ajustes > Básico > Voz** desactivado, la cuenta atrás y los avisos de
+Con **Ajustes > Audio y voz > Voz** desactivado, la cuenta atrás y los avisos de
 frenada y de gas suenan siempre como pitidos y no hay información de frenada. El
-nivel de los pitidos frente a la voz se ajusta en **Ajustes > Avanzado >
+nivel de los pitidos frente a la voz se ajusta en **Ajustes > Audio y voz >
 Nivel de los pitidos frente a la voz**.
 
 ## Cómo se calcula el momento
@@ -57,7 +57,7 @@ empezar a frenar. Tiene en cuenta:
   que se pisa el freno. Se mide con la
   [calibración del tiempo de reacción](Calibración-del-tiempo-de-reacción);
 - **el retraso del dispositivo de audio**, cuando **Compensar el retraso del
-  audio** está activado (Ajustes > Avanzado).
+  audio** está activado (Ajustes > Audio y voz).
 
 Si las frenadas llegan siempre tarde comparadas con la referencia, hay que
 subir el tiempo de reacción; si llegan pronto, bajarlo. Calibrar es la forma
@@ -71,9 +71,41 @@ aviso de frenada. Suena una vez por pasada y solo si la zona dio su aviso,
 y se calla si la frenada siguiente está a menos de 2 segundos, para no
 pisar su cuenta atrás.
 
-Viene apagado: se enciende con **THROTTLE** en **Ajustes > Básico > Qué dice
+Viene apagado: se enciende con **THROTTLE** en **Ajustes > Avisos > Qué dice
 cada aviso**. Cada zona tiene su botón **Th** en
 [Zonas de frenada](Zonas-de-frenada).
+
+## Frenadas suaves
+
+Donde la referencia solo toca un poco el freno (menos del 20 %) pero pierde
+al menos 3 km/h, la zona es una **frenada suave**: con fondo gris en
+[Zonas de frenada](Zonas-de-frenada) y en el mapa. El aviso dice «freno
+suave» en vez de la intensidad de frenada, sin trail ni marchas, y después
+la cuenta atrás y «ya» como en cualquier otra zona. Se graba y se analiza
+como cualquier otra frenada.
+
+Se activan o desactivan con **Avisos de frenadas suaves** en **Ajustes >
+Avisos**.
+
+## Levantar gas
+
+Donde la referencia levanta el pie del gas sin frenar, la zona es una
+**levantada**: en azul en [Zonas de frenada](Zonas-de-frenada) y en el mapa,
+con el gas mínimo de la referencia en la columna **PICO** («3% Th») y **Lft**
+en vez de **Br** en sus botones. El aviso
+dice «Levanta un poco» o «Levanta todo» en vez de la intensidad de frenada,
+sin trail ni marchas, y después la cuenta atrás y «levanta» en el punto donde
+la referencia levanta. Es «Levanta todo» cuando la referencia baja el gas
+hasta el 10 % o menos.
+
+Una levantada que acaba en una frenada a menos de 60 m es parte de esa
+frenada, y una de «un poco» solo cuenta si la referencia pierde velocidad.
+Las levantadas todavía no se analizan.
+
+En **Ajustes > Avisos > Levantar gas**: **Avisos de levantar gas** las
+activa o desactiva, **Cuenta atrás al levantar** desactivado dice «Levanta un
+poco» o «Levanta todo» justo en el punto, sin cuenta atrás, y **Levanta todo
+por debajo de** elige el gas que cuenta como levantar todo (0 a 30 %).
 
 ## Curvas muy juntas
 
@@ -85,7 +117,7 @@ solo la cuenta atrás y el aviso. Los botones **Br**, **Tr**, **Ge** y
 muestran lo que cabe en cada zona.
 
 Cuando un aviso no tiene información de frenada, por defecto la cuenta
-atrás sigue sonando. Con **Ajustes > Avanzado > Cuenta atrás en curvas
+atrás sigue sonando. Con **Ajustes > Avisos > Cuenta atrás en
 enlazadas** desactivado, en ese caso solo suena el aviso de frenada. Este
 ajuste no se aplica cuando la información de frenada se ha quitado de una
 zona con sus botones: entonces la cuenta atrás suena siempre (si **Cnt**
@@ -95,7 +127,7 @@ está activado).
 
 Si toca un aviso mientras aún se frena para la curva anterior, su
 información de frenada espera a que se suelte el freno, más el tiempo de
-**Ajustes > Avanzado > Espera tras soltar el freno** (0,3 s por defecto). La
+**Ajustes > Avisos > Espera tras soltar el freno** (0,3 s por defecto). La
 cuenta atrás y el aviso de frenada nunca se retrasan.
 
 ## Velocidad anormal
@@ -105,7 +137,7 @@ Si se llega a una zona a una velocidad muy distinta de la de la referencia
 suena «velocidad anormal». La velocidad se vuelve a comprobar justo antes de
 la cuenta atrás; si en ese momento es anormal, la cuenta atrás se cancela.
 
-La diferencia admitida se ajusta en **Ajustes > Avanzado > Diferencia de
+La diferencia admitida se ajusta en **Ajustes > Avisos > Diferencia de
 velocidad máxima** (35 % por defecto). La comprobación se puede desactivar
 con **Omitir instrucciones de frenada con velocidad anormal**. En el
 análisis, esas frenadas salen como «omitida por velocidad».
@@ -126,7 +158,7 @@ En los circuitos donde el pit lane termina justo antes de la línea de meta
 boxes no termina la vuelta de salida: la vuelta de salida es la siguiente
 vuelta completa.
 
-Para tener más vueltas sin avisos al salir de boxes: **Ajustes > Avanzado >
+Para tener más vueltas sin avisos al salir de boxes: **Ajustes > Avisos >
 Vueltas sin avisos tras boxes**. En la última de esas vueltas suena «Última
 vuelta de calentamiento.» al cruzar la línea.
 
@@ -143,13 +175,13 @@ Además de los avisos de frenada, el ingeniero de pista anuncia:
 | Mensajes de la vuelta de salida | Ver [Vuelta de salida](#vuelta-de-salida). |
 | Mensajes de la calibración | Durante una [calibración del tiempo de reacción](Calibración-del-tiempo-de-reacción). |
 
-Estos anuncios se desactivan con **Ajustes > Avanzado > Anuncios del
+Estos anuncios se desactivan con **Ajustes > Audio y voz > Anuncios del
 ingeniero de pista**. Los avisos de frenada no cambian.
 
 ## Efecto de radio
 
 Por defecto la voz suena como si llegara por la radio del equipo. Se ajusta
-en **Ajustes > Avanzado > Efecto de radio**: **Intensidad** decide cuánto se
+en **Ajustes > Audio y voz > Efecto de radio**: **Intensidad** decide cuánto se
 distorsiona la voz y **Estática de fondo** el nivel del ruido de la radio.
 
 Mejor dejarlo puesto: sin él, el ingeniero de pista suena como si fuera

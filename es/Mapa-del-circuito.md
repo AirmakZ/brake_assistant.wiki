@@ -13,7 +13,7 @@ referencia con sus zonas de frenada y, en marcha, la posición del coche.
 |---|---|
 | Trazado del circuito | Dibujado con los datos GPS de la vuelta de referencia. |
 | Círculos numerados | Cada zona de frenada, con su número de la lista de [Zonas de frenada](Zonas-de-frenada). |
-| Tramos de color | El tramo donde frena la referencia en cada zona. |
+| Tramos de color | El tramo donde frena la referencia en cada zona; más estrecho y con el número en gris, una [frenada suave](Avisos-por-voz#frenadas-suaves); en azul, donde levanta el gas sin frenar ([levantadas](Avisos-por-voz#levantar-gas)). |
 | Línea a cuadros y flecha | La línea de meta y el sentido de la marcha. |
 | Punto naranja | El coche. |
 | Tramos grises | Curvas que otras vueltas de referencia de este circuito frenan y la cargada no («a fondo con este coche»). |

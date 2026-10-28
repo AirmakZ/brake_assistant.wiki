@@ -38,7 +38,7 @@ Las ventanas [Progreso](Progreso) y [Umbrales de color](Umbrales-de-color)
 tienen sus propios tutoriales cortos, que salen la primera vez que se
 abren.
 
-Para volver a ver todos los tutoriales: **Ajustes > Básico > Tutorial** y
+Para volver a ver todos los tutoriales: **Ajustes > Aplicación > Tutorial** y
 **Ver tutorial**.
 
 ## Siguiente paso

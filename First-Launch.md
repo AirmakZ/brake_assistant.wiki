@@ -38,7 +38,7 @@ what each one looks like.
 The [Progress](Progress) and [Color thresholds](Color-Thresholds) windows
 have their own short tutorials, shown the first time they are opened.
 
-To see all the tutorials again, open **Settings > Basic > Tutorial** and
+To see all the tutorials again, open **Settings > Application > Tutorial** and
 click **Show tutorial**.
 
 ## Next step

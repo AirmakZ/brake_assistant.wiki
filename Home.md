@@ -46,7 +46,7 @@ and can be read on its own. The sidebar goes straight to each part.
 | Page | Contents |
 |---|---|
 | [Reaction time calibration](Reaction-Time-Calibration) | Measuring the reaction time with the audio setup in use |
-| [Settings](Settings) | Every option in the Basic and Advanced tabs |
+| [Settings](Settings) | Every option in the Application, Audio and voice and Alerts tabs |
 | [Volume shortcuts](Volume-Shortcuts) | Changing the volume from the wheel or the keyboard |
 | [Voices](Voices) | Choosing a voice and adding custom ones |
 | [Compact mode](Compact-Mode) | A small window with only the session and the reference lap |

@@ -15,7 +15,7 @@ aviso. Aquí se elige qué curvas tienen aviso y qué información da cada uno.
 | Interruptor | Activa o desactiva el aviso de esta zona. |
 | **#** | Número de la zona, el mismo que en el [mapa del circuito](Mapa-del-circuito). |
 | **Zona** | Nombre de la curva. El lápiz sirve para cambiarlo. |
-| **Pico** | Presión máxima de freno de la referencia. |
+| **Pico** | Presión máxima de freno de la referencia. En una [levantada](#levantadas), su gas mínimo («3% Th»). |
 | **Trail** | Parte de la frenada que va después del pico de presión, mientras se suelta el freno (trail braking). |
 | **Marchas** | Marcha antes y después de la zona (por ejemplo, 6 → 2). |
 | **Entrada** | Velocidad de la referencia cuando empieza a frenar. |
@@ -45,7 +45,7 @@ esa zona:
 
 | Botón | Parte del aviso | Ejemplo |
 |---|---|---|
-| **Br** | Intensidad de frenada: la presión de la referencia, en pasos de 10 % | «Freno 70» |
+| **Br** | Intensidad de frenada: la presión de la referencia, en pasos de 10 %. En una levantada pone **Lft**, en azul: «Levanta un poco» o «Levanta todo» (ver [Levantar gas](Avisos-por-voz#levantar-gas)) | «Freno 70» |
 | **Tr** | Trail: largo, corto o sin trail | «trail largo» |
 | **Ge** | Marchas que reducir | «Baja 3» |
 | **Cnt** | Cuenta atrás antes del aviso de frenada | «tres, dos, uno» |
@@ -54,7 +54,7 @@ esa zona:
 Sin **Br**, **Tr** ni **Ge**, la zona se queda sin información de frenada
 pero conserva la cuenta atrás, si **Cnt** está activado.
 
-**Th** viene apagado: se enciende con **THROTTLE** en **Ajustes > Básico >
+**Th** viene apagado: se enciende con **THROTTLE** en **Ajustes > Avisos >
 Qué dice cada aviso**, y en **Aviso de gas** se elige voz o pitido. No se
 puede activar en una zona donde la referencia no vuelve a acelerar antes de
 la frenada siguiente.
@@ -102,9 +102,28 @@ siguiente.
 ### Partes desactivadas en todas las zonas
 
 Los botones **BRAKE**, **TRAIL**, **GEAR**, **COUNTDOWN** y **THROTTLE** de
-**Ajustes > Básico > Qué dice cada aviso** desactivan una parte en todas las
+**Ajustes > Avisos > Qué dice cada aviso** desactivan una parte en todas las
 zonas a la vez. Lo elegido en cada zona se guarda y vuelve al activar otra
 vez esa parte.
+
+### Frenadas suaves
+
+Una zona donde la referencia solo toca un poco el freno, pero pierde
+velocidad, es una **frenada suave** (ver
+[Frenadas suaves](Avisos-por-voz#frenadas-suaves)): su botón **Br** tiene
+fondo gris y su **Pico** sale en verde; al quitar **Br** deja de sonar
+«freno suave». **Tr** y **Ge** salen desactivados, porque una frenada suave
+no tiene trail ni marchas.
+
+### Levantadas
+
+Una zona donde la referencia levanta el pie del gas sin frenar es una
+**levantada** (ver [Levantar gas](Avisos-por-voz#levantar-gas)), en azul:
+**Pico** muestra el gas mínimo de la referencia («3% Th») y el botón de
+freno pone **Lft**; al quitarlo deja de sonar «Levanta un poco» o «Levanta
+todo». **Tr** y **Ge** salen desactivados, porque una levantada no tiene
+trail ni marchas, y también **Cnt** si **Cuenta atrás al levantar** está
+desactivado en **Ajustes > Avisos**.
 
 ## Cambiar el nombre de una zona
 

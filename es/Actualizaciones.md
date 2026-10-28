@@ -4,7 +4,7 @@
 
 ## Búsqueda automática
 
-Con **Ajustes > Básico > Buscar versiones nuevas al arrancar** activado (lo
+Con **Ajustes > Aplicación > Buscar versiones nuevas al arrancar** activado (lo
 está por defecto), el programa mira al arrancar si se ha publicado una
 versión nueva. Sin conexión a internet no pasa nada y el programa arranca
 con normalidad.

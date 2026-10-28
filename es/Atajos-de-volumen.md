@@ -6,9 +6,9 @@ El volumen del asistente se puede cambiar en plena conducción con una tecla
 o un botón del volante, el mando o la caja de botones, sin salir de
 iRacing.
 
-Los atajos se configuran en **Ajustes > Básico > Atajos de volumen**.
+Los atajos se configuran en **Ajustes > Audio y voz > Atajos de volumen**.
 
-<img src="images/es/settings-volume-shortcuts.png" width="558" alt="Atajos de volumen en Ajustes">
+<img src="images/es/settings-volume-shortcuts.png" width="604" alt="Atajos de volumen en Ajustes">
 
 | Atajo | Acción |
 |---|---|

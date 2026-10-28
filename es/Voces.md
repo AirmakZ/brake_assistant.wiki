@@ -7,11 +7,11 @@ programa trae voces en inglés, español y catalán, y se pueden añadir otras.
 
 ## Elegir una voz
 
-<img src="images/es/settings-voice.png" width="558" alt="Ajustes de la voz">
+<img src="images/es/settings-voice.png" width="604" alt="Ajustes de la voz">
 
 La voz se elige en cualquiera de estos dos sitios:
 
-- **Ajustes > Básico > Voz > Ingeniero de pista**. El botón del altavoz de
+- **Ajustes > Audio y voz > Voz > Ingeniero de pista**. El botón del altavoz de
   al lado hace sonar una muestra.
 - El menú **Voz** de la cabecera de la ventana principal.
 
@@ -22,7 +22,7 @@ Si no se elige ninguna, el programa usa la voz por defecto del idioma de la
 interfaz. Si esa voz no está, usa otra que hable el idioma de la interfaz
 (ver [Idioma de la voz](#idioma-de-la-voz)).
 
-La voz se desactiva con **Ajustes > Básico > Voz**. Entonces la cuenta atrás
+La voz se desactiva con **Ajustes > Audio y voz > Voz**. Entonces la cuenta atrás
 y el aviso de frenada suenan como pitidos.
 
 ## Añadir una voz propia
@@ -84,6 +84,10 @@ Estas son las frases de una voz en español:
 | `gear_1` … `gear_6` | «Baja 1» … «Baja 6» |
 | `count_3`, `count_2`, `count_1` | «tres», «dos», «uno» |
 | `count_go` | «ya» (el aviso de frenada) |
+| `brake_soft` | «Freno suave» (opcional) |
+| `lift_small`, `lift_full` | «Levanta un poco», «Levanta todo» (opcional) |
+| `lift_go` | «levanta» (el aviso de una levantada; opcional) |
+| `power` | «gas» (el aviso de gas; opcional) |
 | `radio_check` | «prueba de radio» |
 | `abnormal_speed` | «velocidad anormal» |
 | `run_ended` | «fin de la tanda» |
@@ -91,6 +95,9 @@ Estas son las frases de una voz en español:
 | `calibration_start` | «sesión de calibración» |
 | `calibration_go` | «atentos, empezamos a calibrar» |
 | `calibration_box` | «calibración terminada, a boxes» |
+| `calibration_pit_ready` | «Acelera a fondo y frena como te diga al oír el ya.» (opcional) |
+| `calibration_pit_done` | «Calibración terminada.» (opcional) |
+| `calibration_pit_throttle` | «Puedes volver a acelerar directamente.» (opcional) |
 | `warm_tyres` | «Recuerda, tenemos que calentar gomas.» (opcional) |
 | `last_warmup_lap` | «Última vuelta de calentamiento.» (opcional) |
 | `alerts_start` | «¿Preparado? Empezamos.» (opcional) |
@@ -103,8 +110,8 @@ ignora:
 
 | Frases | Duración máxima |
 |---|---|
-| Cuenta atrás y aviso de frenada | 1 segundo |
-| Información de frenada (freno, trail, marchas) | 2 segundos |
+| Cuenta atrás, aviso de frenada y `lift_go` | 1 segundo |
+| Información de frenada (freno, trail, marchas, levantadas) | 2 segundos |
 | Anuncios del ingeniero de pista | 5 segundos |
 
 ### Derechos

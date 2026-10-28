@@ -48,7 +48,7 @@ Community** tab.
 
 The program never sees the Garage 61 password. The session is kept in the
 Windows Credential Manager, so the program stays connected after closing
-it. To disconnect, use **Settings > Basic > Garage 61 account**.
+it. To disconnect, use **Settings > Application > Garage 61 account**.
 
 Connecting also brings the list of Garage 61 cars and tracks with their
 iRacing numbers: with it the right lap is chosen for each session even when
@@ -157,7 +157,7 @@ lap, and the number of braking zones found in it.
 
 ## Loading the right lap automatically
 
-With **Settings > Basic > Load the reference lap automatically** turned on
+With **Settings > Application > Load the reference lap automatically** turned on
 (the default), the program checks the loaded lap when it connects to
 iRacing, or when an `.ibt` file is simulated. If the lap is not for that car
 and track, the program loads:
@@ -185,14 +185,14 @@ by itself.
 
 iRacing and Garage 61 sometimes name a car or a track differently (for
 example, **Mazda MX-5 Cup** in iRacing and **Global Mazda MX-5 Cup** in
-Garage 61). With the Garage 61 account connected (**Settings > Basic**), the
+Garage 61). With the Garage 61 account connected (**Settings > Application**), the
 program recognizes them by their iRacing number. Without it, it may not find
 the lap by itself, although it is saved: load it once by hand with
 **Load…** while the iRacing session is open. The program remembers the track,
 and the car is added as a compatible car, so from then on the lap is loaded
 automatically.
 
-**Open the last reference lap on startup** (also in Settings > Basic) loads
+**Open the last reference lap on startup** (also in Settings > Application) loads
 the last lap used every time the program starts.
 
 ## Compatible cars
@@ -222,7 +222,7 @@ one there is used.
   typed.
 
 The window opens from **Compatible cars** in **Load reference lap** and from
-**Settings > Advanced > Application > Compatible cars**.
+**Settings > Application > Reference lap > Compatible cars**.
 
 The braking points of another car of the same class are usually close, but
 brake pressure, ABS, gears and trail can differ: in the analysis, part of
@@ -257,7 +257,7 @@ afterwards in [Braking zones](Braking-Zones). Names are saved per track and
 are used with any car.
 
 After answering **No**, the program does not ask again for that track. To be
-asked again, use **Settings > Advanced > Reset turn names import
+asked again, use **Settings > Application > Reset turn names import
 decisions**. To stop being asked at all, turn off **Ask for track turn
 names**.
 

@@ -106,11 +106,21 @@ vértice: la línea verde. Como el aviso de frenada, suena un poco antes, lo
 que se tarda en reaccionar. También marca hasta dónde puede llegar el trail
 como mucho: si suena y aún se está frenando, el trail es demasiado largo.
 
-Para usarlo hay que encender **THROTTLE** en **Ajustes > Básico > Qué dice
+Para usarlo hay que encender **THROTTLE** en **Ajustes > Avisos > Qué dice
 cada aviso** y elegir **Voz** o **Pitido** en **Aviso de gas**.
 
 La línea a trazos es la trazada: por la izquierda en la recta, tocando el
 vértice y abriendo a la salida.
+
+## Frenadas suaves y levantadas
+
+Donde la referencia solo toca un poco el freno, el aviso dice «freno suave»
+en vez de la información de frenada (ver
+[Frenadas suaves](Avisos-por-voz#frenadas-suaves)).
+
+Donde la referencia levanta el pie del gas sin frenar, el aviso dice
+«Levanta un poco» o «Levanta todo» en vez de la información de frenada, y la
+cuenta atrás acaba en «levanta». Ver [Levantar gas](Avisos-por-voz#levantar-gas).
 
 ## Elegir qué suena en cada curva
 

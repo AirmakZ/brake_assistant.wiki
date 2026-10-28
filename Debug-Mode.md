@@ -4,7 +4,7 @@
 
 Debug mode adds tools to adapt the alerts to a track and a car without
 driving, and to see in detail what the assistant does. Turn it on in
-**Settings > Advanced > DEBUG MODE**.
+**Settings > Application > DEBUG MODE**.
 
 With debug mode on:
 
@@ -33,7 +33,7 @@ alerts of a track can be heard or settings tested without going on track.
 
 <img src="images/simulate.png" width="580" alt="Simulate a recorded session window">
 
-With **Settings > Basic > Load the reference lap automatically** on (the
+With **Settings > Application > Load the reference lap automatically** on (the
 default), any file can be simulated as long as there is a reference lap for
 its car and track: the program loads it when the simulation starts. A file
 without a reference lap for its car and track is marked "✕ other track" and
@@ -61,7 +61,7 @@ There are three ways to record:
 - press **Alt+L** once in the car (a red light and the word
   "telemetry" appear on the iRacing screen);
 - turn on automatic recording in the iRacing options;
-- in debug mode, leave **Settings > Advanced > Record iRacing telemetry** on:
+- in debug mode, leave **Settings > Application > Record iRacing telemetry** on:
   the program turns iRacing's recording on when the driver gets in the car
   and off when they leave. If telemetry is already being recorded by hand,
   the program does not touch it.
