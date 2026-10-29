@@ -158,6 +158,12 @@ En los circuitos donde el pit lane termina justo antes de la línea de meta
 boxes no termina la vuelta de salida: la vuelta de salida es la siguiente
 vuelta completa.
 
+Una parada en la que se entra a boxes desde la pista y se sale con los
+mismos neumáticos (una sanción, una reparación o solo gasolina) no es vuelta
+de salida: los neumáticos siguen calientes y los avisos siguen al salir del pit
+lane. Solo se calla la curva justo después de la salida si su aviso
+empezaría dentro del pit lane.
+
 Para tener más vueltas sin avisos al salir de boxes: **Ajustes > Avisos >
 Vueltas sin avisos tras boxes**. En la última de esas vueltas suena «Última
 vuelta de calentamiento.» al cruzar la línea.

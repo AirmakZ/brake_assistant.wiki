@@ -122,6 +122,14 @@ Ver [Atajos de volumen](Atajos-de-volumen).
 | **Avisos de frenadas suaves** | Curvas en las que la referencia solo toca un poco el freno, pero pierde velocidad. Activado, son una zona más, con «freno suave» y la cuenta atrás, sin trail ni marchas (con fondo gris en la lista de zonas y en el mapa); desactivado, no son zonas: ni aviso ni análisis. Ver [Avisos por voz](Avisos-por-voz#frenadas-suaves). | Activado |
 | **Cuenta atrás en enlazadas** | Cuando un aviso no tiene información de frenada (curvas muy juntas, aún frenando…): activado, suena la cuenta atrás; desactivado, solo el aviso de frenada. Una zona a la que se le ha quitado la información de frenada con sus botones conserva siempre la cuenta atrás. | Activado |
 
+### Levantar gas
+
+| Ajuste | Descripción | Por defecto |
+|---|---|---|
+| **Avisos de levantar gas** | Donde la referencia levanta el pie del gas sin frenar. Activado, es una zona más, con «Levanta un poco» o «Levanta todo» (en azul en la lista de zonas y en el mapa); desactivado, no es zona: ni aviso. Ver [Avisos por voz](Avisos-por-voz#levantar-gas). | Activado |
+| **Cuenta atrás al levantar** | Activado, «Levanta un poco» o «Levanta todo» con antelación, la cuenta atrás y «levanta» en el punto donde la referencia levanta; desactivado, «Levanta un poco» o «Levanta todo» justo en ese punto. | Activado |
+| **Levanta todo por debajo de** | Si la referencia baja el gas hasta este valor o menos, dice «Levanta todo»; por encima, «Levanta un poco». De 0 a 30 %. | 10 % |
+
 ### Esperas y omisiones
 
 | Ajuste | Descripción | Por defecto |
@@ -130,14 +138,6 @@ Ver [Atajos de volumen](Atajos-de-volumen).
 | **Omitir instrucciones de frenada con velocidad anormal** | Sin aviso si se llega a una zona a una velocidad muy distinta de la de la referencia (trompo, salida de pista…). | Activado |
 | **Diferencia de velocidad máxima** | Cuánta diferencia con la velocidad de la referencia hace que se omita el aviso. | 35 % |
 | **Vueltas sin avisos tras boxes** | Vueltas completas sin avisos después de la de salida (la vuelta de salida nunca tiene avisos). | 0 |
-
-### Levantar gas
-
-| Ajuste | Descripción | Por defecto |
-|---|---|---|
-| **Avisos de levantar gas** | Donde la referencia levanta el pie del gas sin frenar. Activado, es una zona más, con «Levanta un poco» o «Levanta todo» (en azul en la lista de zonas y en el mapa); desactivado, no es zona: ni aviso. Ver [Avisos por voz](Avisos-por-voz#levantar-gas). | Activado |
-| **Cuenta atrás al levantar** | Activado, «Levanta un poco» o «Levanta todo» con antelación, la cuenta atrás y «levanta» en el punto donde la referencia levanta; desactivado, «Levanta un poco» o «Levanta todo» justo en ese punto. | Activado |
-| **Levanta todo por debajo de** | Si la referencia baja el gas hasta este valor o menos, dice «Levanta todo»; por encima, «Levanta un poco». De 0 a 30 %. | 10 % |
 
 ## Dónde se guardan los ajustes
 

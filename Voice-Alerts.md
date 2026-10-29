@@ -155,6 +155,11 @@ On tracks where the pit lane ends just before the line (Summit Point, for
 example), crossing the line a few seconds after leaving the pits does not
 end the out lap: the next full lap is the out lap.
 
+A pit stop where you drive in from the track and leave on the same tyres (a
+penalty, a repair or fuel only) is not an out lap: the tyres are still warm,
+so the alerts continue after the pit lane. Only the corner right after the
+pit exit stays silent if its alert would start in the pit lane.
+
 For more laps without alerts after leaving the pits, increase
 **Settings > Alerts > Laps without alerts after the pits**. On the last of
 those laps it plays "Last warm-up lap." when crossing the line.

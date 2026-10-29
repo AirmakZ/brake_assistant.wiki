@@ -122,6 +122,14 @@ window of the one already running.
 | **Soft Braking Alerts** | Corners where the reference only touches the brake lightly but still loses speed. On, they are one more zone, with "soft brake" and the countdown, without trail or gears (on a gray background in the zones list and on the map); off, they are not zones: no alert and no analysis. See [Voice alerts](Voice-Alerts#soft-braking). | On |
 | **Countdown on linked corners** | When an alert has no braking information (corners very close together, still braking…): on, the countdown plays; off, only the brake signal plays. A zone whose braking information was removed with its chips always keeps its countdown. | On |
 
+### Lifting off
+
+| Setting | Description | Default |
+|---|---|---|
+| **Lift Alerts** | Where the reference lifts off the throttle without braking. On, it is one more zone, with "Small lift" or "Full lift" (in blue in the zones list and on the map); off, it is not a zone: no alert. See [Voice alerts](Voice-Alerts#lift-alerts). | On |
+| **Countdown on lifts** | On, "Small lift" or "Full lift" ahead, the countdown and "lift" at the point where the reference lifts off; off, "Small lift" or "Full lift" right at that point. | On |
+| **Full lift below** | If the reference goes down to this throttle or less, it says "Full lift"; above, "Small lift". From 0 to 30 %. | 10 % |
+
 ### Delays and skips
 
 | Setting | Description | Default |
@@ -130,14 +138,6 @@ window of the one already running.
 | **Skip braking guidance at abnormal speed** | No alert when arriving at a zone at a speed very different from the reference (spin, off-track…). | On |
 | **Maximum speed difference** | How much difference from the reference speed skips the alert. | 35 % |
 | **Laps without alerts after the pits** | Complete laps without alerts after the out lap (the out lap never has alerts). | 0 |
-
-### Lifting off
-
-| Setting | Description | Default |
-|---|---|---|
-| **Lift Alerts** | Where the reference lifts off the throttle without braking. On, it is one more zone, with "Small lift" or "Full lift" (in blue in the zones list and on the map); off, it is not a zone: no alert. See [Voice alerts](Voice-Alerts#lift-alerts). | On |
-| **Countdown on lifts** | On, "Small lift" or "Full lift" ahead, the countdown and "lift" at the point where the reference lifts off; off, "Small lift" or "Full lift" right at that point. | On |
-| **Full lift below** | If the reference goes down to this throttle or less, it says "Full lift"; above, "Small lift". From 0 to 30 %. | 10 % |
 
 ## Where settings are stored
 
